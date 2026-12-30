@@ -25,6 +25,10 @@ Each chapter's commit history is its changelog.
 
 Make edits and commit them to `main`. The `gh-pages` branch is the live branch served by GitHub Pages. On every push to `main`, `.github/workflows/publish.yml` fast-forwards `gh-pages` to `main` and requests a Pages build. Do not edit `gh-pages` directly.
 
+## Font
+
+The masthead wordmark is drawn as SVG outlines from Saira Stencil One, under the SIL Open Font License 1.1. See `assets/fonts/OFL-SairaStencilOne.txt`.
+
 ## Corrections
 
 Open an issue with the correction or suggested source, or use the link at the bottom of any page.

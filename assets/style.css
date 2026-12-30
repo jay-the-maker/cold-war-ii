@@ -70,6 +70,10 @@ a:hover { text-decoration-thickness: 2px; }
 .mast-title { line-height: 1; margin: 10px 0 6px; }
 .mast-title a { display: block; text-decoration: none; color: var(--fg); }
 .mast-wordmark { display: block; width: 100%; height: auto; }
+/* Saira Stencil One: lettering converted to SVG outlines; license in fonts/OFL-SairaStencilOne.txt. */
+@media (min-width: 761px) {
+ .mast-title { padding-left: 28px; padding-right: 28px; }
+}
 .mast-sub { margin: 0 0 8px; font-style: italic; color: var(--muted); font-size: 0.95rem; }
 .nav {
   display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px;

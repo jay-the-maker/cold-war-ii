@@ -1,0 +1,33 @@
+name: Publish main to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-pages
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fast-forward gh-pages to main
+        run: |
+          git fetch origin main gh-pages
+          git push origin origin/main:refs/heads/gh-pages
+      - name: Request a GitHub Pages build
+        run: |
+          if ! gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"; then
+            echo "::warning Could not request a Pages build through the API; GitHub Pages may still build from the branch update."
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}

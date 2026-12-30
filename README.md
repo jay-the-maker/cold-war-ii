@@ -27,7 +27,7 @@ Make edits and commit them to `main`. The `gh-pages` branch is the live branch s
 
 ## Font
 
-The masthead wordmark is drawn as SVG outlines from Saira Stencil One, under the SIL Open Font License 1.1. See `assets/fonts/OFL-SairaStencilOne.txt`.
+The masthead wordmark is drawn as SVG outlines from Saira Semi Condensed 800, under the SIL Open Font License 1.1. See `assets/fonts/OFL-SairaSemiCondensed.txt`.
 
 ## Corrections
 

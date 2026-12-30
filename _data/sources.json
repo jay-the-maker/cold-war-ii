@@ -1,0 +1,2740 @@
+{
+ "sources": [
+  {
+   "id": "P-01",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"The Truman Doctrine and the Marshall Plan,\" A Short History of the Department of State (retired series)",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/departmenthistory/short-history/truman"
+   ],
+   "status": "Verified",
+   "note": "Gives the Marshall Plan as about $13 billion; see correction 1 (use $13.3 billion)."
+  },
+  {
+   "id": "P-02",
+   "section": "First Cold War background (1947–1991)",
+   "author": "Harry S. Truman Library",
+   "title": "\"Special Message to the Congress on Greece and Turkey: The Truman Doctrine\"",
+   "date": "1947-03-12",
+   "urls": [
+    "https://www.trumanlibrary.gov/library/public-papers/56/special-message-congress-greece-and-turkey-truman-doctrine"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-03",
+   "section": "First Cold War background (1947–1991)",
+   "author": "Journal of the House of Representatives, South Carolina; History.com",
+   "title": "Baruch's \"Cold War\" speech, Columbia, S.C., 1947-04-16",
+   "date": "1947-04-16",
+   "urls": [],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary citation; no URL recorded."
+  },
+  {
+   "id": "P-04",
+   "section": "First Cold War background (1947–1991)",
+   "author": "National Archives",
+   "title": "\"Marshall Plan (1948),\" Milestone Documents",
+   "date": "n.d.",
+   "urls": [
+    "https://www.archives.gov/milestone-documents/marshall-plan"
+   ],
+   "status": "Verified",
+   "note": "Correction 1: $13.3 billion appropriated, nominal."
+  },
+  {
+   "id": "P-05",
+   "section": "First Cold War background (1947–1991)",
+   "author": "Congressional Research Service",
+   "title": "\"The Marshall Plan: 70th Anniversary,\" Insight IN10688",
+   "date": "n.d.",
+   "urls": [
+    "https://www.everycrsreport.com/reports/IN10688.html"
+   ],
+   "status": "Verified",
+   "note": "Correction 1: $13.3 billion ($150 billion in 2017 dollars)."
+  },
+  {
+   "id": "P-06",
+   "section": "First Cold War background (1947–1991)",
+   "author": "George F. Kennan (\"X\"), Foreign Affairs",
+   "title": "\"The Sources of Soviet Conduct,\" Foreign Affairs 25, no. 4",
+   "date": "1947-07",
+   "urls": [
+    "https://www.foreignaffairs.com/russian-federation/george-kennan-sources-soviet-conduct"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-07",
+   "section": "First Cold War background (1947–1991)",
+   "author": "CIA Reading Room",
+   "title": "National Security Act of 1947 (text)",
+   "date": "1947-07-26",
+   "urls": [
+    "https://www.cia.gov/readingroom/docs/1947-07-26.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-08",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"The Berlin Airlift, 1948–1949,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1945-1952/berlin-airlift"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-09",
+   "section": "First Cold War background (1947–1991)",
+   "author": "NATO",
+   "title": "\"Founding treaty\"",
+   "date": "updated 2022-09-02",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/topics_67656.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-10",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"NSC-68, 1950,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1945-1952/NSC68"
+   ],
+   "status": "Verified",
+   "note": "Also the Ch 4 Korea echo. Its 5% to 14.2% of GDP figures differ from OMB (gap 14, flagged)."
+  },
+  {
+   "id": "P-11",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Korean War and Japan's Recovery,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1945-1952/korean-war"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-12",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Sputnik, 1957,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1953-1960/sputnik"
+   ],
+   "status": "Verified",
+   "note": "Also background for the Ch 6 Sputnik echo."
+  },
+  {
+   "id": "P-13",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"The Cuban Missile Crisis, October 1962,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+   ],
+   "status": "Partly verified",
+   "note": "Also the Ch 7 Cuba echo. Correction 3: U-2 missile-site photos dated October 14, 1962; October 16 as the start is not recorded."
+  },
+  {
+   "id": "P-14",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"U.S. Involvement in the Vietnam War: the Gulf of Tonkin and Escalation, 1964,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-15",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Rapprochement with China, 1972,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-16",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Strategic Arms Limitations Talks/Treaty (SALT) I and II,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1969-1976/salt"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-17",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Helsinki Final Act, 1975,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1969-1976/helsinki"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-18",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"The Soviet Invasion of Afghanistan and the U.S. Response, 1978–1980,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1977-1980/soviet-invasion-afghanistan"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-19",
+   "section": "First Cold War background (1947–1991)",
+   "author": "Ronald Reagan Presidential Library",
+   "title": "Address to the Nation on Defense and National Security (SDI)",
+   "date": "1983-03-23",
+   "urls": [
+    "https://www.reaganlibrary.gov/archives/speech/address-nation-defense-and-national-security"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-20",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Gorbachev and Perestroika,\" A Short History of the Department of State (retired series)",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/departmenthistory/short-history/gorbachev"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-21",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State",
+   "title": "INF Treaty (1987)",
+   "date": "1987-12-08",
+   "urls": [
+    "https://2009-2017.state.gov/t/avc/trty/102360.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-22",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"Fall of Communism in Eastern Europe, 1989,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1989-1992/fall-of-communism"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-23",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "Foreign Relations of the United States, 1989–1992, vol. XXXI, doc. 246 (START, Moscow Summit)",
+   "date": "1991-07-31",
+   "urls": [
+    "https://history.state.gov/historicaldocuments/frus1989-92v31/d246"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "P-24",
+   "section": "First Cold War background (1947–1991)",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"The Collapse of the Soviet Union,\" Milestones",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+   ],
+   "status": "Verified",
+   "note": "Also used at the start of Ch 1."
+  },
+  {
+   "id": "C1-01",
+   "section": "Chapter 1",
+   "author": "Executive Committee of the Commonwealth of Independent States",
+   "title": "\"Agreement on the establishment of the Commonwealth of Independent States (Minsk, December 8, 1991)\"",
+   "date": "1991-12-08",
+   "urls": [
+    "https://eccis.org/en/page/176"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-02",
+   "section": "Chapter 1",
+   "author": "U.S. Congress (GovInfo)",
+   "title": "Public Law 102-228, Title II, \"Soviet Nuclear Threat Reduction Act of 1991\"",
+   "date": "1991-12-12",
+   "urls": [
+    "https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg1691.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-03",
+   "section": "Chapter 1",
+   "author": "U.S. Department of State, Office of the Spokesperson",
+   "title": "\"A New Legal Framework for U.S.-Russian Cooperation in Nuclear Nonproliferation and Security,\" fact sheet",
+   "date": "2013-06-19",
+   "urls": [
+    "https://2009-2017.state.gov/r/pa/prs/ps/2013/06/210913.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-04",
+   "section": "Chapter 1",
+   "author": "Office of Technology Assessment, U.S. Congress",
+   "title": "Dismantling the Bomb and Managing the Nuclear Materials, Appendix C (1992 U.S.–Russia umbrella agreement)",
+   "date": "1993",
+   "urls": [],
+   "status": "Verified",
+   "note": "No URL recorded."
+  },
+  {
+   "id": "C1-05",
+   "section": "Chapter 1",
+   "author": "U.S. Congress",
+   "title": "Public Law 102-484, Title XIV",
+   "date": "1992-10-23",
+   "urls": [],
+   "status": "Verified",
+   "note": "No URL recorded."
+  },
+  {
+   "id": "C1-06",
+   "section": "Chapter 1",
+   "author": "American Presidency Project",
+   "title": "George H. W. Bush, \"Address to the Nation on the Commonwealth of Independent States\"",
+   "date": "1991-12-25",
+   "urls": [
+    "https://www.presidency.ucsb.edu/documents/address-the-nation-the-commonwealth-independent-states"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-07",
+   "section": "Chapter 1",
+   "author": "Congressional Budget Office",
+   "title": "\"The Economic Effects of Reduced Defense Spending,\" Summary",
+   "date": "1992-02",
+   "urls": [
+    "https://www.cbo.gov/sites/default/files/102nd-congress-1991-1992/reports/1992_02_theeconomiceffectsofreduceddefence.pdf"
+   ],
+   "status": "Verified",
+   "note": "Read via Internet Archive copy (snapshot 2026-03-10)."
+  },
+  {
+   "id": "C1-08",
+   "section": "Chapter 1",
+   "author": "World Bank",
+   "title": "\"Military expenditure (% of GDP) – United States\" (SIPRI-based), indicator MS.MIL.XPND.GD.ZS",
+   "date": "n.d.",
+   "urls": [
+    "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=US"
+   ],
+   "status": "Verified",
+   "note": "Different measure from OMB."
+  },
+  {
+   "id": "C1-09",
+   "section": "Chapter 1",
+   "author": "Office of the U.S. Trade Representative",
+   "title": "\"Background Information on China's Accession to the World Trade Organization\"",
+   "date": "2001-12-11",
+   "urls": [
+    "https://ustr.gov/archive/Document_Library/Fact_Sheets/2001/Background_Information_on_China%27s_Accession_to_the_World_Trade_Organization.html"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-10",
+   "section": "Chapter 1",
+   "author": "NATO",
+   "title": "\"Poland and NATO,\" NATO History",
+   "date": "n.d.",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/declassified_223582.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-11",
+   "section": "Chapter 1",
+   "author": "NATO",
+   "title": "\"Kosovo Air Campaign (March–June 1999)\"",
+   "date": "updated 2024-10-21",
+   "urls": [
+    "https://www.nato.int/cps/ic/natohq/topics_49602.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-12",
+   "section": "Chapter 1",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"New Year Address by Acting President Vladimir Putin\"",
+   "date": "1999-12-31",
+   "urls": [
+    "http://en.kremlin.ru/events/president/transcripts/22280"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-13",
+   "section": "Chapter 1",
+   "author": "U.S. Commission on Security and Cooperation in Europe",
+   "title": "\"Report on the Russian Presidential Elections March 2000\"",
+   "date": "2000",
+   "urls": [
+    "https://www.csce.gov/publications/report-on-the-russian-presidential-elections-march-2000"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-14",
+   "section": "Chapter 1",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"The inauguration of Vladimir Putin took place in the Kremlin\"",
+   "date": "2000-05-07",
+   "urls": [
+    "http://en.special.kremlin.ru/events/president/news/38089"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-15",
+   "section": "Chapter 1",
+   "author": "Miller Center (University of Virginia), Katherine Huiskes",
+   "title": "\"Timeline: The September 11 terrorist attacks\"",
+   "date": "n.d.",
+   "urls": [
+    "https://millercenter.org/remembering-september-11/september-11-terrorist-attacks"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-16",
+   "section": "Chapter 1",
+   "author": "National September 11 Memorial & Museum",
+   "title": "\"9/11 Primer\"",
+   "date": "n.d.",
+   "urls": [],
+   "status": "Verified",
+   "note": "\"2,977 people were killed.\" No URL recorded."
+  },
+  {
+   "id": "C1-17",
+   "section": "Chapter 1",
+   "author": "NATO",
+   "title": "\"NATO welcomes seven new members\"",
+   "date": "2004-04-02",
+   "urls": [
+    "https://www.nato.int/en/news-and-events/articles/news/2004/04/02/nato-welcomes-seven-new-members"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-18",
+   "section": "Chapter 1",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"Annual Address to the Federal Assembly\"",
+   "date": "2005-04-25",
+   "urls": [
+    "http://en.kremlin.ru/events/president/transcripts/22931"
+   ],
+   "status": "Verified",
+   "note": "After Ch 1's window; context only."
+  },
+  {
+   "id": "C1-19",
+   "section": "Chapter 1",
+   "author": "National Security Archive",
+   "title": "\"Record of Conversation between Mikhail Gorbachev and James Baker,\" February 9, 1990, briefing book \"NATO Expansion: What Gorbachev Heard\"",
+   "date": "2017-12-12",
+   "urls": [
+    "https://nsarchive.gwu.edu/document/16117-document-06-record-conversation-between"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C1-20",
+   "section": "Chapter 1",
+   "author": "NATO",
+   "title": "\"NATO-Russia: setting the record straight\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/115204.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-01",
+   "section": "Chapter 2",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"Speech and the Following Discussion at the Munich Conference on Security Policy\"",
+   "date": "2007-02-10",
+   "urls": [
+    "http://en.kremlin.ru/events/president/transcripts/24034"
+   ],
+   "status": "Verified",
+   "note": "Read through the Internet Archive copy of 2026-12-13."
+  },
+  {
+   "id": "C2-02",
+   "section": "Chapter 2",
+   "author": "Federal Reserve History",
+   "title": "\"The Great Recession and Its Aftermath\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-03",
+   "section": "Chapter 2",
+   "author": "NATO",
+   "title": "\"Bucharest Summit Declaration,\" paragraph 23",
+   "date": "2008-04-03",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/official_texts_8443.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-04",
+   "section": "Chapter 2",
+   "author": "BBC News",
+   "title": "\"Q&A: Georgia conflict a year on\"",
+   "date": "2009-08-06",
+   "urls": [
+    "http://news.bbc.co.uk/2/mobile/europe/8186356.stm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-05",
+   "section": "Chapter 2",
+   "author": "U.S. Department of State",
+   "title": "Testimony to the Commission on Security and Cooperation in Europe (\"Russia's invasion of Georgia\")",
+   "date": "2008-09-10",
+   "urls": [
+    "https://2001-2009.state.gov/p/eur/rls/rm/109468.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-06",
+   "section": "Chapter 2",
+   "author": "Permanent Court of Arbitration",
+   "title": "\"The South China Sea Arbitration (The Republic of Philippines v. The People's Republic of China),\" Case No. 2013-19",
+   "date": "n.d.",
+   "urls": [
+    "https://pca-cpa.org/en/cases/7/"
+   ],
+   "status": "Verified",
+   "note": "Also the 2016-07-12 award, used at the start of Ch 3."
+  },
+  {
+   "id": "C2-07",
+   "section": "Chapter 2",
+   "author": "CSIS Asia Maritime Transparency Initiative, Gregory Poling",
+   "title": "\"The Legal Challenge of China's Island Building\"",
+   "date": "2015-02-18",
+   "urls": [
+    "https://amti.csis.org/the-legal-challenge-of-chinas-island-building/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-08",
+   "section": "Chapter 2",
+   "author": "UN News",
+   "title": "\"Backing Ukraine's territorial integrity, UN Assembly declares Crimea referendum invalid\"",
+   "date": "2014-03-27",
+   "urls": [
+    "https://news.un.org/en/story/2014/03/464812"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-09",
+   "section": "Chapter 2",
+   "author": "UN Meetings Coverage",
+   "title": "\"Security Council Fails to Adopt Text Urging Member States Not to Recognize Planned 16 March Referendum in Ukraine's Crimea Region\"",
+   "date": "2014-03-15",
+   "urls": [
+    "https://press.un.org/en/2014/sc11319.doc.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-10",
+   "section": "Chapter 2",
+   "author": "UN Digital Library",
+   "title": "General Assembly resolution A/RES/68/262",
+   "date": "2014-03-27",
+   "urls": [
+    "https://digitallibrary.un.org/record/767565"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-11",
+   "section": "Chapter 2",
+   "author": "OHCHR",
+   "title": "\"Report on the human rights situation in Ukraine, 1 February to 31 July 2021\" (32nd report), para. 32",
+   "date": "2021",
+   "urls": [
+    "https://www.ohchr.org/sites/default/files/Documents/Countries/UA/32ndReportUkraine-en.pdf"
+   ],
+   "status": "Verified",
+   "note": "Read through the Internet Archive copy of 2026-11-13."
+  },
+  {
+   "id": "C2-12",
+   "section": "Chapter 2",
+   "author": "UN Human Rights Council / OHCHR",
+   "title": "A/HRC/39/CRP.3, report on the Ilovaisk events in August 2014",
+   "date": "2018-09-19",
+   "urls": [
+    "https://documents.un.org/api/symbol/access?s=A/HRC/39/CRP.3&l=en&t=pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-13",
+   "section": "Chapter 2",
+   "author": "OSCE",
+   "title": "\"Press statement by the Trilateral Contact Group\"",
+   "date": "2014-09-02",
+   "urls": [
+    "https://www.osce.org/home/123124"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-14",
+   "section": "Chapter 2",
+   "author": "UN Security Council",
+   "title": "S/2015/135, Annex I, Minsk Protocol of 5 September 2014",
+   "date": "2015-02-25",
+   "urls": [
+    "https://documents.un.org/doc/undoc/gen/n15/051/44/pdf/n1505144.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-15",
+   "section": "Chapter 2",
+   "author": "Dutch Safety Board (Onderzoeksraad voor Veiligheid)",
+   "title": "\"Crash MH17, 17 July 2014\" (report)",
+   "date": "2015-10-13",
+   "urls": [
+    "https://onderzoeksraad.nl/en/onderzoek/crash-mh17-17-july-2014/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-16",
+   "section": "Chapter 2",
+   "author": "BBC News",
+   "title": "\"MH17 report: Five key findings from the Dutch Safety Board\"",
+   "date": "2015-10-13",
+   "urls": [],
+   "status": "Verified",
+   "note": "No URL recorded."
+  },
+  {
+   "id": "C2-17",
+   "section": "Chapter 2",
+   "author": "NATO",
+   "title": "\"Wales Summit Declaration\"",
+   "date": "2014-09-05",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/official_texts_112964.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C2-18",
+   "section": "Chapter 2",
+   "author": "U.S. Army (American Forces Press Service, Donna Miles)",
+   "title": "\"Panetta Concludes Iraq Mission, Noting Service, Sacrifice\"",
+   "date": "2011-12-16",
+   "urls": [
+    "https://www.army.mil/article/71019/panetta_concludes_iraq_mission_noting_service_sacrifice"
+   ],
+   "status": "Verified",
+   "note": "Public event inside the 2007–2014 span."
+  },
+  {
+   "id": "C2-19",
+   "section": "Chapter 2",
+   "author": "U.S. Department of Defense",
+   "title": "\"Gate Closure,\" photo caption (end of Operation New Dawn, 2011-12-18)",
+   "date": "2011-12-18",
+   "urls": [
+    "https://www.defense.gov/Multimedia/Photos/igphoto/2002013284"
+   ],
+   "status": "Verified",
+   "note": "Public event inside the 2007–2014 span."
+  },
+  {
+   "id": "C3-01",
+   "section": "Chapter 3",
+   "author": "Office of the Director of National Intelligence",
+   "title": "\"Assessing Russian Activities and Intentions in Recent US Elections\"",
+   "date": "2017-01-06",
+   "urls": [
+    "https://www.dni.gov/files/documents/ICA_2017_01.pdf"
+   ],
+   "status": "Verified",
+   "note": "Read through the Internet Archive copy of 2025-11-29."
+  },
+  {
+   "id": "C3-02",
+   "section": "Chapter 3",
+   "author": "Office of the U.S. Trade Representative",
+   "title": "\"USTR Issues Tariffs on Chinese Products in Response to Unfair Trade Practices\"",
+   "date": "2018-06-15",
+   "urls": [
+    "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-03",
+   "section": "Chapter 3",
+   "author": "Federal Register",
+   "title": "\"Notice of Action Pursuant to Section 301\"",
+   "date": "2018-08-16",
+   "urls": [
+    "https://www.federalregister.gov/documents/2018/08/16/2018-17709/notice-of-action-pursuant-to-section-301-chinas-acts-policies-and-practices-related-to-technology"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-04",
+   "section": "Chapter 3",
+   "author": "Office of the U.S. Trade Representative",
+   "title": "\"USTR Finalizes Second Tranche of Tariffs on Chinese Products\"",
+   "date": "2018-08-07",
+   "urls": [
+    "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/august/ustr-finalizes-second-tranche"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-05",
+   "section": "Chapter 3",
+   "author": "Office of the U.S. Trade Representative",
+   "title": "\"USTR Finalizes Tariffs on $200 Billion of Chinese Imports\"",
+   "date": "2018-09-18",
+   "urls": [
+    "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/september/ustr-finalizes-tariffs-200"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-06",
+   "section": "Chapter 3",
+   "author": "Office of the U.S. Trade Representative",
+   "title": "\"Statement by U.S. Trade Representative Robert Lighthizer on Section 301 Action\"",
+   "date": "2018-07-10",
+   "urls": [
+    "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/july/statement-us-trade-representative"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-07",
+   "section": "Chapter 3",
+   "author": "USDA Foreign Agricultural Service",
+   "title": "GAIN report CH18052, China implements Schedule II of the 301 retaliatory tariffs",
+   "date": "2018-08-27",
+   "urls": [
+    "https://apps.fas.usda.gov/newgainapi/api/report/downloadreportbyfilename?filename=China%20Implements%20Schedule%20II%20of%20the%20301%20Retaliatory%20Tariffs_Beijing_China%20-%20Peoples%20Republic%20of_8-27-2018.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-08",
+   "section": "Chapter 3",
+   "author": "Office of the Federal Register",
+   "title": "84 FR 22961, \"Addition of Entities to the Entity List\" (Huawei)",
+   "date": "2019-05-21",
+   "urls": [
+    "https://www.govinfo.gov/app/details/FR-2019-05-21/2019-10616"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-09",
+   "section": "Chapter 3",
+   "author": "U.S. Department of State",
+   "title": "\"U.S. Withdrawal from the INF Treaty on August 2, 2019\"",
+   "date": "2019-08-02",
+   "urls": [
+    "https://2017-2021.state.gov/u-s-withdrawal-from-the-inf-treaty-on-august-2-2019/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-10",
+   "section": "Chapter 3",
+   "author": "World Health Organization",
+   "title": "\"WHO Director-General's opening remarks at the media briefing on COVID-19 – 11 March 2020\"",
+   "date": "2020-03-11",
+   "urls": [
+    "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-media-briefing-on-covid-19---11-march-2020"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-11",
+   "section": "Chapter 3",
+   "author": "Hong Kong Information Services Department (news.gov.hk)",
+   "title": "\"Security law comes into effect\"",
+   "date": "2020-06-30",
+   "urls": [
+    "https://www.news.gov.hk/eng/2020/06/20200630/20200630_230351_787.html"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-12",
+   "section": "Chapter 3",
+   "author": "U.S. Senate Select Committee on Intelligence",
+   "title": "\"Report ... on Russian Active Measures Campaigns and Interference in the 2016 U.S. Election,\" Senate Report 116-290, Volumes 1–5",
+   "date": "2020-08-18",
+   "urls": [
+    "https://www.intelligence.senate.gov/publications/report-select-committee-intelligence-united-states-senate-russian-active-measures",
+    "https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume1.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-13",
+   "section": "Chapter 3",
+   "author": "American Presidency Project",
+   "title": "Joseph R. Biden Jr., \"Statement on the End of United States Military Operations in Afghanistan\"",
+   "date": "2021-08-30",
+   "urls": [
+    "https://www.presidency.ucsb.edu/documents/statement-the-end-united-states-military-operations-afghanistan"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-14",
+   "section": "Chapter 3",
+   "author": "The White House, Sameera Fazili and Peter Harrell",
+   "title": "\"When the Chips Are Down: Preventing and Addressing Supply Chain Disruptions\"",
+   "date": "2021-09-23",
+   "urls": [
+    "https://bidenwhitehouse.archives.gov/briefing-room/blog/2021/09/23/when-the-chips-are-down-preventing-and-addressing-supply-chain-disruptions/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C3-15",
+   "section": "Chapter 3",
+   "author": "European External Action Service",
+   "title": "\"Statement by President von der Leyen on the situation at the border between Poland and Belarus\"",
+   "date": "2021-11-09",
+   "urls": [
+    "https://www.eeas.europa.eu/delegations/belarus/statement-president-von-der-leyen-situation-border-between-poland-and-belarus_en?s=218"
+   ],
+   "status": "Verified",
+   "note": "One possible meaning of \"border troop buildup\"."
+  },
+  {
+   "id": "C4-01",
+   "section": "Chapter 4",
+   "author": "U.S. Department of State, Office of the Historian",
+   "title": "\"NSC-68 and the Korean War,\" A Short History of the Department of State",
+   "date": "n.d.",
+   "urls": [
+    "https://history.state.gov/departmenthistory/short-history/koreanwar"
+   ],
+   "status": "Verified",
+   "note": "Korea echo."
+  },
+  {
+   "id": "C4-02",
+   "section": "Chapter 4",
+   "author": "U.S. Office of Management and Budget (GovInfo)",
+   "title": "Historical Tables, Budget FY2025, Table 3.1",
+   "date": "n.d.",
+   "urls": [
+    "https://www.govinfo.gov/app/details/BUDGET-2025-TAB/BUDGET-2025-TAB-4-1"
+   ],
+   "status": "Verified",
+   "note": "Korea echo. Earlier edition than the FY2027 tables in INV."
+  },
+  {
+   "id": "C4-03",
+   "section": "Chapter 4",
+   "author": "National Archives",
+   "title": "\"Korean War Armistice Agreement, 1953,\" Prologue",
+   "date": "Summer 2003",
+   "urls": [
+    "https://www.archives.gov/publications/prologue/2003/summer/korean-war-armistice"
+   ],
+   "status": "Partly verified",
+   "note": "armistice date verified; Korean War cost figures not yet stated by a gathered source; gap 14 difference stays flagged."
+  },
+  {
+   "id": "C4-04",
+   "section": "Chapter 4",
+   "author": "American Presidency Project",
+   "title": "\"Statement by Press Secretary Jen Psaki on Russian Announcement on Eastern Ukraine\"",
+   "date": "2022-02-21",
+   "urls": [
+    "https://www.presidency.ucsb.edu/documents/statement-press-secretary-jen-psaki-russian-announcement-eastern-ukraine"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-05",
+   "section": "Chapter 4",
+   "author": "Office of the Federal Register",
+   "title": "Compilation of Presidential Documents, \"Remarks on Russia's Actions in Ukraine\"",
+   "date": "2022-02-22",
+   "urls": [
+    "https://www.govinfo.gov/app/details/DCPD-202200100"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-06",
+   "section": "Chapter 4",
+   "author": "deutschland.de (FAZIT, partner of the German Federal Foreign Office)",
+   "title": "\"Federal government halts Nord Stream 2 certification\"",
+   "date": "2022-02-23",
+   "urls": [
+    "https://www.deutschland.de/en/videos/federal-government-halts-nord-stream-2-certification"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-07",
+   "section": "Chapter 4",
+   "author": "Council of the EU",
+   "title": "Press release: EU adopts package of sanctions after Russian recognition of the Donetsk and Luhansk areas",
+   "date": "2022-02-23",
+   "urls": [
+    "https://www.consilium.europa.eu/en/press/press-releases/2022/02/23/russian-recognition-of-the-non-government-controlled-areas-of-the-donetsk-and-luhansk-oblasts-of-ukraine-as-independent-entities-eu-adopts-package-of-sanctions/"
+   ],
+   "status": "Verified",
+   "note": "Contents verified."
+  },
+  {
+   "id": "C4-08",
+   "section": "Chapter 4",
+   "author": "President of Russia (Kremlin)",
+   "title": "Address announcing the \"special military operation\"",
+   "date": "2022-02-24",
+   "urls": [
+    "http://en.kremlin.ru/events/president/news/67843"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-09",
+   "section": "Chapter 4",
+   "author": "Ukraine Ministry of Internal Affairs",
+   "title": "Statement of 2022-02-24",
+   "date": "2022-02-24",
+   "urls": [
+    "https://mvs.gov.ua/en/news/24-liutogo-2022-go"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-10",
+   "section": "Chapter 4",
+   "author": "Miller Center (source: The White House)",
+   "title": "\"February 24, 2022: Remarks on the Russian Invasion of Ukraine\"",
+   "date": "2022-02-24",
+   "urls": [
+    "https://millercenter.org/the-presidency/presidential-speeches/february-24-2022-remarks-russian-invasion-ukraine"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-11",
+   "section": "Chapter 4",
+   "author": "U.S. Department of the Treasury",
+   "title": "\"U.S. Treasury Announces Unprecedented & Expansive Sanctions Against Russia, Imposing Swift and Severe Economic Costs\"",
+   "date": "2022-02-24",
+   "urls": [
+    "https://home.treasury.gov/news/press-releases/jy0608"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-12",
+   "section": "Chapter 4",
+   "author": "European Commission, DG FISMA",
+   "title": "\"EU adopts 2nd package of sanctions against Russia for its illegal war against Ukraine\"",
+   "date": "2022-02-25",
+   "urls": [
+    "https://finance.ec.europa.eu/news/eu-adopts-2nd-package-sanctions-against-russia-its-illegal-war-against-ukraine-2022-02-25_en"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-13",
+   "section": "Chapter 4",
+   "author": "UN Meetings Coverage and Press Releases",
+   "title": "SC/14808, \"Security Council Fails to Adopt Draft Resolution on Ending Ukraine Crisis, as Russian Federation Wields Veto\"",
+   "date": "2022-02-25",
+   "urls": [
+    "https://press.un.org/en/2022/sc14808.doc.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-14",
+   "section": "Chapter 4",
+   "author": "UK Prime Minister's Office",
+   "title": "\"Joint Statement on Further Restrictive Economic Measures: 26 February 2022\"",
+   "date": "2022-02-26",
+   "urls": [
+    "https://www.gov.uk/government/news/joint-statement-on-further-restrictive-economic-measures-26-february-2022"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-15",
+   "section": "Chapter 4",
+   "author": "German History in Documents and Images (GHDI)",
+   "title": "\"'Zeitenwende': Policy Statement by Chancellor Olaf Scholz (February 27, 2022),\" translation",
+   "date": "2022-02-27",
+   "urls": [
+    "https://germanhistorydocs.org/en/a-new-germany-1990-2023/zeitenwende-policy-statement-by-chancellor-olaf-scholz-february-27-2022"
+   ],
+   "status": "Verified",
+   "note": "Also cited for Europe rearming in Ch 6."
+  },
+  {
+   "id": "C4-16",
+   "section": "Chapter 4",
+   "author": "U.S. Department of State, Antony J. Blinken",
+   "title": "\"Additional Measures Against the Russian Financial System\"",
+   "date": "2022-02-28",
+   "urls": [
+    "https://2021-2025.state.gov/additional-measures-against-the-russian-financial-system/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-17",
+   "section": "Chapter 4",
+   "author": "European Commission, DG FISMA",
+   "title": "\"EU adopts 3rd package of sanctions against Russia for its continued illegal war against Ukraine\"",
+   "date": "2022-03-02",
+   "urls": [
+    "https://finance.ec.europa.eu/news/eu-adopts-3rd-package-sanctions-against-russia-its-continued-illegal-war-against-ukraine-2022-03-02_en"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-18",
+   "section": "Chapter 4",
+   "author": "UN General Assembly, President of the 76th session",
+   "title": "\"11th Emergency Special Session (Ukraine) – Statement to Press\"",
+   "date": "2022-03-02",
+   "urls": [
+    "https://www.un.org/pga/76/2022/03/02/11th-emergency-special-session-ukraine-statement-to-press/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C4-19",
+   "section": "Chapter 4",
+   "author": "SIPRI",
+   "title": "\"World military expenditure reaches new record high as European spending surges\"",
+   "date": "2023-04-24",
+   "urls": [
+    "https://www.sipri.org/media/press-release/2023/world-military-expenditure-reaches-new-record-high-european-spending-surges"
+   ],
+   "status": "Verified",
+   "note": "Thread figure for 2022."
+  },
+  {
+   "id": "C5-01",
+   "section": "Chapter 5",
+   "author": "Federal Reserve History",
+   "title": "\"Arthur F. Burns\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.federalreservehistory.org/people/arthur-f-burns"
+   ],
+   "status": "Verified",
+   "note": "1973 echo."
+  },
+  {
+   "id": "C5-02",
+   "section": "Chapter 5",
+   "author": "Federal Reserve History",
+   "title": "\"Paul A. Volcker\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.federalreservehistory.org/people/paul-a-volcker"
+   ],
+   "status": "Verified",
+   "note": "Volcker echo."
+  },
+  {
+   "id": "C5-03",
+   "section": "Chapter 5",
+   "author": "Federal Reserve History",
+   "title": "\"The Great Inflation\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.federalreservehistory.org/essays/great-inflation"
+   ],
+   "status": "Verified",
+   "note": "Volcker echo."
+  },
+  {
+   "id": "C5-04",
+   "section": "Chapter 5",
+   "author": "Board of Governors of the Federal Reserve System",
+   "title": "\"Federal Reserve issues FOMC statement\"",
+   "date": "2022-03-16",
+   "urls": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C5-05",
+   "section": "Chapter 5",
+   "author": "International Energy Agency",
+   "title": "\"IEA confirms member country contributions to second collective action to release oil stocks in response to Russia's invasion of Ukraine\"",
+   "date": "2022-04-07",
+   "urls": [
+    "https://www.iea.org/news/iea-confirms-member-country-contributions-to-second-collective-action-to-release-oil-stocks-in-response-to-russia-s-invasion-of-ukraine"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C5-06",
+   "section": "Chapter 5",
+   "author": "NATO",
+   "title": "\"Enlargement and Article 10\"",
+   "date": "updated 2024-10-03",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/topics_49212.htm"
+   ],
+   "status": "Verified",
+   "note": "Finland/Sweden applications."
+  },
+  {
+   "id": "C5-07",
+   "section": "Chapter 5",
+   "author": "NATO",
+   "title": "\"Relations with Finland\"",
+   "date": "updated 2024-10-03",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/topics_49594.htm"
+   ],
+   "status": "Verified",
+   "note": "Which chapter carries the accession date is still open."
+  },
+  {
+   "id": "C5-08",
+   "section": "Chapter 5",
+   "author": "NATO",
+   "title": "\"Relations with Sweden\"",
+   "date": "updated 2024-03-28",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/topics_52535.htm"
+   ],
+   "status": "Verified",
+   "note": "Which chapter carries the accession date is still open."
+  },
+  {
+   "id": "C5-09",
+   "section": "Chapter 5",
+   "author": "European Commission",
+   "title": "\"REPowerEU Plan,\" COM(2022) 230 final",
+   "date": "2022-05-18",
+   "urls": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52022DC0230"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C5-10",
+   "section": "Chapter 5",
+   "author": "Board of Governors of the Federal Reserve System",
+   "title": "\"Federal Reserve issues FOMC statement\"",
+   "date": "2022-06-15",
+   "urls": [
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C5-11",
+   "section": "Chapter 5",
+   "author": "U.S. Bureau of Labor Statistics",
+   "title": "The Economics Daily, \"Consumer prices up 9.1 percent over the year ended June 2022, largest increase in 40 years\"",
+   "date": "2022-07-18",
+   "urls": [
+    "https://www.bls.gov/opub/ted/2022/consumer-prices-up-9-1-percent-over-the-year-ended-june-2022-largest-increase-in-40-years.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C5-12",
+   "section": "Chapter 5",
+   "author": "NPR",
+   "title": "\"Seismologists suspect explosions damaged undersea pipelines that carry Russian gas\"",
+   "date": "2022-09-27",
+   "urls": [
+    "https://www.npr.org/2022/09/27/1125401980/nord-stream-leaks-explosions-russia-natural-gas-sabotage"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C5-13",
+   "section": "Chapter 5",
+   "author": "Board of Governors of the Federal Reserve System",
+   "title": "\"Federal Reserve issues FOMC statement\"",
+   "date": "2022-12-14",
+   "urls": [
+    "https://web.archive.org/web/20230909051247/https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm"
+   ],
+   "status": "Verified",
+   "note": "Read via Internet Archive copy of 2023-09-09."
+  },
+  {
+   "id": "C6-01",
+   "section": "Chapter 6",
+   "author": "U.S. Senate Historical Office",
+   "title": "\"Sputnik Spurs Passage of the National Defense Education Act\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.senate.gov/artandhistory/history/minute/Sputnik_Spurs_Passage_of_National_Defense_Education_Act.htm"
+   ],
+   "status": "Verified",
+   "note": "Sputnik/NDEA echo."
+  },
+  {
+   "id": "C6-02",
+   "section": "Chapter 6",
+   "author": "U.S. Congress (GovInfo)",
+   "title": "National Defense Education Act, Public Law 85-864 (Statutes at Large 72)",
+   "date": "1958-09-02",
+   "urls": [
+    "https://www.govinfo.gov/content/pkg/STATUTE-72/pdf/STATUTE-72-Pg1580.pdf"
+   ],
+   "status": "Verified",
+   "note": "Sputnik/NDEA echo."
+  },
+  {
+   "id": "C6-03",
+   "section": "Chapter 6",
+   "author": "NATO",
+   "title": "\"Madrid Summit Declaration\"",
+   "date": "2022-06-29",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/official_texts_196951.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-04",
+   "section": "Chapter 6",
+   "author": "The White House",
+   "title": "\"Bills Signed: H.R. 4346\" (CHIPS and Science Act)",
+   "date": "2022-08-09",
+   "urls": [
+    "https://bidenwhitehouse.archives.gov/briefing-room/legislation/2022/08/09/bills-signed-h-r-4346/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-05",
+   "section": "Chapter 6",
+   "author": "The White House",
+   "title": "\"Remarks by President Biden At Signing of H.R. 5376, The Inflation Reduction Act of 2022\"",
+   "date": "2022-08-16",
+   "urls": [
+    "https://bidenwhitehouse.archives.gov/briefing-room/speeches-remarks/2022/08/16/remarks-by-president-biden-at-signing-of-h-r-5376-the-inflation-reduction-act-of-2022/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-06",
+   "section": "Chapter 6",
+   "author": "Bureau of Industry and Security",
+   "title": "\"Commerce Implements New Export Controls on Advanced Computing and Semiconductor Manufacturing Items to the People's Republic of China (PRC)\"",
+   "date": "2022-10-07",
+   "urls": [
+    "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-07",
+   "section": "Chapter 6",
+   "author": "OpenAI",
+   "title": "\"Introducing ChatGPT\"",
+   "date": "2022-11-30",
+   "urls": [
+    "https://openai.com/index/chatgpt/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-08",
+   "section": "Chapter 6",
+   "author": "Government of the Netherlands",
+   "title": "\"Letter to Parliament on additional export control measures concerning advanced semiconductor manufacturing equipment\"",
+   "date": "2023-03-10",
+   "urls": [
+    "https://www.government.nl/documents/2023/03/10/letter-to-parliament-on-additional-export-control-measures-concerning-advanced-semiconductor-manufacturing-equipment"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-09",
+   "section": "Chapter 6",
+   "author": "Ministry of Economy, Trade and Industry (Japan)",
+   "title": "\"Press Conference by Minister Nishimura (Excerpt)\"",
+   "date": "2023-03-31",
+   "urls": [
+    "https://www.meti.go.jp/english/speeches/press_conferences/2023/0331001.html"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-10",
+   "section": "Chapter 6",
+   "author": "Ministry of Economy, Trade and Industry (Japan)",
+   "title": "Summary of the export-control amendment (promulgated 2023-05-23, effective 2023-07-23)",
+   "date": "2023-05-23",
+   "urls": [
+    "https://www.meti.go.jp/policy/anpo/law_document/shourei/20230523_gaiyo.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-11",
+   "section": "Chapter 6",
+   "author": "Staatscourant (Dutch Government Gazette)",
+   "title": "Staatscourant 2023, 18212 (controls enter into force 2023-09-01)",
+   "date": "2023",
+   "urls": [
+    "https://zoek.officielebekendmakingen.nl/stcrt-2023-18212.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-12",
+   "section": "Chapter 6",
+   "author": "NATO",
+   "title": "\"Vilnius Summit Communiqué\"",
+   "date": "2023-07-11",
+   "urls": [
+    "https://www.nato.int/cps/en/natohq/official_texts_217320.htm"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-13",
+   "section": "Chapter 6",
+   "author": "European Commission",
+   "title": "\"European Chips Act,\" Shaping Europe's digital future",
+   "date": "n.d.",
+   "urls": [
+    "https://digital-strategy.ec.europa.eu/en/policies/european-chips-act"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-14",
+   "section": "Chapter 6",
+   "author": "Federal Register, Bureau of Industry and Security",
+   "title": "\"Implementation of Additional Export Controls: Certain Advanced Computing Items; Supercomputer and Semiconductor End Use; Updates and Corrections\" (88 FR 73458)",
+   "date": "2023-10-25",
+   "urls": [
+    "https://www.federalregister.gov/documents/2023/10/25/2023-23055/implementation-of-additional-export-controls-certain-advanced-computing-items-supercomputer-and"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-15",
+   "section": "Chapter 6",
+   "author": "The White House",
+   "title": "\"FACT SHEET: President Biden Issues Executive Order on Safe, Secure, and Trustworthy Artificial Intelligence\"",
+   "date": "2023-10-30",
+   "urls": [
+    "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2023/10/30/fact-sheet-president-biden-issues-executive-order-on-safe-secure-and-trustworthy-artificial-intelligence/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C6-16",
+   "section": "Chapter 6",
+   "author": "SIPRI",
+   "title": "\"Global military spending surges amid war, rising tensions and insecurity\"",
+   "date": "2024-04-22",
+   "urls": [
+    "https://www.sipri.org/media/press-release/2024/global-military-spending-surges-amid-war-rising-tensions-and-insecurity"
+   ],
+   "status": "Verified",
+   "note": "Thread figure for 2023."
+  },
+  {
+   "id": "C7-01",
+   "section": "Chapter 7",
+   "author": "National Archives",
+   "title": "\"President Dwight D. Eisenhower's Farewell Address\"",
+   "date": "1961-01-17",
+   "urls": [
+    "https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address"
+   ],
+   "status": "Verified",
+   "note": "Eisenhower echo."
+  },
+  {
+   "id": "C7-02",
+   "section": "Chapter 7",
+   "author": "John F. Kennedy Presidential Library",
+   "title": "\"Cuban Missile Crisis\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.jfklibrary.org/learn/about-jfk/jfk-in-history/cuban-missile-crisis"
+   ],
+   "status": "Partly verified",
+   "note": "Cuba echo. \"Thirteen days in October 1962\"; start date October 16 not recorded. See P entry for the Office of the Historian page."
+  },
+  {
+   "id": "C7-03",
+   "section": "Chapter 7",
+   "author": "Wikipedia",
+   "title": "\"Cuban Missile Crisis\"",
+   "date": "n.d.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Cuban_Missile_Crisis"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary; it was marked to verify. Official sources now cover the echo."
+  },
+  {
+   "id": "C7-04",
+   "section": "Chapter 7",
+   "author": "U.S. Department of State",
+   "title": "\"2023 – Report On The Reasons That Continued Implementation Of The New START Treaty is in The National Security Interest Of The United States (1247 Report)\"",
+   "date": "2023",
+   "urls": [
+    "https://www.state.gov/2023-report-on-the-reasons-that-continued-implementation-of-the-new-start-treaty-is-in-the-national-security-interest-of-the-united-states-1247-report/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-05",
+   "section": "Chapter 7",
+   "author": "United Nations, Stéphane Dujarric",
+   "title": "\"Statement attributable to the Spokesperson of the Secretary-General regarding the situation in the Middle East\"",
+   "date": "2023-10-07",
+   "urls": [
+    "https://unsco.unmissions.org/sites/default/files/statement_attributable_to_the_spokesperson_of_the_sg_on_the_situation_in_the_middle_east_-_7_oct_2023.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-06",
+   "section": "Chapter 7",
+   "author": "U.S. Department of Defense (DOD News)",
+   "title": "\"Ryder Gives More Detail on How Operation Prosperity Guardian Will Work\"",
+   "date": "2023-12-21",
+   "urls": [
+    "https://www.defense.gov/News/News-Stories/Article/Article/3624836/ryder-gives-more-detail-on-how-operation-prosperity-guardian-will-work"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-07",
+   "section": "Chapter 7",
+   "author": "U.S. Department of Defense (DOD News, Joseph Clark)",
+   "title": "\"U.S., Partners' Forces Strike Houthi Military Targets in Yemen\"",
+   "date": "2024-01-12",
+   "urls": [
+    "https://www.defense.gov/News/News-Stories/Article/Article/3644027/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-08",
+   "section": "Chapter 7",
+   "author": "The White House",
+   "title": "\"Background Press Call by Senior Administration Officials on Iran's Attacks Against the State of Israel\"",
+   "date": "2024-04-14",
+   "urls": [
+    "https://bidenwhitehouse.archives.gov/briefing-room/press-briefings/2024/04/14/background-press-call-by-senior-administration-officials-on-irans-attacks-against-the-state-of-israel/"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 1 of 10."
+  },
+  {
+   "id": "C7-09",
+   "section": "Chapter 7",
+   "author": "Wikipedia",
+   "title": "\"April 2024 Iranian strikes on Israel\"",
+   "date": "n.d.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary; replaced for verification by the White House call of 2024-04-14."
+  },
+  {
+   "id": "C7-10",
+   "section": "Chapter 7",
+   "author": "Global Taiwan Institute, John Dotson and Jonathan Harman",
+   "title": "\"The PLA's Inauguration Gift to President Lai: The Joint Sword 2024A Exercise\"",
+   "date": "2024-06-12",
+   "urls": [
+    "https://globaltaiwan.org/2024/06/the-plas-inauguration-gift-to-president-lai-the-joint-sword-2024a-exercise/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-11",
+   "section": "Chapter 7",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"Order on signing a Treaty on Comprehensive Strategic Partnership between Russia and North Korea\"",
+   "date": "2024-06-18",
+   "urls": [
+    "http://en.special.kremlin.ru/acts/news/74321"
+   ],
+   "status": "Verified",
+   "note": "Correction 2: this is an order on signing; the treaty was signed 2024-06-19."
+  },
+  {
+   "id": "C7-12",
+   "section": "Chapter 7",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"Law on ratification of Russia-DPRK comprehensive strategic partnership treaty\"",
+   "date": "2024-11-09",
+   "urls": [
+    "http://en.special.kremlin.ru/acts/news/75534"
+   ],
+   "status": "Verified",
+   "note": "Correction 2: signed in Pyongyang on June 19, 2024."
+  },
+  {
+   "id": "C7-13",
+   "section": "Chapter 7",
+   "author": "Official publication of legal acts (pravo.gov.ru)",
+   "title": "Russia–DPRK treaty of 19.06.2024, official publication",
+   "date": "2024-12",
+   "urls": [
+    "http://publication.pravo.gov.ru/document/0001202412050001"
+   ],
+   "status": "Partly verified",
+   "note": "Ratified 2024-11-09, in force 2024-12-04. Text is page images only and was not read."
+  },
+  {
+   "id": "C7-14",
+   "section": "Chapter 7",
+   "author": "DPRKnotes",
+   "title": "Unofficial English translation, DPRK–Russia Treaty on Comprehensive Strategic Partnership",
+   "date": "2024-06-20",
+   "urls": [
+    "https://dprknotes.home.blog/2024/06/20/dprk-russia-treaty-on-comprehensive-strategic-partnership-2024-6-19/"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Unofficial translation. Article 4 mutual-aid terms stay unofficial until the official text is read."
+  },
+  {
+   "id": "C7-15",
+   "section": "Chapter 7",
+   "author": "U.S. Department of Defense (DOD News, Jim Garamone)",
+   "title": "\"Pentagon Says 10K North Korean Troops in Kursk Oblast\"",
+   "date": "2024-11-04",
+   "urls": [
+    "https://defense.gov/News/News-Stories/Article/Article/3955757/pentagon-says-10k-north-korean-troops-in-kursk-oblast/"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-16",
+   "section": "Chapter 7",
+   "author": "UN Security Council",
+   "title": "S/PV.9941 (meeting record)",
+   "date": "2025-06-22",
+   "urls": [
+    "https://documents.un.org/api/symbol/access?s=S/PV.9941&l=en&t=pdf"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 3 of 10. Twelve-Day War start (13 June 2025)."
+  },
+  {
+   "id": "C7-17",
+   "section": "Chapter 7",
+   "author": "U.S. Department of Defense (DOD News, Matthew Olay)",
+   "title": "\"Hegseth, Caine Laud Success of U.S. Strike on Iran Nuke Sites\"",
+   "date": "2025-06-22",
+   "urls": [
+    "https://www.defense.gov/News/News-Stories/Article/Article/4222533/hegseth-caine-laud-success-of-us-strike-on-iran-nuke-sites"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 2 of 10. Operation Midnight Hammer."
+  },
+  {
+   "id": "C7-18",
+   "section": "Chapter 7",
+   "author": "Wikipedia",
+   "title": "\"Twelve-Day War\"",
+   "date": "n.d.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Twelve-Day_War"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary. End date June 24, 2025 stays unconfirmed from an official source."
+  },
+  {
+   "id": "C7-19",
+   "section": "Chapter 7",
+   "author": "SIPRI",
+   "title": "\"Global military spending rise continues as European and Asian expenditures surge\"",
+   "date": "2026-04-27",
+   "urls": [
+    "https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge"
+   ],
+   "status": "Verified",
+   "note": "Thread figure for 2025."
+  },
+  {
+   "id": "C7-20",
+   "section": "Chapter 7",
+   "author": "U.S. Department of State, Thomas G. DiNanno",
+   "title": "\"Statement to the Conference on Disarmament\"",
+   "date": "2026-02-06",
+   "urls": [
+    "https://www.state.gov/releases/under-secretary-for-arms-control-and-international-security-affairs/2026/02/statement-to-the-conference-on-disarmament"
+   ],
+   "status": "Verified",
+   "note": "New START expiry 2026-02-05."
+  },
+  {
+   "id": "C7-21",
+   "section": "Chapter 7",
+   "author": "U.S. Central Command",
+   "title": "\"U.S. Forces Launch Operation Epic Fury\"",
+   "date": "2026-02-28",
+   "urls": [
+    "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4418396/us-forces-launch-operation-epic-fury/"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 4 of 10."
+  },
+  {
+   "id": "C7-22",
+   "section": "Chapter 7",
+   "author": "International Energy Agency",
+   "title": "\"IEA Member countries to carry out largest ever oil stock release amid market disruptions from Middle East conflict\"",
+   "date": "2026-03-11",
+   "urls": [
+    "https://www.iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 5 of 10. Correction 5: flows \"impeded\"; correction 6: 400 million barrels."
+  },
+  {
+   "id": "C7-23",
+   "section": "Chapter 7",
+   "author": "International Energy Agency",
+   "title": "\"IEA confirms Member country contributions to collective action to release oil stocks in response to Middle East disruptions\"",
+   "date": "2026-03-19",
+   "urls": [
+    "https://www.iea.org/news/iea-confirms-member-country-contributions-to-collective-action-to-release-oil-stocks-in-response-to-middle-east-disruptions"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 6 of 10. Correction 6: contributions total 426 million barrels including production increases."
+  },
+  {
+   "id": "C7-24",
+   "section": "Chapter 7",
+   "author": "The White House",
+   "title": "\"President Trump Signs Iran Memorandum of Understanding\"",
+   "date": "2026-06-18",
+   "urls": [
+    "https://www.whitehouse.gov/releases/2026/06/president-trump-signs-iran-memorandum-of-understanding/"
+   ],
+   "status": "Partly verified",
+   "note": "Iran war official source 7 of 10. No readable body text. Correction 4: date differs from June 17."
+  },
+  {
+   "id": "C7-25",
+   "section": "Chapter 7",
+   "author": "American Presidency Project",
+   "title": "\"Islamabad Memorandum of Understanding\"",
+   "date": "2026-06-17",
+   "urls": [
+    "https://www.presidency.ucsb.edu/documents/islamabad-memorandum-understanding-between-the-united-states-america-and-the-islamic"
+   ],
+   "status": "Partly verified",
+   "note": "Labeled \"currently a 'draft' document.\" Not one of the 10 official sources."
+  },
+  {
+   "id": "C7-26",
+   "section": "Chapter 7",
+   "author": "International Energy Agency",
+   "title": "Commentary, \"How the energy crisis is redefining energy security in the Middle East and North Africa\"",
+   "date": "2026-11-03",
+   "urls": [
+    "https://www.iea.org/commentaries/how-the-energy-crisis-is-redefining-energy-security-in-the-middle-east-and-north-africa"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 8 of 10."
+  },
+  {
+   "id": "C7-27",
+   "section": "Chapter 7",
+   "author": "International Atomic Energy Agency",
+   "title": "INFCIRC/1432, Iran note verbale",
+   "date": "2026-11",
+   "urls": [
+    "https://www.iaea.org/sites/default/files/2026-11/infcirc1432.pdf"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 9 of 10. Party statement, not neutral."
+  },
+  {
+   "id": "C7-28",
+   "section": "Chapter 7",
+   "author": "U.S. Central Command",
+   "title": "CENTCOM press releases list",
+   "date": "2026-12",
+   "urls": [
+    "https://www.centcom.mil/MEDIA/PRESS-RELEASES/"
+   ],
+   "status": "Verified",
+   "note": "Iran war official source 10 of 10. \"Ongoing naval blockade against Iran\" in December 2026."
+  },
+  {
+   "id": "C7-29",
+   "section": "Chapter 7",
+   "author": "Wikipedia",
+   "title": "\"2026 Iran war\"",
+   "date": "n.d.",
+   "urls": [
+    "https://en.wikipedia.org/wiki/2026_Iran_war"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary; it was marked to verify. Official sources now cover the start."
+  },
+  {
+   "id": "C7-30",
+   "section": "Chapter 7",
+   "author": "The Gulf Ledger",
+   "title": "\"The 2026 Hormuz Crisis: A Timeline\"",
+   "date": "reviewed 2026-12-20",
+   "urls": [
+    "https://thegulfledger.org/explainers/the-2026-hormuz-crisis-a-timeline"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary; it was marked to verify."
+  },
+  {
+   "id": "C7-31",
+   "section": "Chapter 7",
+   "author": "Institute for the Study of War (@TheStudyofWar)",
+   "title": "X thread on Iran seeking longer missile range after the 2026 US-Israel-Iran War (posts 1/2 and 2/2)",
+   "date": "2026-12-03T03:03Z",
+   "urls": [
+    "https://x.com/TheStudyofWar/status/2128324330232721719",
+    "https://x.com/TheStudyofWar/status/2128324360570114113"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "C7-32",
+   "section": "Chapter 7",
+   "author": "Institute for the Study of War and the Critical Threats Project (AEI)",
+   "title": "\"Iran Update, December 2, 2026\"",
+   "date": "2026-12-02",
+   "urls": [
+    "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+    "https://isw.pub/IranUpdate120226"
+   ],
+   "status": "Verified",
+   "note": "Report byline not recorded."
+  },
+  {
+   "id": "INV-01",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 3.1, \"Outlays by Superfunction and Function: 1940–2031\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z1_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-02",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 3.2, \"Outlays by Function and Subfunction: 1962–2031\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist03z2_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-03",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 6.1, \"Composition of Outlays: 1940–2031\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist06z1_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-04",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 9.1, \"Total Investment Outlays for Major Public Physical Capital, Research and Development, and Education and Training: 1962–2027\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist09z1_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-05",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 9.2, \"Major Public Physical Capital Investment Outlays in Current and Constant (FY 2017) Dollars: 1940–2027\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist09z2_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-06",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 9.3, \"Major Public Physical Capital Investment Outlays in Percentage Terms: 1940–2027\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist09z3_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-07",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 9.6, \"Composition of Outlays for Grants for Major Public Physical Capital Investment: 1941–2027\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist09z6_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-08",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 9.7, \"Summary of Outlays for the Conduct of Research and Development: 1949–2027\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist09z7_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-09",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 10.1, \"Gross Domestic Product and Deflators Used in the Historical Tables: 1940–2031\"",
+   "date": "FY2027 Budget",
+   "urls": [
+    "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist10z1_fy2027.xlsx"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-10",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Office of Management and Budget",
+   "title": "Historical Tables, Budget FY2027, Table 9.9, direct federal higher education outlays",
+   "date": "FY2027 Budget",
+   "urls": [],
+   "status": "Verified",
+   "note": "No URL recorded for Table 9.9."
+  },
+  {
+   "id": "INV-11",
+   "section": "Investment vs. military spending thread",
+   "author": "SIPRI",
+   "title": "Military Expenditure Database, April 2026 release, \"SIPRI-Milex-data-1949-2025_v1.2.xlsx\"",
+   "date": "2026-04",
+   "urls": [
+    "https://www.sipri.org/sites/default/files/SIPRI-Milex-data-1949-2025_v1.2.xlsx",
+    "https://www.sipri.org/databases/milex"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-12",
+   "section": "Investment vs. military spending thread",
+   "author": "SIPRI",
+   "title": "\"Trends in World Military Expenditure, 2022,\" Fact Sheet",
+   "date": "2023-04",
+   "urls": [
+    "https://www.sipri.org/sites/default/files/2023-04/2304_fs_milex_2022.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-13",
+   "section": "Investment vs. military spending thread",
+   "author": "SIPRI",
+   "title": "\"Trends in World Military Expenditure, 2023,\" Fact Sheet",
+   "date": "2024-04",
+   "urls": [
+    "https://www.sipri.org/sites/default/files/2024-04/2404_fs_milex_2023.pdf"
+   ],
+   "status": "Verified",
+   "note": "Correction 8: SIPRI count of NATO members at 2% in 2022 is 7 (derived)."
+  },
+  {
+   "id": "INV-14",
+   "section": "Investment vs. military spending thread",
+   "author": "SIPRI",
+   "title": "\"Trends in World Military Expenditure, 2024,\" Fact Sheet",
+   "date": "2025-04",
+   "urls": [
+    "https://www.sipri.org/sites/default/files/2025-04/2504_fs_milex_2024.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-15",
+   "section": "Investment vs. military spending thread",
+   "author": "SIPRI, Liang, Tian, Lopes da Silva, Scarazzato, Karim and Guiberteau Ricard",
+   "title": "\"Trends in World Military Expenditure, 2025,\" Fact Sheet",
+   "date": "2026-04",
+   "urls": [
+    "https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-16",
+   "section": "Investment vs. military spending thread",
+   "author": "NATO",
+   "title": "\"The Secretary General's Annual Report 2025,\" Annex III \"Defence Expenditure of NATO Countries (2014–2025)\"",
+   "date": "2026",
+   "urls": [
+    "https://www.nato.int/content/dam/nato/webready/documents/publications-and-reports/annual-reports/sgar25-en.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-17",
+   "section": "Investment vs. military spending thread",
+   "author": "NATO",
+   "title": "\"Defence Expenditure of NATO Countries (2014–2022),\" Table 3",
+   "date": "2023-03-21",
+   "urls": [
+    "https://www.nato.int/content/dam/nato/legacy-wcm/media_pdf/2023/3/pdf/230321-def-exp-2022-en.pdf"
+   ],
+   "status": "Verified",
+   "note": "Correction 8: 7 Allies at or above 2% in 2022."
+  },
+  {
+   "id": "INV-18",
+   "section": "Investment vs. military spending thread",
+   "author": "Congressional Budget Office",
+   "title": "\"Public Spending on Transportation and Water Infrastructure, 1956 to 2023\"",
+   "date": "2025-02",
+   "urls": [
+    "https://www.cbo.gov/publication/60874"
+   ],
+   "status": "Verified",
+   "note": "Data files read via Internet Archive copies."
+  },
+  {
+   "id": "INV-19",
+   "section": "Investment vs. military spending thread",
+   "author": "National Center for Science and Engineering Statistics (NSF)",
+   "title": "\"U.S. R&D Totaled $892 Billion in 2022; Estimate for 2023 Indicates Further Increase to $940 Billion,\" NSF 25-327",
+   "date": "2025-02-27",
+   "urls": [
+    "https://ncses.nsf.gov/pubs/nsf25327"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-20",
+   "section": "Investment vs. military spending thread",
+   "author": "National Center for Science and Engineering Statistics (NSF)",
+   "title": "\"National Patterns of R&D Resources: 2023–24 Data Update,\" NSF 26-313, Table 1",
+   "date": "2026-02-27",
+   "urls": [
+    "https://ncses.nsf.gov/pubs/nsf26313/assets/nsf26313.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-21",
+   "section": "Investment vs. military spending thread",
+   "author": "World Bank",
+   "title": "World Development Indicators, \"Gross capital formation (% of GDP),\" NE.GDI.TOTL.ZS",
+   "date": "updated 2026-12-16",
+   "urls": [
+    "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-22",
+   "section": "Investment vs. military spending thread",
+   "author": "World Bank",
+   "title": "World Development Indicators, \"Research and development expenditure (% of GDP),\" GB.XPD.RSDV.GD.ZS",
+   "date": "updated 2026-12-16",
+   "urls": [
+    "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-23",
+   "section": "Investment vs. military spending thread",
+   "author": "World Bank",
+   "title": "\"Military expenditure (% of GDP),\" world, MS.MIL.XPND.GD.ZS (source: SIPRI)",
+   "date": "n.d.",
+   "urls": [
+    "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS",
+    "https://api.worldbank.org/v2/country/WLD/indicator/MS.MIL.XPND.GD.ZS?format=json"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-24",
+   "section": "Investment vs. military spending thread",
+   "author": "Federal Highway Administration",
+   "title": "\"The Golden Fleece: Why Was the $27 Billion Estimate So Wrong?\", Highway History",
+   "date": "updated 2023-06-30",
+   "urls": [
+    "https://highways.dot.gov/highway-history/interstate-system/50th-anniversary/golden-fleece-why-was-27-billion-estimate-so"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-25",
+   "section": "Investment vs. military spending thread",
+   "author": "National Archives",
+   "title": "\"National Interstate and Defense Highways Act (1956),\" Milestone Documents",
+   "date": "n.d.",
+   "urls": [
+    "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-26",
+   "section": "Investment vs. military spending thread",
+   "author": "The Planetary Society",
+   "title": "\"How much did the Apollo program cost?\"",
+   "date": "n.d.",
+   "urls": [
+    "https://planetary.org/space-policy/cost-of-apollo"
+   ],
+   "status": "Flagged / Unofficial translation",
+   "note": "Secondary compilation from NASA budget documents."
+  },
+  {
+   "id": "INV-27",
+   "section": "Investment vs. military spending thread",
+   "author": "NASA History",
+   "title": "\"Where No Man Has Gone Before,\" Appendix 2, \"Apollo Funding History\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.nasa.gov/wp-content/uploads/static/history/SP-4214/app2.html"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-28",
+   "section": "Investment vs. military spending thread",
+   "author": "NASA History",
+   "title": "SP-4029, \"Apollo Program Budget Appropriations\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-16_Apollo_Program_Budget_Appropriations.htm"
+   ],
+   "status": "Partly verified",
+   "note": "Correction 7: the derived ~2.2% of federal outlays is not a published figure. Apollo-only share of the federal budget is not yet established."
+  },
+  {
+   "id": "INV-29",
+   "section": "Investment vs. military spending thread",
+   "author": "Central Intelligence Agency",
+   "title": "\"Soviet Spending for Defense: Trends Since 1965 and the Outlook for the 1980s,\" SR 79-10130",
+   "date": "1979-10",
+   "urls": [
+    "https://archive.org/details/cia-readingroom-document-cia-rdp84b00049r001102670016-3"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-30",
+   "section": "Investment vs. military spending thread",
+   "author": "CIA and DIA, for the Joint Economic Committee",
+   "title": "\"The Soviet Economy Under a New Leader\"",
+   "date": "1986-03-19",
+   "urls": [
+    "https://archive.org/download/cia-readingroom-document-cia-rdp87t01145r000100120001-3/cia-rdp87t01145r000100120001-3_text.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-31",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Energy Information Administration",
+   "title": "Monthly Energy Review, Table 7.6, \"Electricity End Use\"",
+   "date": "released 2026-12-22",
+   "urls": [
+    "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.06",
+    "https://www.eia.gov/totalenergy/data/browser/xls.php?tbl=T07.06"
+   ],
+   "status": "Partly verified",
+   "note": "Gap 13: 2025 total differs from Electric Power Annual; cause not yet established."
+  },
+  {
+   "id": "INV-32",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Energy Information Administration",
+   "title": "Electric Power Annual, Table 2.2, \"Sales and Direct Use of Electricity to Ultimate Customers by Sector, by Provider, 2015 through 2025\"",
+   "date": "released 2026-10-21",
+   "urls": [
+    "https://www.eia.gov/electricity/annual/html/epa_02_02.html"
+   ],
+   "status": "Partly verified",
+   "note": "Gap 13: see MER entry."
+  },
+  {
+   "id": "INV-33",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Energy Information Administration",
+   "title": "Electric Power Monthly, Table 5.1",
+   "date": "released 2026-12-22",
+   "urls": [
+    "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_01"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-34",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Energy Information Administration",
+   "title": "Today in Energy, \"Grid infrastructure investments drive increase in utility spending over last two decades\"",
+   "date": "2024-11-18",
+   "urls": [
+    "https://www.eia.gov/todayinenergy/detail.php?id=63724"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-35",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "Press release, \"Record clean energy spending is set to help global energy investment grow by 8% in 2022\"",
+   "date": "2022-06-22",
+   "urls": [
+    "https://www.iea.org/news/record-clean-energy-spending-is-set-to-help-global-energy-investment-grow-by-8-in-2022"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-36",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "\"World Energy Investment 2022,\" Overview and key findings",
+   "date": "2022",
+   "urls": [
+    "https://www.iea.org/reports/world-energy-investment-2022/overview-and-key-findings"
+   ],
+   "status": "Partly verified",
+   "note": "Clean energy over USD 1.4 trillion; fossil split not recorded."
+  },
+  {
+   "id": "INV-37",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "\"World Energy Investment 2023,\" Overview and key findings",
+   "date": "2023",
+   "urls": [
+    "https://www.iea.org/reports/world-energy-investment-2023/overview-and-key-findings"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-38",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "\"World Energy Investment 2024,\" Overview and key findings",
+   "date": "2024",
+   "urls": [
+    "https://www.iea.org/reports/world-energy-investment-2024/overview-and-key-findings"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-39",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "Press release, \"Global energy investment set to rise to $3.3 trillion in 2025 amid economic uncertainty and energy security concerns\"",
+   "date": "2025-06-05",
+   "urls": [
+    "https://www.iea.org/news/global-energy-investment-set-to-rise-to-33-trillion-in-2025-amid-economic-uncertainty-and-energy-security-concerns"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-40",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "\"World Energy Investment 2026,\" Executive Summary",
+   "date": "PDF dated 2026-06-18",
+   "urls": [
+    "https://www.iea.org/files/64594543-cf6e-4fd9-8238-d3cae35daf48/WorldEnergyInvestment2026.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-41",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "\"Key Questions on Energy and AI,\" Executive summary",
+   "date": "2026",
+   "urls": [
+    "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-42",
+   "section": "Investment vs. military spending thread",
+   "author": "International Energy Agency",
+   "title": "Chart, \"Capital expenditures by hyperscalers\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.iea.org/data-and-statistics/charts/capital-expenditures-by-hyperscalers"
+   ],
+   "status": "Partly verified",
+   "note": "No figures in text; company split not recorded."
+  },
+  {
+   "id": "INV-43",
+   "section": "Investment vs. military spending thread",
+   "author": "Lawrence Berkeley National Laboratory, Rand et al.",
+   "title": "\"Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025\"",
+   "date": "2026-05",
+   "urls": [
+    "https://emp.lbl.gov/publications/queued-2026-edition-characteristics"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-44",
+   "section": "Investment vs. military spending thread",
+   "author": "U.S. Government Accountability Office",
+   "title": "GAO-26-109121, \"Semiconductors: Commerce Needs Plan to Meet CHIPS for America R&D Requirements\"",
+   "date": "2026-08",
+   "urls": [
+    "https://files.gao.gov/reports/GAO-26-109121/index.html"
+   ],
+   "status": "Partly verified",
+   "note": "Disbursements verified; outlays by fiscal year not recorded."
+  },
+  {
+   "id": "INV-45",
+   "section": "Investment vs. military spending thread",
+   "author": "Congressional Research Service",
+   "title": "R47202, \"Tax Provisions in the Inflation Reduction Act of 2022 (H.R. 5376)\"",
+   "date": "2022-08-03",
+   "urls": [
+    "https://www.congress.gov/crs_external_products/R/PDF/R47202/R47202.1.pdf"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-46",
+   "section": "Investment vs. military spending thread",
+   "author": "Internal Revenue Service",
+   "title": "\"SOI tax stats - Clean energy tax credit statistics\"",
+   "date": "n.d.",
+   "urls": [
+    "https://www.irs.gov/statistics/soi-tax-stats-clean-energy-tax-credit-statistics"
+   ],
+   "status": "Partly verified",
+   "note": "Only partial tables; total IRA credits claimed not recorded."
+  },
+  {
+   "id": "INV-47",
+   "section": "Investment vs. military spending thread",
+   "author": "Congressional Research Service",
+   "title": "R48152, \"Biden Administration Executive Actions Resulting in Modifications for the Federal Student Loan Programs\"",
+   "date": "updated 2024-12-27",
+   "urls": [
+    "https://www.everycrsreport.com/reports/R48152.html"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-48",
+   "section": "Investment vs. military spending thread",
+   "author": "Stanford Institute for Human-Centered AI",
+   "title": "\"2025 AI Index Report,\" Economy chapter",
+   "date": "2025",
+   "urls": [
+    "https://hai.stanford.edu/ai-index/2025-ai-index-report/economy"
+   ],
+   "status": "Verified",
+   "note": ""
+  },
+  {
+   "id": "INV-49",
+   "section": "Investment vs. military spending thread",
+   "author": "Stanford Institute for Human-Centered AI",
+   "title": "\"2026 AI Index Report,\" Economy",
+   "date": "2026",
+   "urls": [
+    "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
+   ],
+   "status": "Partly verified",
+   "note": "Dollar totals for 2025 and company capex split not on the pages read."
+  }
+ ],
+ "gaps": [
+  {
+   "id": "G-01",
+   "chapter": "Chapter 4",
+   "gap": "Sanctions after 2022-03-02 (oil measures, later packages)",
+   "status": "Open",
+   "next": "Council of the EU sanctions timeline and press releases; U.S. Treasury press releases, February–March 2022 onward",
+   "blocked": "Partly: depends on the Ch 4 / Ch 5 handoff call"
+  },
+  {
+   "id": "G-03",
+   "chapter": "Chapter 4",
+   "gap": "Ukraine martial law decree of 2022-02-24",
+   "status": "Open",
+   "next": "Official Ukrainian legal acts portal (Verkhovna Rada legislation database), presidential decree text",
+   "blocked": "No"
+  },
+  {
+   "id": "G-04",
+   "chapter": "Chapter 4",
+   "gap": "Day-one fighting details (for example Hostomel airport)",
+   "status": "Open",
+   "next": "Ukrainian Ministry of Defence or General Staff official statements; UN or OHCHR reports on the first days",
+   "blocked": "No"
+  },
+  {
+   "id": "G-05",
+   "chapter": "Chapter 4",
+   "gap": "Refugee numbers in the first weeks",
+   "status": "Open, to gather",
+   "next": "UNHCR operational data portal for the Ukraine refugee situation",
+   "blocked": "No"
+  },
+  {
+   "id": "G-06",
+   "chapter": "Chapter 4",
+   "gap": "Productive investment figures for 2022, set against military spending",
+   "status": "Open, to gather",
+   "next": "Covered in part by INV series (OMB, CBO, IEA 2022); see the thread rows below",
+   "blocked": "No"
+  },
+  {
+   "id": "G-07",
+   "chapter": "Chapter 4",
+   "gap": "Korea echo: Korean War cost figures",
+   "status": "Partly verified",
+   "next": "Armistice date is verified (National Archives). For cost: a U.S. government history or budget publication stating the Korean War's dollar cost",
+   "blocked": "No"
+  },
+  {
+   "id": "G-08",
+   "chapter": "Chapter 4",
+   "gap": "Korea echo: Office of the Historian vs. OMB defense share of GDP, 1950–1953",
+   "status": "Open (known difference, left flagged)",
+   "next": "No new source can close it. Keep both figures with their sources, as endnote c13 does",
+   "blocked": "No"
+  },
+  {
+   "id": "G-09",
+   "chapter": "Chapter 5",
+   "gap": "Oil price levels in 2022 (for example Brent above $100)",
+   "status": "Open",
+   "next": "EIA historical spot price series (Brent and WTI daily or monthly)",
+   "blocked": "No"
+  },
+  {
+   "id": "G-10",
+   "chapter": "Chapter 5",
+   "gap": "European gas price peak in 2022",
+   "status": "Open, to gather",
+   "next": "European Commission quarterly gas market reports, or the Agency for the Cooperation of Energy Regulators (ACER) market monitoring reports",
+   "blocked": "No"
+  },
+  {
+   "id": "G-11",
+   "chapter": "Chapter 5",
+   "gap": "EU ban on seaborne Russian crude and the G7 $60 price cap (December 2022)",
+   "status": "Open",
+   "next": "Council of the EU press release on the price cap; European Commission sanctions pages",
+   "blocked": "Partly: sits on the Ch 4 / Ch 5 handoff"
+  },
+  {
+   "id": "G-13",
+   "chapter": "Chapter 5",
+   "gap": "Household energy costs in ordinary life",
+   "status": "Open, to gather",
+   "next": "BLS consumer price index energy series; EIA household energy price data; Eurostat household energy prices",
+   "blocked": "No"
+  },
+  {
+   "id": "G-14",
+   "chapter": "Chapter 5",
+   "gap": "REPowerEU spending amounts",
+   "status": "Open, to gather",
+   "next": "European Commission REPowerEU pages and EU funding documents",
+   "blocked": "No"
+  },
+  {
+   "id": "G-15",
+   "chapter": "Chapter 5",
+   "gap": "IEA 2022 clean energy vs. fossil split",
+   "status": "Partly verified",
+   "next": "IEA World Energy Investment 2022 full report data tables",
+   "blocked": "No"
+  },
+  {
+   "id": "G-16",
+   "chapter": "Chapter 6",
+   "gap": "CHIPS Act award amounts to specific companies",
+   "status": "Partly verified",
+   "next": "GAO-26-109121 gives disbursements and names Intel's share; for the full list: Commerce Department CHIPS award announcements",
+   "blocked": "No"
+  },
+  {
+   "id": "G-17",
+   "chapter": "Chapter 6",
+   "gap": "CHIPS Act actual outlays by fiscal year",
+   "status": "Partly verified",
+   "next": "OMB budget appendix or Public Budget Database outlay lines for CHIPS; Treasury monthly statements",
+   "blocked": "No"
+  },
+  {
+   "id": "G-18",
+   "chapter": "Chapter 6",
+   "gap": "Productive investment totals vs. defense spending for 2022–2023, side by side",
+   "status": "Open, to gather",
+   "next": "INV series already gathered (OMB 9.1, CBO, NSF, SIPRI); the side-by-side table is not yet built",
+   "blocked": "No"
+  },
+  {
+   "id": "G-19",
+   "chapter": "Chapter 6",
+   "gap": "Data-center and AI capex by company, and 2026 AI Index dollar totals",
+   "status": "Partly verified",
+   "next": "Company annual reports or earnings releases (SEC filings) for the five largest technology companies; Stanford AI Index 2026 full report",
+   "blocked": "No"
+  },
+  {
+   "id": "G-20",
+   "chapter": "Chapter 6",
+   "gap": "IRA later revised cost estimates and actual credits claimed",
+   "status": "Open",
+   "next": "CBO or Joint Committee on Taxation revised estimates; IRS Statistics of Income totals when published",
+   "blocked": "No"
+  },
+  {
+   "id": "G-21",
+   "chapter": "Chapter 7",
+   "gap": "Twelve-Day War end date, June 24, 2025",
+   "status": "Partly verified",
+   "next": "UN Security Council meeting records after 2025-06-24; U.S. State Department or DOD statements on the ceasefire",
+   "blocked": "No"
+  },
+  {
+   "id": "G-22",
+   "chapter": "Chapter 7",
+   "gap": "2026 U.S.–Iran memorandum: signing date (June 17 or 18) and official terms",
+   "status": "Partly verified",
+   "next": "Official signed text from the White House or State Department",
+   "blocked": "No"
+  },
+  {
+   "id": "G-23",
+   "chapter": "Chapter 7",
+   "gap": "July 2026 breakdown date of the memorandum",
+   "status": "Open",
+   "next": "CENTCOM or White House statements from July 2026; UN Security Council records",
+   "blocked": "No"
+  },
+  {
+   "id": "G-24",
+   "chapter": "Chapter 7",
+   "gap": "Whether and when the 2026 war formally ended",
+   "status": "Open",
+   "next": "White House, State Department or UN official statements",
+   "blocked": "No"
+  },
+  {
+   "id": "G-25",
+   "chapter": "Chapter 7",
+   "gap": "Cuban Missile Crisis start date, October 16, 1962",
+   "status": "Partly verified",
+   "next": "Office of the Historian FRUS volumes on the crisis, or JFK Library records, for the date Kennedy was told",
+   "blocked": "No"
+  },
+  {
+   "id": "G-26",
+   "chapter": "Chapter 7",
+   "gap": "Drone and new weapons race: production or use figures (Russia, Ukraine, China)",
+   "status": "Open, to gather",
+   "next": "Official defense ministry statements; SIPRI or IISS published reports.",
+   "blocked": "No"
+  },
+  {
+   "id": "G-27",
+   "chapter": "Chapter 7",
+   "gap": "Taiwan: 2022 drills after Pelosi's visit, and later 2024–2025 exercises",
+   "status": "Open, to gather",
+   "next": "Taiwan Ministry of National Defense statements; U.S. Department of Defense China military power report",
+   "blocked": "No"
+  },
+  {
+   "id": "G-28",
+   "chapter": "Chapter 7",
+   "gap": "North Korea–Russia treaty mutual-aid terms",
+   "status": "Flagged / Unofficial translation",
+   "next": "Official Russian publication text (pravo.gov.ru, page images) or an official English text",
+   "blocked": "No"
+  },
+  {
+   "id": "G-30",
+   "chapter": "Chapter 7",
+   "gap": "Productive investment figures for 2023–2026, set against military spending",
+   "status": "Open, to gather",
+   "next": "INV series already gathered (IEA 2023–2026, NSF, Stanford AI Index); side-by-side not yet built",
+   "blocked": "No"
+  },
+  {
+   "id": "G-31",
+   "chapter": "Investment thread",
+   "gap": "China infrastructure investment as a separate series",
+   "status": "Open",
+   "next": "National Bureau of Statistics of China fixed-asset investment series",
+   "blocked": "No"
+  },
+  {
+   "id": "G-32",
+   "chapter": "Investment thread",
+   "gap": "U.S. utility capital spending before 2003",
+   "status": "Open",
+   "next": "EIA or FERC historical financial reports of major utilities",
+   "blocked": "No"
+  },
+  {
+   "id": "G-33",
+   "chapter": "Investment thread",
+   "gap": "EIA 2025 electricity sales differ between Electric Power Annual and Monthly Energy Review",
+   "status": "Open (cause)",
+   "next": "EIA explanatory notes or EIA customer support statement on the difference",
+   "blocked": "No"
+  },
+  {
+   "id": "G-34",
+   "chapter": "Investment thread",
+   "gap": "CBO infrastructure series after 2023",
+   "status": "Partly verified",
+   "next": "Next CBO edition of \"Public Spending on Transportation and Water Infrastructure,\" if published",
+   "blocked": "No"
+  },
+  {
+   "id": "G-35",
+   "chapter": "Investment thread",
+   "gap": "Apollo's peak share of the federal budget",
+   "status": "Partly verified",
+   "next": "NASA historical budget tables giving Apollo alone against total federal outlays",
+   "blocked": "No"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+title: Cold War II
+description: A work-in-progress history of the second Cold War, built from public sources.
+baseurl: /cold-war-ii
+url: https://jay-the-maker.github.io
+repo: https://github.com/jay-the-maker/cold-war-ii
+markdown: kramdown
+timezone: America/Los_Angeles
+exclude:
+  - README.md
+  - scripts
+  - .github

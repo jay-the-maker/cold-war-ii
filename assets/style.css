@@ -191,8 +191,8 @@ body:has(.fp-banner) .masthead,
 body:has(.fp-banner) main,
 body:has(.fp-banner) .site-footer { max-width: 1360px; }
 
-.fp-banner { text-align: center; border-bottom: 1px solid var(--rule); margin-bottom: 12px; }
-.fp-banner h1 { font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: -0.025em; font-size: clamp(2rem, 3.7vw, 3.5rem); line-height: .98; margin: 0 0 8px; }
+.fp-banner { container-type: inline-size; text-align: center; border-bottom: 1px solid var(--rule); margin-bottom: 12px; }
+.fp-banner h1 { font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: -0.025em; font-size: min(3.2cqw, 2.8rem); line-height: .98; margin: 0 0 8px; }
 .fp-banner h1 a { text-decoration: none; }
 .fp-banner p { font-size: .85rem; margin: 0 0 5px; font-style: italic; }
 

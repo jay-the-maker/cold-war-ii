@@ -2477,6 +2477,114 @@
    ],
    "status": "Partly verified",
    "note": "Dollar totals for 2025 and company capex split not on the pages read."
+  },
+  {
+   "id": "NB-01",
+   "section": "Notebook",
+   "author": "Axios",
+   "title": "\"Trump meets with national security team to weigh fresh strikes on Iran\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+   ],
+   "status": "Partly verified",
+   "note": "Read; the account rests on unnamed U.S. officials. No official confirmation of the meeting found."
+  },
+  {
+   "id": "NB-02",
+   "section": "Notebook",
+   "author": "USA TODAY",
+   "title": "\"Trump holds Cabinet-level meeting to weigh restarting Iran strikes\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.usatoday.com/story/news/politics/2026/12/30/trump-cabinet-meeting-iran-war/93428789007/"
+   ],
+   "status": "Partly verified",
+   "note": "Read; cites two U.S. officials. Says the White House did not immediately respond to a request for comment."
+  },
+  {
+   "id": "NB-03",
+   "section": "Notebook",
+   "author": "Reuters (republished by CNA)",
+   "title": "\"Iran warns it is ready for return to war as Trump said to mull resuming strikes\"",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566"
+   ],
+   "status": "Verified",
+   "note": "Read on CNA; the Reuters site itself could not be loaded."
+  },
+  {
+   "id": "NB-04",
+   "section": "Notebook",
+   "author": "Kremlin",
+   "title": "Comment by Aide to the President Yury Ushakov following Vladimir Putin's telephone conversation with US President Donald Trump",
+   "date": "2026-12-30",
+   "urls": [
+    "http://en.kremlin.ru/events/president/news/81764"
+   ],
+   "status": "Verified",
+   "note": "Primary source; gives the Russian account of the call."
+  },
+  {
+   "id": "NB-05",
+   "section": "Notebook",
+   "author": "UPI",
+   "title": "\"Trump speaks to Putin ahead of cease-fire; more POWs released\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.upi.com/Top_News/World-News/2026/12/30/ukraine-trump-talks-putin-cease-fire-prisoner-exchange/3221798651128/"
+   ],
+   "status": "Verified",
+   "note": "Read; quotes Trump's Truth Social post of 2026-12-30."
+  },
+  {
+   "id": "NB-06",
+   "section": "Notebook",
+   "author": "Associated Press (republished by PBS News)",
+   "title": "\"Russia and Ukraine swap more prisoners before brief holiday ceasefire begins\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins"
+   ],
+   "status": "Verified",
+   "note": "Read. Strike targets and casualties are attributed to the governments that reported them."
+  },
+  {
+   "id": "NB-07",
+   "section": "Notebook",
+   "author": "AFP (republished by CNA)",
+   "title": "\"Cuba vows never to 'kneel' before US in wake of airstrike\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576"
+   ],
+   "status": "Verified",
+   "note": "Read. CNA dates the article 2026-12-31 in Singapore time; posted 2026-12-30 in Pacific time."
+  },
+  {
+   "id": "NB-08",
+   "section": "Notebook",
+   "author": "The Guardian",
+   "title": "\"Cuba's foreign minister criticizes Trump's 'Shield of Americas' meeting as 'buying complicity' – as it happened\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+   ],
+   "status": "Verified",
+   "note": "Read; live blog."
+  },
+  {
+   "id": "NB-09",
+   "section": "Notebook",
+   "author": "Bloomberg",
+   "title": "\"China Set to Start With Measured Retaliation Over US Chip Curbs\"",
+   "date": "2026-12-30",
+   "urls": [
+    "https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html"
+   ],
+   "status": "Partly verified",
+   "note": "Read on Yahoo Finance. Future Chinese responses are described by researchers and advisers, not announced by the Chinese government."
   }
  ],
  "gaps": [

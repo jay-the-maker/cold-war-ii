@@ -4,7 +4,7 @@ Machine-readable public estimates behind [../magazine-depth.md](../magazine-dept
 
 | File | Rows | What it holds |
 | --- | --- | --- |
-| munitions.csv | 35 | One row per weapon system per country: stocks, production, cost, range, sources |
+| munitions.csv | 37 | One row per weapon system per country: stocks, production, cost, range, sources |
 | production-inputs.csv | 22 | Factors of production: explosives, propellants, solid rocket motors, critical minerals, metals, shipbuilding, chips, labor, lead times |
 | companies.csv | 60 | Defense primes, neoprimes and state makers |
 | people.csv | 21 | Founders, CEOs and key figures |
@@ -26,7 +26,7 @@ Machine-readable public estimates behind [../magazine-depth.md](../magazine-dept
 
 **chapters** lists the site chapters (Ch 1 to Ch 7) a row belongs to, judged by the chapter's time span and topic.
 
-**confidence** also uses "investor/company claim" (low to medium) for claims from a16z or the companies themselves, and Russian rows distinguish state or company claims from independent reporting. Munitions notes mark "demo claim" and "combat record" where both exist.
+**confidence** also uses "investor/company claim" (low to medium) for claims from a16z or the companies themselves, and Russian rows distinguish state or company claims from independent reporting. Munitions notes mark "demo claim" and "combat record" where both exist. Claims made at defense trade shows (Army forum, Zhuhai Airshow, IDEX, AUSA, Sea-Air-Space, SOF Week, DSEI, Eurosatory) are marked "trade show claim" and are not treated as evidence that a system is fielded.
 
 **flag**: SpaceX and Elon Musk rows carry `flag: Jay disclosure call`. They use widely published public facts only.
 

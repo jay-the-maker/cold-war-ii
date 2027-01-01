@@ -146,3 +146,15 @@ Sources gathered for [magazine-depth.md](magazine-depth.md) and [data/](data/REA
 - Wikipedia, Uran-9: https://en.wikipedia.org/wiki/Uran-9
 - Army Recognition, "Russian Marker UGV robot to operate in friend-or-foe identification mode," 2021-10-27 (company claims via TASS): https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2021/russian-marker-ugv-robot-to-operate-in-friend-or-foe-identification-mode
 - www1.ru, fiber-optic drone "Knyaz Vandal" range versions, 2026-08-15 (company claims via TASS; Russian outlet): https://www1.ru/en/news/2026/08/15/428247-optovolokonnyi-dron-kniaz-vandal-polucil-versii-s-dalnostiu-do-42-km-lineika-modifikacii-rassiriaetsia.html
+
+## 2027-01-01 - Defense trade show sources
+
+- Rostec, "Rosoboronexport Unveils Lancet-E System at Army 2024," 2024-08-13 (state company claim): https://rostec.ru/en/media/news/rosoboronexport-unveils-lancet-e-system-at-army-2024/
+- Army Recognition, Uran-9 at the Army-2016 forum, September 2016 (photo caption in the 2018-07-10 article): https://www.armyrecognition.com/archives/archives-land-defense/2018/strong-failures-of-russian-uran-9-unmanned-ground-vehicle-in-syria
+- CNN, Nectar Gan, "Stealth fighters and a massive mothership drone: The high-tech weapons China unveiled at its largest airshow," 2024-11-19 (Zhuhai Airshow 2024): https://www.cnn.com/2024/11/19/china/china-zhuhai-airshow-new-weapons-intl-hnk
+- European Security & Defence, "IDEX 2025: Heven Drones unveils new hydrogen-powered UAV called the Raider," 2025-02-17: https://euro-sd.com/2025/02/major-news/42653/heven-drones-unveils-raider/
+- Axios, Colin Demarest, "Defense firms unveil new weapons at Sea-Air-Space naval conference," 2025-04-09: https://www.axios.com/2025/04/09/defense-contractors-weapons-seaairspace
+- Shephard, "SOF Week 2025: Teledyne FLIR white paper provides guidance on reusable loitering munitions," 2025-05-06: https://www.shephardmedia.com/news/uv-online/sof-week-2025-teledyne-flir-white-paper-provides-guidance-on-reusable-loitering-munitions/
+- Defense News, "Recap: Highlights from the US Army's 2025 conference in Washington," 2025-10-16 (AUSA 2025, 13 to 15 October): https://www.defensenews.com/recap/ausa/2025/10/16/recap-highlights-from-the-us-armys-2025-conference-in-washington/
+- Nordic Defence Review, "DSEI 2025 – Innovation, Partnerships and New Kit in London": https://nordicdefencereview.com/dsei-2025-innovation-partnerships-and-new-kit-in-london/
+- Janes, Amael Kotlarski, "Eurosatory 2024: OSKAR loitering munition heads to Ukraine," 2024-06-18: https://www.janes.com/osint-insights/defence-news/air/eurosatory-2024-oskar-loitering-munition-heads-to-ukraine

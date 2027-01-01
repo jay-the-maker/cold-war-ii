@@ -10,6 +10,10 @@ permalink: /about/
 
 Cold War II is a work-in-progress history of the second Cold War. It is still gathering material. The aim is to get more right over time, in public.
 
+## Where this stands
+
+This project holds a strong and enduring commitment to peace as the optimal condition for long-term growth and prosperity. The continued belligerence of nations is an idiotic and wasteful pursuit.
+
 ## The truth-seeking standard
 
 - **Primary sources first.** Claims link to primary sources where one exists, such as official statements, treaty texts, laws, UN records and budget tables, and to reporting when one does not.

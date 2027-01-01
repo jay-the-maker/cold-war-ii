@@ -158,3 +158,56 @@ Sources gathered for [magazine-depth.md](magazine-depth.md) and [data/](data/REA
 - Defense News, "Recap: Highlights from the US Army's 2025 conference in Washington," 2025-10-16 (AUSA 2025, 13 to 15 October): https://www.defensenews.com/recap/ausa/2025/10/16/recap-highlights-from-the-us-armys-2025-conference-in-washington/
 - Nordic Defence Review, "DSEI 2025 – Innovation, Partnerships and New Kit in London": https://nordicdefencereview.com/dsei-2025-innovation-partnerships-and-new-kit-in-london/
 - Janes, Amael Kotlarski, "Eurosatory 2024: OSKAR loitering munition heads to Ukraine," 2024-06-18: https://www.janes.com/osint-insights/defence-news/air/eurosatory-2024-oskar-loitering-munition-heads-to-ukraine
+
+## 2027-01-01 - UN true cost research sources
+
+Sources for [theme-un-cost.md](theme-un-cost.md) and [data/un-cost.csv](data/un-cost.csv). Accessed 2027-01-01.
+
+- UN System Chief Executives Board, financial statistics, expenses by entity (CSV): https://unsceb.org/assets/data/FS/expenses_sub_agency.csv
+- UN System Chief Executives Board, financial statistics, revenue (CSV): https://unsceb.org/assets/data/FS/revenue.csv
+- UN System Chief Executives Board, human resources statistics by organization (CSV): https://unsceb.org/assets/data/HR/organization.csv
+- UN System Chief Executives Board, financial statistics notes: https://www.unsystem.org/statistics/financial-statistics/
+- Global Policy Forum, Klaus Hufner, "United Nations: Programme Budget Outlines, 1946-2020": https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf
+- UN General Assembly, budget appropriations for 2021, A/C.5/75/L.19: https://documents.un.org/api/symbol/access?s=A/C.5/75/L.19&l=en&t=pdf
+- UN General Assembly resolution 76/247, budget appropriations for 2022: https://documents.un.org/api/symbol/access?s=A/RES/76/247&l=en&t=pdf
+- UN General Assembly resolution 77/264, budget appropriations for 2023: https://documents.un.org/api/symbol/access?s=A/RES/77/264A-C&l=en&t=pdf
+- UN General Assembly resolution 78/254, budget appropriations for 2024: https://documents.un.org/api/symbol/access?s=A/RES/78/254A-C&l=en&t=pdf
+- UN General Assembly resolution 79/259, budget appropriations for 2025: https://documents.un.org/api/symbol/access?s=A/RES/79/259A-C&l=en&t=pdf
+- UN General Assembly resolution 80/244, budget appropriations for 2026: https://documents.un.org/api/symbol/access?s=A/RES/80/244A-C&l=en&t=pdf
+- IISD SDG Knowledge Hub, "UN's USD 3.45 Billion Budget for 2026 Reflects Deep Cuts," 2026-01-22: https://sdg.iisd.org/news/uns-usd-345-billion-budget-for-2026-reflects-deep-cuts/
+- UN News, UN budget tag page, including "General Assembly adopts trimmed $3.39 billion budget for 2027," 2026-12-31: https://news.un.org/en/tags/un-budget
+- UN News, "General Assembly approves $3.72 billion UN budget for 2025," 2024-12-25: https://news.un.org/en/story/2024/12/1158531
+- UN News, "General Assembly approves $5.4 billion UN peacekeeping budget for 2025-2026," 2025-07-01: https://news.un.org/en/story/2025/07/1165191
+- Congressional Research Service, "United Nations Peacekeeping: Issues for Congress," RL33700, 2011-02-11: https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html
+- Council on Foreign Relations, "How Much Does the U.S. Fund the United Nations?," updated 2026-09-21: https://www.cfr.org/articles/funding-united-nations-what-impact-do-us-contributions-have-un-agencies-and-programs
+- UK House of Commons, Hansard, "League of Nations (Budget)," 1921-11-10: https://api.parliament.uk/historic-hansard/commons/1921/nov/10/league-of-nations-budget
+- UK House of Commons, Hansard, "Expenditure and Contributions," 1931-11-16 (League budgets and staff, 1925 and 1930): https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions
+- UK House of Commons, Hansard, "League of Nations (States' Contributions)," 1938-05-04 (1937 budget): https://api.parliament.uk/historic-hansard/commons/1938/may/04/league-of-nations-states-contributions
+- Wikipedia, Gold franc: https://en.wikipedia.org/wiki/Gold_franc
+- Wikipedia, League of Nations: https://en.wikipedia.org/wiki/League_of_Nations
+- FRED, Consumer Price Index for All Urban Consumers (CPIAUCNS): https://fred.stlouisfed.org/series/CPIAUCNS
+- UN Secretary-General, "Composition of the Secretariat: staff demographics," A/80/508, 2025-10-28: https://documents.un.org/api/symbol/access?s=A/80/508&l=en&t=pdf
+- UN General Assembly, subsidiary organs: https://www.un.org/en/ga/about/subsidiary/index.shtml
+- UN ECOSOC, "Subsidiary Bodies of the Economic and Social Council," background brief, January 2024: https://ecosoc.un.org/sites/default/files/2024-01/background-ecosoc-subsidiary-bodies.pdf
+- UN Security Council, Subsidiary Organs Branch: https://main.un.org/securitycouncil/en/content/subsidiary-organs-branch
+- UN Security Council, sanctions information: https://main.un.org/securitycouncil/en/sanctions/information
+- UN Security Council, Repertoire, working groups: https://main.un.org/securitycouncil/en/content/repertoire/working-groups
+- UN Security Council, Repertoire, standing and ad hoc committees: https://main.un.org/securitycouncil/en/content/repertoire/standing-and-ad-hoc-committees
+- UN80 Initiative, "UN80 Report of the Mandate Implementation Review," 2025-07-31: https://www.un.org/un80-initiative/en/news/un80-report-mandate-implementation-review
+- President of the General Assembly, remarks at the UN80 briefing, 2026-12-18: https://www.un.org/pga/81/documents/speeches/secretary-general-briefing-un80-18-december-2026/
+- Advisory Committee on Administrative and Budgetary Questions, report on Board of Auditors reports for 2024, A/80/485, 2025-12-02: https://www.unicef.org/executiveboard/media/35246/file/A-80-485-Financial-report-UNBOA-2024-ACABQ-EN-ODS.PDF
+- Office of Internal Oversight Services, activities 2024-07-01 to 2025-06-30, A/80/332 (Part I), 2025-08-11: https://documents.un.org/api/symbol/access?s=A/80/332(PartI)&l=en&t=pdf
+- UNHCR, Global Report 2025: https://www.unhcr.org/sites/default/files/2026-06/global-report-2025.pdf
+- UNICEF, humanitarian action annual report 2024, E/ICEF/2025/19, 2025-05-09: https://www.unicef.org/executiveboard/media/30321/file/2025-19-Humanitarian-annual-report_EN-ODS.PDF
+- WFP, annual performance report for 2024, WFP/EB.A/2025/5-C: https://executiveboard.wfp.org/document_download/WFP-0000165529
+- UNDP, statistical annex to the annual report of the Administrator, DP/2025/12/Add.2, 2025-04-16: https://www.undp.org/sites/g/files/zskgke326/files/2025-04/statistical-annex-to-the-annual-report-of-the-administrator_dp-2025-12-add.2.pdf
+- WHO, "Smallpox and its Eradication," chapter 10, The Intensified Smallpox Eradication Programme, 1967-1980: https://biotech.law.lsu.edu/blaw/bt/smallpox/who/red-book/Chp%2010%20-%20459-498.pdf
+- PRIO, Hegre, Hultman and Nygard, "Evaluating the conflict-reducing effect of UN peacekeeping operations," Journal of Politics 81 (1), 2019: https://www.prio.org/publications/11189
+- WHO and UNICEF, "Global childhood vaccination holds steady, yet over 14 million infants remain unvaccinated," 2025-07-15: https://www.unicef.org/press-releases/global-childhood-vaccination-holds-steady-yet-over-14-million-infants-remain
+- UN Security Council, S/PV.4127, briefing by Ingvar Carlsson on the independent inquiry into UN actions during the 1994 Rwanda genocide: https://documents.un.org/api/symbol/access?s=S/PV.4127&l=en&t=pdf
+- UN Secretary-General, "Report of the Secretary-General pursuant to General Assembly resolution 53/35: the fall of Srebrenica," A/54/549: https://documents.un.org/api/symbol/access?s=A/54/549&l=en&t=pdf
+- UN News, "UN's Ban apologizes to people of Haiti, outlines new plan to fight cholera epidemic and help communities," 2016-12-01: https://news.un.org/en/story/2016/12/546732
+- UN DPPA, Peace and Security Data Hub, "Security Council Data - Vetoes Since 1946" (DPPA-SCVETOES), updated 2026-12-30: https://psdata.un.org/dataset/DPPA-SCVETOES
+- Cato Institute, Ted Galen Carpenter, "Pruning the United Nations," 1997-11-18 (critic; libertarian think tank): https://www.cato.org/commentary/pruning-united-nations
+- Better World Campaign, "The High Cost of Cutting UN Funding," 2023-09-18 (defender; advocacy group supporting UN funding): https://betterworldcampaign.org/budget/the-high-cost-of-cutting-un-funding
+- UN DESA Population Division, World Population Prospects 2024, demographic indicators, medium variant (CSV): https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz

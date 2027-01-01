@@ -7,6 +7,7 @@ Gathered public material for Cold War II. This folder is separate from the chapt
 - [1991-coup.md](1991-coup.md): firsthand accounts and contemporary records of the August 1991 Soviet coup attempt.
 - [magazine-depth.md](magazine-depth.md): public estimates of munitions stocks, production and magazine depth for the United States, China, Russia, Iran, Europe and Ukraine, plus the industrial base, companies, people and opportunity costs.
 - [theme-bureaucracy.md](theme-bureaucracy.md): economic inefficiency and bloated government, comparing Soviet planning and the US defense budget and acquisition system.
+- [theme-un-cost.md](theme-un-cost.md): the true cost of the UN (regular, peacekeeping and UN system budgets), compared with the League of Nations, with management, NGO spend, outcomes against spend and a per-capita basic income counterfactual; data in [data/un-cost.csv](data/un-cost.csv).
 - [data/](data/README.md): the same material as CSV and JSON (munitions, production inputs, companies, people, theaters, opportunity costs), with H3 cells for public locations.
 
 Attribute claims to their sources. Mark missing information or unresolved questions as UNAVAILABLE.

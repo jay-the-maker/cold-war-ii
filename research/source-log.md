@@ -64,3 +64,76 @@ Sources:
 - Reuters (republished by Yahoo News), 2027-01-01: https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html
 - Kremlin, 2026-12-31: http://en.kremlin.ru/events/president/news/81786
 - Associated Press (republished by PBS News), 2026-12-31: https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message
+
+## 2027-01-01 - Magazine depth research sources
+
+Sources gathered for [magazine-depth.md](magazine-depth.md) and [data/](data/README.md). Dates are publication dates where known.
+
+- CSIS, "The First Battle of the Next War: Wargaming a Chinese Invasion of Taiwan," January 2023: https://www.csis.org/analysis/first-battle-next-war-wargaming-chinese-invasion-taiwan
+- CSIS, "Empty Bins in a Wartime Environment," January 2023: https://www.csis.org/analysis/empty-bins-wartime-environment-challenge-us-defense-industrial-base
+- CSIS, "China Outpacing U.S. Defense Industrial Base," 2024-03-06: https://www.csis.org/analysis/china-outpacing-us-defense-industrial-base
+- CSIS, "Cost and Value in Air and Missile Defense Intercepts," 2024-02-13: https://www.csis.org/analysis/cost-and-value-air-and-missile-defense-intercepts
+- CSIS, "Last Rounds? Status of Key Munitions at the Iran War Ceasefire," 2026-04-21: https://www.csis.org/analysis/last-rounds-status-key-munitions-iran-war-ceasefire
+- CSIS, "Rebuilding U.S. Missile Inventory: A Multiyear Project," 2026: https://www.csis.org/analysis/rebuilding-us-missile-inventory-multiyear-project
+- CSIS, "Munition Inventories: An Update Amid Renewed War Risk," 2026-11-10: https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk
+- Missile Tracker (secondary compilation of CSIS Table 2): https://missiletracker.info/
+- Stars and Stripes, "Navy fired more than 200 missiles to fight off Red Sea shipping attacks," 2025-01-16: https://www.stripes.com/branches/navy/2025-01-16/houthis-navy-red-sea-missiles-drones-16500246.html
+- US Department of Defense, "Fact Sheet on U.S. Security Assistance to Ukraine," 2025-01-08: https://media.defense.gov/2025/Jan/09/2003626080/-1/-1/1/UKRAINE-FACT-SHEET-JAN-9-2025.PDF
+- Military Times, "Manufacturing woes hamper US 155-mm ammo production," 2026-07-14: https://www.militarytimes.com/news/your-military/2026/07/14/manufacturing-woes-hamper-us-155-mm-ammo-production/
+- TheDefenseWatch, GMLRS production nearly 14,000 a year, 2026-11-12: https://thedefensewatch.com/military-ordnance/lockheed-martin-gmlrs-production-100000-rockets/
+- Army Recognition, GMLRS capacity 14,004 and 19,002, 2026-08-19: https://www.armyrecognition.com/news/army-news/2026/u-s-army-lays-groundwork-for-133-014-gmlrs-rockets-to-expand-himars-firepower-through-2034
+- Department of War, China Military Power Report 2026, released 2026-12-29: https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF
+- Federation of American Scientists, on the 2026 China report: https://fas.org/publication/pentagon-report-says-chinese-warhead-production-continues-at-slower-pace/
+- GlobalWatch, China Military Power Report 2026 comparison, 2027-01-01: https://globalwatch.site/en/china-military-power-report-2026-en/
+- Bloomberg, "How China Is Secretly Building Up Its Missile Program," May 2026: https://www.bloomberg.com/graphics/2026-china-missiles-military-ambitions/
+- Euromaidan Press, on the Estonian Foreign Intelligence Service report, 2026-02-11: https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/
+- Open Source Centre, "On the Bridge," 2026-03-16: https://opensourcecentre.org/research/on-the-bridge
+- Intellinews, Ukrainian intelligence on Russian missile and drone output, 2026-10-21: https://www.intellinews.com/russia-builds-200-missiles-10000-drones-a-month-ukrainian-intelligence-says-477666/
+- CNAS, "Partners in Proliferation," 2026-11-17: https://www.cnas.org/publications/reports/partners-in-proliferation
+- Jerusalem Post, Iran missile estimate cited from the Wall Street Journal, 2026-11-15: https://www.jpost.com/middle-east/iran-news/article-914896
+- Firstpost, on Washington Post report of Iran intelligence assessments, 2026-12-31: https://www.firstpost.com/explainers/has-trumps-war-destroyed-irans-weapons-arsenal-what-new-intel-report-reveals-14070199.html
+- Euractiv, EU meets Ukraine ammunition target, 2025-12-15: https://www.euractiv.com/news/eu-meets-ukraine-ammunition-target-as-overall-aid-plummets/
+- RFE/RL, EU shell production capacity investigation, 2024-07-08: https://www.rferl.org/a/ukraine-weapons-shells-european-union-eu-war-russia-investigation/33025300.html
+- USGS, Mineral Commodity Summaries 2026, antimony: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-antimony.pdf
+- USGS, Mineral Commodity Summaries 2026, aluminum: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-aluminum.pdf
+- Strature, critical minerals shares from USGS MCS 2026, 2026-12-30: https://strature.net/geotech/minerals/
+- Reuters, China suspends ban on gallium, germanium and antimony exports to US, 2025-11-09: https://www.reuters.com/world/china/china-suspends-ban-exports-gallium-germanium-antimony-us-2025-11-09
+- US Army, domestic TNT production contract, 2024-11-08: https://www.army.mil/article/281247/u_s_army_awards_contract_for_domestic_tnt_production
+- Modern War Institute, "An Explosive Problem," 2026-08-18: https://mwi.westpoint.edu/an-explosive-problem-energetics-supply-chain-fragility-and-us-military-readiness/
+- Department of War, $1 billion solid rocket motor investment, 2026-01-13: https://www.defense.gov/News/Releases/Release/Article/4376463/department-of-war-announces-1-billion-direct-to-supplier-investment-to-secure-t
+- L3Harris, Camden solid rocket motor facility, 2026-10-20: https://www.l3harris.com/newsroom/press-release/2026/10/l3harris-opens-next-generation-solid-rocket-motor-facility-boost
+- Fox News, leaked Office of Naval Intelligence shipbuilding slide, 2023-09-14: https://www.foxnews.com/world/chinese-shipbuilding-capacity-over-200-times-greater-than-us-navy-intelligence-says
+- Wikipedia, list of countries by steel production (worldsteel figures): https://en.wikipedia.org/wiki/List_of_countries_by_steel_production
+- McKinsey, "Anchoring maritime talent," 2026-03-10: https://www.mckinsey.com/featured-insights/charts/anchoring-maritime-talent
+- MIT Technology Review, Taiwan silicon shield, 2025-08-15: https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/
+- Lockheed Martin, full year 2025 results, 2026-01-29: https://www.prnewswire.com/news-releases/lockheed-martin-reports-fourth-quarter-and-full-year-2025-financial-results-302673106.html
+- RTX, 2025 results, January 2026: https://www.prnewswire.com/news-releases/rtx-reports-2025-results-and-announces-2026-outlook-302671134.html
+- Northrop Grumman, 2025 results, 2026-01-27: https://www.sec.gov/Archives/edgar/data/1133421/000113342126000002/noc-12312025xearningsrelea.htm
+- Rheinmetall, annual report 2025, 2026-03-11: https://www.rheinmetall.com/en/media/news-watch/news/2026/03/2026-03-11-rheinmetall-presents-annual-report-for-2025
+- Axios, Anduril Ohio plant, 2026-03-18: https://www.axios.com/2026/03/18/palmer-luckey-anduril-arsenal-drones
+- SIPRI, "Global military spending rise continues," 2026-04-27: https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge
+- World Bank, UN, EU and Ukraine, Fifth Rapid Damage and Needs Assessment (RDNA5), 2026: https://www.undp.org/ukraine/publications/ukraine-fifth-rapid-damage-and-needs-assessment-rdna5-february-2022-december-2025
+- Brown University Costs of War, costs of US military activities in the wider Middle East since October 7, 2023: https://costsofwar.watson.brown.edu/paper/WiderMiddleEastCosts
+- Wikipedia articles on companies, people and weapon systems, used for background on roles and headquarters.
+
+## 2027-01-01 - Cost stack, bureaucracy theme, a16z and Russian drone makers
+
+- Military Times, "US Air Force turns to cheaper cruise missiles it can buy by the thousands," 2026-07-15: https://www.militarytimes.com/industry/techwatch/2026/07/15/us-air-force-turns-to-cheaper-cruise-missiles-it-can-buy-by-the-thousand/
+- Anduril, "Anduril Unveils Barracuda-M Family of Cruise Missiles," 2024-09-12 (company claim): https://www.anduril.com/news/anduril-unveils-barracuda
+- 19FortyFive, Castelion Blackbeard cost target, 2026-08-27: https://www.19fortyfive.com/2026/08/the-us-navys-new-blackbeard-mach-5-hypersonic-missile-wins-900000000-deal-targets-just-500k-per-round/
+- a16z, American Dynamism: https://a16z.com/american-dynamism/
+- a16z American Dynamism, "AD 50 2026: Production is Deterrence," 2026-10-29 (investor claims): https://www.a16z.news/p/ad-50-2026-production-is-deterrence
+- Mark Harrison, "Gosplan," 2007: https://warwick.ac.uk/markharrison/public/gosplan2007.pdf
+- CIA, Rush V. Greenslade, "The Many Burdens of Defense in the Soviet Union" (declassified): https://www.cia.gov/resources/csi/static/Many-Burdens-of-Defense.pdf
+- Congressional Research Service, "PPBE Reform Commission Final Report Recommendations: Issues for Congress," IN12372, 2024-05-31: https://www.congress.gov/crs-product/IN12372
+- Commission on PPBE Reform, final report, March 2024: https://ppbereform.senate.gov/finalreport/
+- Breaking Defense, on GAO weapon systems assessment, 2026-07-02: https://breakingdefense.com/2026/07/pentagon-continues-to-struggle-with-key-weapons-development-timelines-gao/
+- Wikipedia, Nunn-McCurdy Amendment: https://en.wikipedia.org/wiki/Nunn%E2%80%93McCurdy_Amendment
+- Wikipedia, Manhattan Project: https://en.wikipedia.org/wiki/Manhattan_Project
+- Wikipedia, Soviet space program: https://en.wikipedia.org/wiki/Soviet_space_program
+- Institute for Science and International Security, "Update: Alabuga's Production Rate of Shahed 136 Drones," 2024-09-26: https://isis-online.org/isis-reports/update-alabugas-production-rate-of-shahed-136-drones
+- Kyiv Independent, investigation of ZALA Aero drone production, 2024-11-21: https://kyivindependent.com/investigation-who-helped-russians-increase-production-of-domestic-attack-drones-despite-sanctions/
+- Wikipedia, Kronshtadt Group: https://en.wikipedia.org/wiki/Kronshtadt_Group
+- Wikipedia, Center for Advanced Unmanned Technologies "Rubicon": https://en.wikipedia.org/wiki/Center_for_Advanced_Unmanned_Technologies_%22Rubicon%22
+- Army Recognition, "Strong failures of Russian Uran-9 unmanned ground vehicle in Syria," 2018-07-10: https://www.armyrecognition.com/archives/archives-land-defense/2018/strong-failures-of-russian-uran-9-unmanned-ground-vehicle-in-syria
+- Euromaidan Press, David Axe, on Russian fiber-optic drones and Chinese supply, 2026-08-06: https://euromaidanpress.com/2026/08/06/unjammable-russian-drones/

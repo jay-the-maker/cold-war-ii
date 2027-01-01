@@ -1,0 +1,1342 @@
+[
+  {
+    "metric": "UN system total expenses",
+    "value": "41.54",
+    "unit": "USD billion, current",
+    "year": "2011",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "40.53",
+    "unit": "USD billion, current",
+    "year": "2012",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "42.49",
+    "unit": "USD billion, current",
+    "year": "2013",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "46.37",
+    "unit": "USD billion, current",
+    "year": "2014",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "48.08",
+    "unit": "USD billion, current",
+    "year": "2015",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "48.76",
+    "unit": "USD billion, current",
+    "year": "2016",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "51.58",
+    "unit": "USD billion, current",
+    "year": "2017",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "52.78",
+    "unit": "USD billion, current",
+    "year": "2018",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "55.61",
+    "unit": "USD billion, current",
+    "year": "2019",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "56.21",
+    "unit": "USD billion, current",
+    "year": "2020",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "60.48",
+    "unit": "USD billion, current",
+    "year": "2021",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "67.45",
+    "unit": "USD billion, current",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "68.50",
+    "unit": "USD billion, current",
+    "year": "2023",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "66.04",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total expenses",
+    "value": "64.58",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system total revenue",
+    "value": "39.64",
+    "unit": "USD billion, current",
+    "year": "2011",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system revenue: assessed contributions",
+    "value": "13.29",
+    "unit": "USD billion, current",
+    "year": "2011",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "33.5 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary core (un-earmarked) contributions",
+    "value": "4.19",
+    "unit": "USD billion, current",
+    "year": "2011",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "10.6 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary non-core (earmarked) contributions",
+    "value": "19.67",
+    "unit": "USD billion, current",
+    "year": "2011",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "49.6 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: revenue from other activities",
+    "value": "2.48",
+    "unit": "USD billion, current",
+    "year": "2011",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "6.3 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system total revenue",
+    "value": "74.30",
+    "unit": "USD billion, current",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system revenue: assessed contributions",
+    "value": "13.37",
+    "unit": "USD billion, current",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "18.0 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary core (un-earmarked) contributions",
+    "value": "6.06",
+    "unit": "USD billion, current",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "8.2 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary non-core (earmarked) contributions",
+    "value": "49.65",
+    "unit": "USD billion, current",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "66.8 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: revenue from other activities",
+    "value": "5.22",
+    "unit": "USD billion, current",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "7.0 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system total revenue",
+    "value": "68.31",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system revenue: assessed contributions",
+    "value": "13.80",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "20.2 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary core (un-earmarked) contributions",
+    "value": "5.34",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "7.8 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary non-core (earmarked) contributions",
+    "value": "41.41",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "60.6 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: revenue from other activities",
+    "value": "7.76",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "11.4 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system total revenue",
+    "value": "63.18",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Summed across all reporting entities. CEB notes that amounts are as reported in each organization's financial statements, without adjustment for transfers between UN organizations, so money passed from one UN body to another can be counted twice."
+  },
+  {
+    "metric": "UN system revenue: assessed contributions",
+    "value": "13.26",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "21.0 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary core (un-earmarked) contributions",
+    "value": "5.50",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "8.7 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: voluntary non-core (earmarked) contributions",
+    "value": "34.93",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "55.3 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system revenue: revenue from other activities",
+    "value": "9.49",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/revenue.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "15.0 percent of UN system revenue that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: humanitarian assistance",
+    "value": "27.23",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "41.2 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: development assistance",
+    "value": "21.27",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "32.2 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: global agenda and specialised assistance",
+    "value": "8.79",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "13.3 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: peace operations",
+    "value": "8.75",
+    "unit": "USD billion, current",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "13.2 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: humanitarian assistance",
+    "value": "25.10",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "38.9 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: development assistance",
+    "value": "22.71",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "35.2 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: global agenda and specialised assistance",
+    "value": "9.08",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "14.1 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN system expenses by function: peace operations",
+    "value": "7.69",
+    "unit": "USD billion, current",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "UN official (CEB financial statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "11.9 percent of UN system expenses that year (calculation from the sources above)."
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "2,411,404,000",
+    "unit": "USD, current; biennium",
+    "year": "1992-1993",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "2,632,435,300",
+    "unit": "USD, current; biennium",
+    "year": "1994-1995",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "2,542,071,900",
+    "unit": "USD, current; biennium",
+    "year": "1996-1997",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "2,488,302,000",
+    "unit": "USD, current; biennium",
+    "year": "1998-1999",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "2,561,186,900",
+    "unit": "USD, current; biennium",
+    "year": "2000-2001",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "2,967,727,800",
+    "unit": "USD, current; biennium",
+    "year": "2002-2003",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "3,655,800,600",
+    "unit": "USD, current; biennium",
+    "year": "2004-2005",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "4,188,772,400",
+    "unit": "USD, current; biennium",
+    "year": "2006-2007",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "4,799,914,500",
+    "unit": "USD, current; biennium",
+    "year": "2008-2009",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "5,416,433,700",
+    "unit": "USD, current; biennium",
+    "year": "2010-2011",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "5,565,067,800",
+    "unit": "USD, current; biennium",
+    "year": "2012-2013",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "5,808,565,500",
+    "unit": "USD, current; biennium",
+    "year": "2014-2015",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "5,682,779,000",
+    "unit": "USD, current; biennium",
+    "year": "2016-2017",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, final appropriation",
+    "value": "5,873,652,300",
+    "unit": "USD, current; biennium",
+    "year": "2018-2019",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. biennium"
+  },
+  {
+    "metric": "UN regular budget, initial appropriation",
+    "value": "3,073,830,500",
+    "unit": "USD, current; annual",
+    "year": "2020",
+    "source_url": "https://archive.globalpolicy.org/images/pdfs/images/pdfs/United_Nations_Programme_Budget_Outlines_1946-2020.pdf",
+    "confidence": "secondary compilation (Global Policy Forum, Klaus Hufner) of UN budget documents",
+    "chapters": "Ch 1-7",
+    "notes": "Biennial budgets until 2019; annual from 2020. annual; initial appropriation"
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,208,080,100",
+    "unit": "USD, current; annual",
+    "year": "2021",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/C.5/75/L.19&l=en&t=pdf",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "Fifth Committee draft resolution on budget appropriations for 2021."
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,121,651,000",
+    "unit": "USD, current; annual",
+    "year": "2022",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/76/247&l=en&t=pdf",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "General Assembly resolution 76/247."
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,396,308,300",
+    "unit": "USD, current; annual",
+    "year": "2023",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/77/264A-C&l=en&t=pdf",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "General Assembly resolution 77/264."
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,588,431,600",
+    "unit": "USD, current; annual",
+    "year": "2024",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/78/254A-C&l=en&t=pdf",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "General Assembly resolution 78/254."
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,717,379,600",
+    "unit": "USD, current; annual",
+    "year": "2025",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/79/259A-C&l=en&t=pdf",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "General Assembly resolution 79/259 A. Resolution C gives 3,743,352,400 including 25,972,800 of additional appropriations for 2024."
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,450,426,300",
+    "unit": "USD, current; annual",
+    "year": "2026",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/80/244A-C&l=en&t=pdf",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "General Assembly resolution 80/244, adopted 2025-12-30. USD 270 million less than the 2025 budget; about 2,900 posts abolished (IISD, 2026-01-22)."
+  },
+  {
+    "metric": "UN regular budget, appropriation",
+    "value": "3,398,408,400",
+    "unit": "USD, current; annual",
+    "year": "2027",
+    "source_url": "https://news.un.org/en/tags/un-budget",
+    "confidence": "UN press",
+    "chapters": "Ch 1-7",
+    "notes": "UN News, 2026-12-31, 'General Assembly adopts trimmed $3.39 billion budget for 2027'. Exact figure from a public post quoting the adopted total; resolution text not checked."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "1.7",
+    "unit": "USD billion, current",
+    "year": "1992",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "3",
+    "unit": "USD billion, current",
+    "year": "1993",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "3",
+    "unit": "USD billion, current",
+    "year": "1994",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "3",
+    "unit": "USD billion, current",
+    "year": "1995",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "1.4",
+    "unit": "USD billion, current",
+    "year": "1996",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "3.6",
+    "unit": "USD billion, current",
+    "year": "2004",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "4.7",
+    "unit": "USD billion, current",
+    "year": "2005",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS: 'went up to $1.7 billion for 1992 and to $3 billion annually for 1993, 1994, and 1995. The total for 1996 went down to $1.4 billion and below $1 billion for 1998.' Later 'reaching $3.6 billion in 2004 and $4.7 billion for 2005'. Calendar or fiscal year basis not stated."
+  },
+  {
+    "metric": "UN peacekeeping expenditures",
+    "value": "below 1",
+    "unit": "USD billion, current",
+    "year": "1998",
+    "source_url": "https://www.everycrsreport.com/files/20110211_RL33700_e4ef045b79836f85e5bc77a4c38ea92203f16525.html",
+    "confidence": "secondary (US Congressional Research Service, RL33700, 2011-02-11)",
+    "chapters": "Ch 1-7",
+    "notes": "CRS says the total went 'below $1 billion for 1998'."
+  },
+  {
+    "metric": "UN peacekeeping budget, approved",
+    "value": "5.59",
+    "unit": "USD billion, current; fiscal year",
+    "year": "2024-2025",
+    "source_url": "https://news.un.org/en/story/2025/07/1165191",
+    "confidence": "UN press",
+    "chapters": "Ch 7",
+    "notes": "UN News 2025-07-01: 'Last year, the peacekeeping budget stood at $5.59 billion for 14 operations'."
+  },
+  {
+    "metric": "UN peacekeeping budget, approved",
+    "value": "5.38",
+    "unit": "USD billion, current; fiscal year",
+    "year": "2025-2026",
+    "source_url": "https://news.un.org/en/story/2025/07/1165191",
+    "confidence": "UN press",
+    "chapters": "Ch 7",
+    "notes": "Approved 2025-06-30 for 12 missions, logistics centres and the support account. Nearly 70,000 military, police and civilian personnel deployed."
+  },
+  {
+    "metric": "UN unpaid assessments, regular budget",
+    "value": "about 2.8",
+    "unit": "USD billion",
+    "year": "2026-04-30",
+    "source_url": "https://www.cfr.org/articles/funding-united-nations-what-impact-do-us-contributions-have-un-agencies-and-programs",
+    "confidence": "think tank citing UN document (Council on Foreign Relations, updated 2026-09-21)",
+    "chapters": "Ch 7",
+    "notes": "CFR: of nearly $2.8 billion, the United States owes about $2 billion, China $429 million, Japan $152 million, Venezuela $40 million. Peacekeeping unpaid assessments about $3.5 billion, US more than $2.3 billion."
+  },
+  {
+    "metric": "League of Nations budget estimate, total",
+    "value": "21,250,000",
+    "unit": "gold francs",
+    "year": "1921",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1921/nov/10/league-of-nations-budget",
+    "confidence": "primary (UK House of Commons written answer)",
+    "chapters": "background (before Ch 1)",
+    "notes": "Estimate for calendar year 1921, including the ILO (7,010,000 gold francs, 32.98 percent). About USD 4.10 million at the time, about USD 77.2 million in November 2026 dollars (calculation from the sources above)."
+  },
+  {
+    "metric": "League of Nations budget estimate, total",
+    "value": "20,873,945",
+    "unit": "gold francs",
+    "year": "1922",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1921/nov/10/league-of-nations-budget",
+    "confidence": "primary (UK House of Commons written answer)",
+    "chapters": "background (before Ch 1)",
+    "notes": "Estimate; Hansard notes gold francs at 21 to the pound. About USD 4.03 million at the time, about USD 80.8 million in November 2026 dollars."
+  },
+  {
+    "metric": "League of Nations expenditure, Secretariat and special organisations",
+    "value": "6,586,060",
+    "unit": "gold francs",
+    "year": "1925",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": "From the Budgets of the League for 1925 and 1930, as given by Anthony Eden."
+  },
+  {
+    "metric": "League of Nations expenditure, total including ILO and Court",
+    "value": "11,639,599",
+    "unit": "gold francs",
+    "year": "1925",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": "Secretariat and special organisations, International Labour Office, and the Court (Hansard labels it 'Permanent Court of Arbitration')."
+  },
+  {
+    "metric": "League of Nations staff, Secretariat and special organisations",
+    "value": "498",
+    "unit": "people",
+    "year": "1925",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": ""
+  },
+  {
+    "metric": "League of Nations staff, total including ILO and Court",
+    "value": "876",
+    "unit": "people",
+    "year": "1925",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": ""
+  },
+  {
+    "metric": "League of Nations expenditure, Secretariat and special organisations",
+    "value": "8,886,667",
+    "unit": "gold francs",
+    "year": "1930",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": "From the Budgets of the League for 1925 and 1930, as given by Anthony Eden."
+  },
+  {
+    "metric": "League of Nations expenditure, total including ILO and Court",
+    "value": "15,004,125",
+    "unit": "gold francs",
+    "year": "1930",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": "Secretariat and special organisations, International Labour Office, and the Court (Hansard labels it 'Permanent Court of Arbitration')."
+  },
+  {
+    "metric": "League of Nations staff, Secretariat and special organisations",
+    "value": "666",
+    "unit": "people",
+    "year": "1930",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": ""
+  },
+  {
+    "metric": "League of Nations staff, total including ILO and Court",
+    "value": "1,097",
+    "unit": "people",
+    "year": "1930",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer citing League budgets)",
+    "chapters": "background (before Ch 1)",
+    "notes": ""
+  },
+  {
+    "metric": "League of Nations budget voted, total including ILO and Court",
+    "value": "23,347,302",
+    "unit": "gold francs",
+    "year": "1937",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1938/may/04/league-of-nations-states-contributions",
+    "confidence": "primary (UK House of Commons written answer)",
+    "chapters": "background (before Ch 1)",
+    "notes": "Financial period ending 1937-12-31. 2,062,479.70 gold francs came from the 1935 surplus. About USD 7.63 million at the time (at USD 35 per ounce of gold), about USD 178.2 million in November 2026 dollars (calculation from the sources above)."
+  },
+  {
+    "metric": "League of Nations contributions unpaid, 1920-1930",
+    "value": "14,264,607.53",
+    "unit": "gold francs",
+    "year": "1930",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "primary (UK House of Commons written answer)",
+    "chapters": "background (before Ch 1)",
+    "notes": "China alone owed 9,227,795.88 gold francs. Eden: about 500,000 pounds at par."
+  },
+  {
+    "metric": "League of Nations members at greatest extent",
+    "value": "58",
+    "unit": "member states",
+    "year": "1934-09-28 to 1935-02-23",
+    "source_url": "https://en.wikipedia.org/wiki/League_of_Nations",
+    "confidence": "encyclopedia",
+    "chapters": "background (before Ch 1)",
+    "notes": "United States never joined."
+  },
+  {
+    "metric": "League of Nations budget in November 2026 dollars, total",
+    "value": "43.0",
+    "unit": "USD million, November 2026 dollars",
+    "year": "1925",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "calculation from the sources above",
+    "chapters": "background (before Ch 1)",
+    "notes": "11,639,599 gold francs x 0.290322 g gold per franc x USD 20.67 per troy ounce / 31.1034768 g x (336.040 / 17.542). Gold franc gold content from Wikipedia 'Gold franc'; CPI-U from FRED CPIAUCNS."
+  },
+  {
+    "metric": "League of Nations budget in November 2026 dollars, total",
+    "value": "58.3",
+    "unit": "USD million, November 2026 dollars",
+    "year": "1930",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1931/nov/16/expenditure-and-contributions",
+    "confidence": "calculation from the sources above",
+    "chapters": "background (before Ch 1)",
+    "notes": "15,004,125 gold francs, same method, CPI 1930 annual average 16.7."
+  },
+  {
+    "metric": "League of Nations budget in November 2026 dollars, total",
+    "value": "178.2",
+    "unit": "USD million, November 2026 dollars",
+    "year": "1937",
+    "source_url": "https://api.parliament.uk/historic-hansard/commons/1938/may/04/league-of-nations-states-contributions",
+    "confidence": "calculation from the sources above",
+    "chapters": "background (before Ch 1)",
+    "notes": "23,347,302 gold francs x 0.290322 x USD 35 / 31.1034768 x (336.040 / 14.383). Uses the post-1934 US gold price of USD 35 per ounce. At the pre-1934 price of USD 20.67 the result would be about USD 105.2 million."
+  },
+  {
+    "metric": "UN Secretariat staff, all-staff population",
+    "value": "35,231",
+    "unit": "people",
+    "year": "2024-12-31",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/80/508&l=en&t=pdf",
+    "confidence": "UN official (A/80/508)",
+    "chapters": "Ch 7",
+    "notes": "All categories and appointment types. Down 4.2 percent (1,526) from 2023."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "106274",
+    "unit": "people",
+    "year": "2017",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "107600",
+    "unit": "people",
+    "year": "2018",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "111300",
+    "unit": "people",
+    "year": "2019",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "114324",
+    "unit": "people",
+    "year": "2020",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "116359",
+    "unit": "people",
+    "year": "2021",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "123369",
+    "unit": "people",
+    "year": "2022",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "131462",
+    "unit": "people",
+    "year": "2023",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "131557",
+    "unit": "people",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, all reporting organizations",
+    "value": "120635",
+    "unit": "people",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 1-7",
+    "notes": "Sum of staff counts reported to CEB by the organizations listed that year; coverage of organizations varies by year."
+  },
+  {
+    "metric": "UN system staff, UN Secretariat entities",
+    "value": "32353",
+    "unit": "people",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/HR/organization.csv",
+    "confidence": "UN official (CEB human resources statistics)",
+    "chapters": "Ch 7",
+    "notes": "CEB count for 'UN' entities; differs from the Secretariat's own all-staff count because of timing and coverage."
+  },
+  {
+    "metric": "General Assembly subsidiary organs listed",
+    "value": "66",
+    "unit": "bodies",
+    "year": "retrieved 2027-01-01",
+    "source_url": "https://www.un.org/en/ga/about/subsidiary/index.shtml",
+    "confidence": "UN official directory, counted by this project",
+    "chapters": "Ch 1-7",
+    "notes": "Boards 7, commissions 7, committees 32, Assembly and councils 3, working groups and other 17. The directory still lists some ad hoc bodies created for finished tasks. Excludes the six Main Committees."
+  },
+  {
+    "metric": "General Assembly Main Committees",
+    "value": "6",
+    "unit": "committees",
+    "year": "retrieved 2027-01-01",
+    "source_url": "https://www.un.org/en/ga/about/subsidiary_organs.shtml",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": ""
+  },
+  {
+    "metric": "ECOSOC subsidiary and related bodies listed",
+    "value": "28",
+    "unit": "bodies",
+    "year": "brief dated 2024-01 (PDF created 2024-03-25)",
+    "source_url": "https://ecosoc.un.org/sites/default/files/2024-01/background-ecosoc-subsidiary-bodies.pdf",
+    "confidence": "UN official list, counted by this project",
+    "chapters": "Ch 1-7",
+    "notes": "5 regional commissions, 8 functional commissions, 9 expert bodies, 2 standing committees, 1 ad hoc body, 3 other related bodies."
+  },
+  {
+    "metric": "Security Council sanctions committees listed",
+    "value": "15",
+    "unit": "committees",
+    "year": "retrieved 2027-01-01",
+    "source_url": "https://main.un.org/securitycouncil/en/sanctions/information",
+    "confidence": "UN official",
+    "chapters": "Ch 1-7",
+    "notes": "Page: 'Today, there are 15 sanctions regimes'; 31 established since 1966; 10 monitoring groups support 11 of the 15 committees."
+  },
+  {
+    "metric": "Security Council other committees listed",
+    "value": "7",
+    "unit": "committees",
+    "year": "retrieved 2027-01-01",
+    "source_url": "https://main.un.org/securitycouncil/en/content/subsidiary-organs-branch",
+    "confidence": "UN official pages, counted by this project",
+    "chapters": "Ch 1-7",
+    "notes": "Counter-Terrorism Committee, 1540 Committee, Military Staff Committee, and 4 standing committees (meetings away from Headquarters, associate membership, admission of new members, rules and procedures)."
+  },
+  {
+    "metric": "Security Council working groups active through 2025",
+    "value": "5",
+    "unit": "working groups",
+    "year": "Repertoire coverage to 2025",
+    "source_url": "https://main.un.org/securitycouncil/en/content/repertoire/working-groups",
+    "confidence": "UN official Repertoire, counted by this project",
+    "chapters": "Ch 1-7",
+    "notes": "Ad Hoc WG on Conflict Prevention and Resolution in Africa; WG on Children and Armed Conflict; WG pursuant to resolution 1566 (2004); WG on Peacekeeping Operations; Informal WG on Documentation and Other Procedural Questions. Two more informal working groups are listed through 2024 only."
+  },
+  {
+    "metric": "Mandates in UN resolutions since 1946",
+    "value": "over 40,000",
+    "unit": "resolutions containing mandates",
+    "year": "2025-07-31",
+    "source_url": "https://www.un.org/un80-initiative/en/news/un80-report-mandate-implementation-review",
+    "confidence": "UN official (UN80 Initiative)",
+    "chapters": "Ch 7",
+    "notes": "UN80: 'mandates included in over 40,000 resolutions'. The General Assembly President on 2026-12-18 referred to 'more than 4,000 active mandates'."
+  },
+  {
+    "metric": "Board of Auditors: fraud and presumptive fraud cases reported",
+    "value": "1,140",
+    "unit": "cases",
+    "year": "2024",
+    "source_url": "https://www.unicef.org/executiveboard/media/35246/file/A-80-485-Financial-report-UNBOA-2024-ACABQ-EN-ODS.PDF",
+    "confidence": "UN official (ACABQ report A/80/485 on Board of Auditors findings)",
+    "chapters": "Ch 7",
+    "notes": "Up from 700 in 2022. Potential losses estimated at USD 64.8 million; recoveries USD 0.4 million."
+  },
+  {
+    "metric": "Board of Auditors: potential losses from fraud and presumptive fraud",
+    "value": "64.8",
+    "unit": "USD million",
+    "year": "2024",
+    "source_url": "https://www.unicef.org/executiveboard/media/35246/file/A-80-485-Financial-report-UNBOA-2024-ACABQ-EN-ODS.PDF",
+    "confidence": "UN official (A/80/485)",
+    "chapters": "Ch 7",
+    "notes": ""
+  },
+  {
+    "metric": "Board of Auditors: outstanding recommendations",
+    "value": "310",
+    "unit": "recommendations",
+    "year": "2024-12-31",
+    "source_url": "https://www.unicef.org/executiveboard/media/35246/file/A-80-485-Financial-report-UNBOA-2024-ACABQ-EN-ODS.PDF",
+    "confidence": "UN official (A/80/485)",
+    "chapters": "Ch 7",
+    "notes": "18 entities; implementation rate of outstanding recommendations 51.60 percent; peacekeeping lowest at 26.42 percent, UNICEF highest at 83.87 percent."
+  },
+  {
+    "metric": "Regular budget cash ratio",
+    "value": "0.31",
+    "unit": "ratio",
+    "year": "2024-12-31",
+    "source_url": "https://www.unicef.org/executiveboard/media/35246/file/A-80-485-Financial-report-UNBOA-2024-ACABQ-EN-ODS.PDF",
+    "confidence": "UN official (A/80/485)",
+    "chapters": "Ch 7",
+    "notes": "0.69 at end of 2022, 0.11 at end of 2023. Administration borrowed USD 606.88 million in 2024 from reserves."
+  },
+  {
+    "metric": "OCHA humanitarian trust fund cash balances",
+    "value": "1.44",
+    "unit": "USD billion",
+    "year": "2024-12-31",
+    "source_url": "https://www.unicef.org/executiveboard/media/35246/file/A-80-485-Financial-report-UNBOA-2024-ACABQ-EN-ODS.PDF",
+    "confidence": "UN official (A/80/485)",
+    "chapters": "Ch 7",
+    "notes": "Board noted one sampled country pooled fund held USD 82.72 million while health facilities were suspended."
+  },
+  {
+    "metric": "OIOS oversight reports issued",
+    "value": "305",
+    "unit": "reports",
+    "year": "2024-07-01 to 2025-06-30",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/80/332(PartI)&l=en&t=pdf",
+    "confidence": "UN official (A/80/332 Part I)",
+    "chapters": "Ch 7",
+    "notes": "Excluding peace operations. 576 recommendations; estimated savings and recoveries USD 4.2 million."
+  },
+  {
+    "metric": "UNHCR expenditure through funded partners",
+    "value": "877",
+    "unit": "USD million",
+    "year": "2025",
+    "source_url": "https://www.unhcr.org/sites/default/files/2026-06/global-report-2025.pdf",
+    "confidence": "UN official (UNHCR Global Report 2025)",
+    "chapters": "Ch 7",
+    "notes": "1,220 partners, 23 percent of UNHCR expenditure of USD 3.830 billion. International NGOs USD 351.7 million, national NGOs USD 416.9 million, governments USD 103.8 million, UN organizations USD 4.4 million. NGOs together about USD 768.6 million, about 20.1 percent of UNHCR expenditure (calculation from the sources above)."
+  },
+  {
+    "metric": "UNICEF cash transferred to humanitarian partners",
+    "value": "850.4",
+    "unit": "USD million",
+    "year": "2024",
+    "source_url": "https://www.unicef.org/executiveboard/media/30321/file/2025-19-Humanitarian-annual-report_EN-ODS.PDF",
+    "confidence": "UN official (E/ICEF/2025/19)",
+    "chapters": "Ch 7",
+    "notes": "USD 386.6 million (45.5 percent) went to local and national civil society organizations. Partners are not all NGOs."
+  },
+  {
+    "metric": "WFP NGO partners",
+    "value": "927",
+    "unit": "partners",
+    "year": "2024",
+    "source_url": "https://executiveboard.wfp.org/document_download/WFP-0000165529",
+    "confidence": "UN official (WFP annual performance report 2024)",
+    "chapters": "Ch 7",
+    "notes": "'nearly two thirds of WFP's assistance on the ground was implemented by or jointly with NGO partners'. Dollar amount through NGOs: UNAVAILABLE in this report."
+  },
+  {
+    "metric": "UNDP programme expenses by responsible party: NGOs",
+    "value": "330.5",
+    "unit": "USD million",
+    "year": "2024",
+    "source_url": "https://www.undp.org/sites/g/files/zskgke326/files/2025-04/statistical-annex-to-the-annual-report-of-the-administrator_dp-2025-12-add.2.pdf",
+    "confidence": "UN official, unaudited figures (DP/2025/12/Add.2)",
+    "chapters": "Ch 7",
+    "notes": "International NGOs USD 188.470 million plus national NGOs USD 141.993 million, of USD 4,564.768 million programme expenses, about 7.2 percent (calculation from the sources above). By executing entity, NGOs account for only USD 35.0 million, because UNDP itself executes most programmes."
+  },
+  {
+    "metric": "UN system expenditure through NGOs, all organizations",
+    "value": "UNAVAILABLE",
+    "unit": "USD",
+    "year": "",
+    "source_url": "",
+    "confidence": "gap",
+    "chapters": "Ch 1-7",
+    "notes": "No system-wide total of UN money flowing to NGOs as implementing partners was found in CEB statistics or the Secretary-General's funding reports reviewed."
+  },
+  {
+    "metric": "Smallpox eradication, international expenditure",
+    "value": "97,969,737",
+    "unit": "USD, then current",
+    "year": "1967-1979",
+    "source_url": "https://biotech.law.lsu.edu/blaw/bt/smallpox/who/red-book/Chp%2010%20-%20459-498.pdf",
+    "confidence": "primary (WHO, Smallpox and its Eradication, chapter 10)",
+    "chapters": "background (before Ch 1)",
+    "notes": "Of which USD 33.6 million from the WHO regular budget. WHO certified eradication in May 1980. Spending by endemic countries themselves is not included."
+  },
+  {
+    "metric": "Peacekeeping simulated lives saved",
+    "value": "150,000",
+    "unit": "lives, simulation",
+    "year": "2001-2013",
+    "source_url": "https://www.prio.org/publications/11189",
+    "confidence": "academic model (Hegre, Hultman and Nygard, Journal of Politics 2019)",
+    "chapters": "Ch 1-7",
+    "notes": "Simulation: if the UN had invested USD 200 billion in PKOs with strong mandates, major armed conflict would have been reduced by up to two thirds relative to a scenario without PKOs and 150,000 lives would have been saved. A model result, not a count."
+  },
+  {
+    "metric": "Infants receiving three DTP doses",
+    "value": "about 109 million",
+    "unit": "children; 85 percent",
+    "year": "2024",
+    "source_url": "https://www.unicef.org/press-releases/global-childhood-vaccination-holds-steady-yet-over-14-million-infants-remain",
+    "confidence": "UN official (WHO and UNICEF)",
+    "chapters": "Ch 7",
+    "notes": "Global coverage by national programmes; not attributable to the UN alone. 14.3 million zero-dose children."
+  },
+  {
+    "metric": "Haiti cholera deaths",
+    "value": "more than 9,000",
+    "unit": "deaths; about 788,000 people affected",
+    "year": "2010-2016",
+    "source_url": "https://news.un.org/en/story/2016/12/546732",
+    "confidence": "UN press",
+    "chapters": "Ch 1-7",
+    "notes": "Ban Ki-moon, 2016-12-01: 'We simply did not do enough with regard to the cholera outbreak and its spread in Haiti.'"
+  },
+  {
+    "metric": "Security Council vetoed decisions",
+    "value": "73",
+    "unit": "vetoed drafts or decisions",
+    "year": "1991-01-01 to 2026-12-23",
+    "source_url": "https://psdata.un.org/dataset/DPPA-SCVETOES",
+    "confidence": "UN official dataset (DPPA), counted by this project",
+    "chapters": "Ch 1-7",
+    "notes": "91 individual veto casts: Russia/USSR 45, United States 26, China 20, France 0, United Kingdom 0. Dataset updated 2026-12-30. Counts rows dated 1991 or later; first is 1993-05-11."
+  },
+  {
+    "metric": "World population, 1 July",
+    "value": "8,161,972,572",
+    "unit": "people",
+    "year": "2024",
+    "source_url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+    "confidence": "UN official (World Population Prospects 2024, medium variant)",
+    "chapters": "Ch 7",
+    "notes": "World total, used as a proxy for the population of UN member states; it includes people in non-member territories."
+  },
+  {
+    "metric": "World population, 1 July",
+    "value": "8,231,613,070",
+    "unit": "people",
+    "year": "2025",
+    "source_url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+    "confidence": "UN official (World Population Prospects 2024, medium variant)",
+    "chapters": "Ch 7",
+    "notes": "World total, used as a proxy for the population of UN member states; it includes people in non-member territories."
+  },
+  {
+    "metric": "World population, 1 July",
+    "value": "8,301,678,396",
+    "unit": "people",
+    "year": "2026",
+    "source_url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+    "confidence": "UN official (World Population Prospects 2024, medium variant)",
+    "chapters": "Ch 7",
+    "notes": "World total, used as a proxy for the population of UN member states; it includes people in non-member territories."
+  },
+  {
+    "metric": "UBI counterfactual: UN system expenses per person",
+    "value": "8.09",
+    "unit": "USD per person per year",
+    "year": "2024",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "calculation from the sources above",
+    "chapters": "Ch 7",
+    "notes": "USD 66,039,034,290 / 8,161,972,572 = USD 8.09 per person per year, about USD 0.022 per day."
+  },
+  {
+    "metric": "UBI counterfactual: UN system expenses per person",
+    "value": "7.85",
+    "unit": "USD per person per year",
+    "year": "2025",
+    "source_url": "https://unsceb.org/assets/data/FS/expenses_sub_agency.csv",
+    "confidence": "calculation from the sources above",
+    "chapters": "Ch 7",
+    "notes": "USD 64,580,424,635 / 8,231,613,070 = USD 7.85 per person per year, about USD 0.021 per day."
+  },
+  {
+    "metric": "UBI counterfactual: regular budget per person",
+    "value": "0.42",
+    "unit": "USD per person per year",
+    "year": "2026",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/80/244A-C&l=en&t=pdf",
+    "confidence": "calculation from the sources above",
+    "chapters": "Ch 7",
+    "notes": "USD 3,450,426,300 / 8,301,678,396 = USD 0.42."
+  },
+  {
+    "metric": "UBI counterfactual: peacekeeping budget per person",
+    "value": "0.65",
+    "unit": "USD per person per year",
+    "year": "2025-2026",
+    "source_url": "https://news.un.org/en/story/2025/07/1165191",
+    "confidence": "calculation from the sources above",
+    "chapters": "Ch 7",
+    "notes": "USD 5.38 billion / 8,231,613,070 = USD 0.65."
+  },
+  {
+    "metric": "UBI counterfactual: regular plus peacekeeping budgets per person",
+    "value": "1.06",
+    "unit": "USD per person per year",
+    "year": "2026",
+    "source_url": "https://documents.un.org/api/symbol/access?s=A/RES/80/244A-C&l=en&t=pdf",
+    "confidence": "calculation from the sources above",
+    "chapters": "Ch 7",
+    "notes": "(USD 3,450,426,300 + USD 5.38 billion) / 8,301,678,396 = USD 1.06. Mixes a calendar-year and a fiscal-year budget."
+  }
+]

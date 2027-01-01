@@ -150,3 +150,25 @@ Those ten days were only the opening blast. Sanctions and defense announcements 
 43. The White House (Inflation Reduction Act, 2022-08-16, $369 billion climate and energy security investment); Congressional Research Service, citing preliminary Joint Committee on Taxation estimate of 2022-07-30 ($258.0 billion Subtitle D energy tax revenue reduction over FY2022–FY2031).
 44. International Energy Agency, "World Energy Investment 2022," Overview and key findings, https://www.iea.org/reports/world-energy-investment-2022/overview-and-key-findings
 45. The White House, CHIPS and Science Act (2022-08-09, $54.2 billion appropriation and 25% investment tax credit).
+
+<div class="chapter-research-box" markdown="1">
+
+## Research notes for this chapter
+
+Drawn from the public estimates in [research/magazine-depth.md](https://github.com/jay-the-maker/cold-war-ii/blob/main/research/magazine-depth.md) and [research/data](https://github.com/jay-the-maker/cold-war-ii/tree/main/research/data).
+
+**People in this chapter**
+
+- Sergey Chemezov, general director of Rostec, Russia's state defense conglomerate. ([Wikipedia](https://en.wikipedia.org/wiki/Rostec))
+
+**The arsenal and the factories**
+
+- Before the war in Ukraine, US Patriot interceptor production was around 300 a year, with half going to the United States and half to allies. ([CSIS, November 2026](https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk))
+- Russian factories produced about 400,000 shells, mortar rounds and rockets in 2021, the year before the invasion. ([Estonian intelligence, via Euromaidan Press, 2026-02-11](https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/))
+- The Pentagon's fact sheet of 2025-01-08 lists more than 3,000,000 155 mm rounds committed to Ukraine since the invasion. ([US Department of Defense](https://media.defense.gov/2025/Jan/09/2003626080/-1/-1/1/UKRAINE-FACT-SHEET-JAN-9-2025.PDF))
+
+**Opportunity cost**
+
+- US security assistance committed to Ukraine, more than $66.5 billion by 2025-01-08, is about 34 percent of the $195 billion in direct damage to Ukraine estimated by RDNA5. Calculation from the sources above. ([Pentagon fact sheet](https://media.defense.gov/2025/Jan/09/2003626080/-1/-1/1/UKRAINE-FACT-SHEET-JAN-9-2025.PDF); [RDNA5](https://www.undp.org/ukraine/publications/ukraine-fifth-rapid-damage-and-needs-assessment-rdna5-february-2022-december-2025))
+
+</div>

@@ -181,3 +181,19 @@ The pipes were still connected, but nobody mistook them for neutral anymore. Two
 43. The White House (Inflation Reduction Act, 2022-08-16, $369 billion climate and energy security investment); Congressional Research Service, citing preliminary Joint Committee on Taxation estimate of 2022-07-30 ($258.0 billion Subtitle D energy tax revenue reduction over FY2022–FY2031).
 44. International Energy Agency, "World Energy Investment 2022," Overview and key findings, https://www.iea.org/reports/world-energy-investment-2022/overview-and-key-findings
 45. The White House, CHIPS and Science Act (2022-08-09, $54.2 billion appropriation and 25% investment tax credit).
+
+<div class="chapter-research-box" markdown="1">
+
+## Research notes for this chapter
+
+Drawn from the public estimates in [research/magazine-depth.md](https://github.com/jay-the-maker/cold-war-ii/blob/main/research/magazine-depth.md) and [research/data](https://github.com/jay-the-maker/cold-war-ii/tree/main/research/data).
+
+**People in this chapter**
+
+No person in the research data is tied to this chapter's period.
+
+**The arsenal and the factories**
+
+- Taiwan produces more than 90 percent of the world's most advanced chips, a concentration that sits behind the hardware chokepoint of this period. ([MIT Technology Review, 2025-08-15](https://www.technologyreview.com/2025/08/15/1121358/taiwan-silicon-shield-tsmc-china-chip-manufacturing/))
+
+</div>

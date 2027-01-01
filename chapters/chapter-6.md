@@ -197,3 +197,22 @@ On October 7, 2023, eighteen days before the United States published its updated
 53. National Archives, "President Dwight D. Eisenhower's Farewell Address," https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address.
 54. SIPRI, "Global military spending rise continues as European and Asian expenditures surge," 2026-04-27, https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge; SIPRI Fact Sheet, "Trends in World Military Expenditure, 2025," April 2026, as in note 42.
 55. U.S. Energy Information Administration, Electric Power Annual, "With Data for 2025," released 2026-10-21, Table 2.2, https://www.eia.gov/electricity/annual/html/epa_02_02.html
+
+<div class="chapter-research-box" markdown="1">
+
+## Research notes for this chapter
+
+Drawn from the public estimates in [research/magazine-depth.md](https://github.com/jay-the-maker/cold-war-ii/blob/main/research/magazine-depth.md) and [research/data](https://github.com/jay-the-maker/cold-war-ii/tree/main/research/data).
+
+**People in this chapter**
+
+- Armin Papperger, CEO of Rheinmetall. ([Wikipedia](https://en.wikipedia.org/wiki/Armin_Papperger))
+- Sergey Chemezov, general director of Rostec. ([Wikipedia](https://en.wikipedia.org/wiki/Rostec))
+
+**The arsenal and the factories**
+
+- In CSIS wargames of a Chinese invasion of Taiwan, the United States expended its entire global inventory of LRASMs, about 450 missiles, within the first week in every iteration. ([CSIS, January 2023](https://www.csis.org/analysis/first-battle-next-war-wargaming-chinese-invasion-taiwan))
+- CSIS (March 2024) found China acquiring high-end weapons systems and equipment five to six times faster than the United States, with shipbuilding capacity roughly 230 times larger. ([CSIS](https://www.csis.org/analysis/china-outpacing-us-defense-industrial-base))
+- Russian shell, mortar and rocket output reached about 3.5 million in 2023. ([Estonian intelligence, via Euromaidan Press, 2026-02-11](https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/))
+
+</div>

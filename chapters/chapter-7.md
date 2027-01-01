@@ -202,3 +202,32 @@ World military spending had reached 2.5 percent of world GDP in 2025, its highes
 53. National Archives, "President Dwight D. Eisenhower's Farewell Address," https://www.archives.gov/milestone-documents/president-dwight-d-eisenhowers-farewell-address.
 54. SIPRI, "Global military spending rise continues as European and Asian expenditures surge," 2026-04-27, https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge; SIPRI Fact Sheet, "Trends in World Military Expenditure, 2025," April 2026, as in note 42.
 55. U.S. Energy Information Administration, Electric Power Annual, "With Data for 2025," released 2026-10-21, Table 2.2, https://www.eia.gov/electricity/annual/html/epa_02_02.html
+
+<div class="chapter-research-box" markdown="1">
+
+## Research notes for this chapter
+
+Drawn from the public estimates in [research/magazine-depth.md](https://github.com/jay-the-maker/cold-war-ii/blob/main/research/magazine-depth.md) and [research/data](https://github.com/jay-the-maker/cold-war-ii/tree/main/research/data).
+
+**People in this chapter**
+
+- Jim Taiclet, chairman, president and CEO of Lockheed Martin. ([Lockheed Martin, 2026-01-29](https://www.prnewswire.com/news-releases/lockheed-martin-reports-fourth-quarter-and-full-year-2025-financial-results-302673106.html))
+- Kathy Warden, chair, CEO and president of Northrop Grumman. ([Northrop Grumman, 2026-01-27](https://www.sec.gov/Archives/edgar/data/1133421/000113342126000002/noc-12312025xearningsrelea.htm))
+- Palmer Luckey, co-founder of Anduril Industries. ([Axios, 2026-03-18](https://www.axios.com/2026/03/18/palmer-luckey-anduril-arsenal-drones))
+- Armin Papperger, CEO of Rheinmetall. ([Rheinmetall, 2026-03-11](https://www.rheinmetall.com/en/media/news-watch/news/2026/03/2026-03-11-rheinmetall-presents-annual-report-for-2025))
+- Sergey Chemezov, general director of Rostec. ([Wikipedia](https://en.wikipedia.org/wiki/Rostec))
+
+**The arsenal and the factories**
+
+- CSIS estimates that in the Iran war the United States expended between a third and two-thirds of key munition inventories, including an estimated two-thirds of prewar Patriot interceptors. ([CSIS, 2026-11-10](https://www.csis.org/analysis/munition-inventories-update-amid-renewed-war-risk))
+- Lockheed Martin plans to raise PAC-3 MSE production to 2,000 a year by 2030, up from around 600. (Same source.)
+- Russian factories produced roughly 7 million shells, mortar rounds and rockets in 2025. ([Estonian intelligence, via Euromaidan Press, 2026-02-11](https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/))
+- US officials cited intelligence assessments that Iran still had 1,500 to 2,500 missiles. ([Jerusalem Post, 2026-11-15](https://www.jpost.com/middle-east/iran-news/article-914896))
+- The 2026 China Military Power Report counts 650 DF-26-class intermediate-range missiles. ([Department of War, 2026-12-29](https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF))
+
+**Opportunity cost**
+
+- An SM-2 interceptor at about $2.1 million against a Houthi drone reported at $2,000 is about 1,050 to 1. Calculation from the sources above. ([Stars and Stripes, 2025-01-16](https://www.stripes.com/branches/navy/2025-01-16/houthis-navy-red-sea-missiles-drones-16500246.html); [CSIS, 2024-02-13](https://www.csis.org/analysis/cost-and-value-air-and-missile-defense-intercepts))
+- World military spending in 2025, $2,887 billion, was about 4.9 times Ukraine's estimated 10-year recovery and reconstruction needs of $588 billion. Calculation from the sources above. ([SIPRI, 2026-04-27](https://www.sipri.org/media/press-release/2026/global-military-spending-rise-continues-european-and-asian-expenditures-surge); [RDNA5](https://www.undp.org/ukraine/publications/ukraine-fifth-rapid-damage-and-needs-assessment-rdna5-february-2022-december-2025))
+
+</div>

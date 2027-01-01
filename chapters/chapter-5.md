@@ -136,3 +136,22 @@ The energy and inflation shock of 2022 set the stage for the next front of the c
 43. The White House (Inflation Reduction Act, 2022-08-16, $369 billion climate and energy security investment); Congressional Research Service, citing preliminary Joint Committee on Taxation estimate of 2022-07-30 ($258.0 billion Subtitle D energy tax revenue reduction over FY2022–FY2031).
 44. International Energy Agency, "World Energy Investment 2022," Overview and key findings, https://www.iea.org/reports/world-energy-investment-2022/overview-and-key-findings
 45. The White House, CHIPS and Science Act (2022-08-09, $54.2 billion appropriation and 25% investment tax credit).
+
+<div class="chapter-research-box" markdown="1">
+
+## Research notes for this chapter
+
+Drawn from the public estimates in [research/magazine-depth.md](https://github.com/jay-the-maker/cold-war-ii/blob/main/research/magazine-depth.md) and [research/data](https://github.com/jay-the-maker/cold-war-ii/tree/main/research/data).
+
+**People in this chapter**
+
+- Armin Papperger, CEO of Rheinmetall. ([Wikipedia](https://en.wikipedia.org/wiki/Armin_Papperger))
+- Sergey Chemezov, general director of Rostec. ([Wikipedia](https://en.wikipedia.org/wiki/Rostec))
+
+**The arsenal and the factories**
+
+- Russian output of shells, mortar rounds and rockets rose from about 400,000 in 2021 to 3.5 million in 2023, according to Estonian intelligence. ([Euromaidan Press, 2026-02-11](https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/))
+- Russian daily shell use peaked at up to 60,000 rounds a day during the spring 2022 offensive. (Same source.)
+- Rheinmetall said in June 2024 that Western production capacity was not designed for these quantities. ([RFE/RL, 2024-07-08](https://www.rferl.org/a/ukraine-weapons-shells-european-union-eu-war-russia-investigation/33025300.html))
+
+</div>

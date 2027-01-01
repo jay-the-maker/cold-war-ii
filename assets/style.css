@@ -262,3 +262,8 @@ body:has(.fp-banner) .site-footer { max-width: 1360px; }
  .fp-index ol { columns: 1; }
  .map-label { font-size: 21px; stroke-width: 4px; }
 }
+
+/* Research notes box at the end of each chapter */
+.chapter-research-box { border: 2px solid var(--rule); padding: 8px 14px 4px; margin: 2em 0 1em; }
+.chapter-research-box h2 { text-align: center; margin: 0.2em 0 0.4em; padding-bottom: 5px; border-bottom: 1px solid var(--rule); font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.chapter-research-box li { margin-bottom: 0.35em; }

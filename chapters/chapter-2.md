@@ -178,3 +178,19 @@ By the end of 2014, Russia had fought a war in Georgia and annexed Crimea, war c
 38. Dutch Safety Board, "Crash MH17, 17 July 2014," report published 2015-10-13, https://onderzoeksraad.nl/en/onderzoek/crash-mh17-17-july-2014/.
 39. BBC News report on the Dutch Safety Board findings: about 16 military planes and helicopters shot down in the weeks before; 160 flights over the area on the day.
 40. NATO, "Wales Summit Declaration," 2014-09-05, https://www.nato.int/cps/en/natohq/official_texts_112964.htm.
+
+<div class="chapter-research-box" markdown="1">
+
+## Research notes for this chapter
+
+Drawn from the public estimates in [research/magazine-depth.md](https://github.com/jay-the-maker/cold-war-ii/blob/main/research/magazine-depth.md) and [research/data](https://github.com/jay-the-maker/cold-war-ii/tree/main/research/data).
+
+**People in this chapter**
+
+No person in the research data is tied to this chapter's period.
+
+**The arsenal and the factories**
+
+- By 2006, all US production of the explosive RDX had come down to one site, the Holston Army Ammunition Plant in Kingsport, Tennessee, from five civilian plants in 1980. ([Modern War Institute, 2026-08-18](https://mwi.westpoint.edu/an-explosive-problem-energetics-supply-chain-fragility-and-us-military-readiness/))
+
+</div>

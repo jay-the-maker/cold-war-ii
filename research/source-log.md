@@ -47,3 +47,20 @@ Sources:
 - AFP (republished by CNA), 2026-12-30: https://www.channelnewsasia.com/world/cuba-vows-never-kneel-us-in-wake-airstrike-6743576
 - The Guardian, 2026-12-30: https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates
 - Bloomberg, 2026-12-30: https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html
+
+## 2027-01-01 - Developments of 2026-12-31
+
+What happened, per reporting (full text on the notebook page, entry 2027-01-01):
+
+- **Iran.** On 2026-12-31 at Mar-a-Lago, Trump said there were no "imminent" plans for new strikes on Iran but that "they're misbehaving," and that he would not announce a strike in advance. CNN, citing unnamed sources, reported that options include a strike on Pickaxe Mountain. Iran's on-the-record reply: UNAVAILABLE. (CNN, 2026-12-31)
+- **Russia and Ukraine.** The two-day New Year truce (from late 2026-12-30) had no major airstrikes, per Reuters, but each side accused the other of thousands of violations; Ukraine's General Staff said six civilians were killed. Reuters could not verify either side's counts. Putin's New Year address thanked Russians for "nationwide support" of the war and told troops "together, we shall prevail!" (Reuters, 2027-01-01; Kremlin, 2026-12-31)
+- **China and Taiwan.** Xi's New Year message (CCTV, 2026-12-31) called on "more of our fellow compatriots in Taiwan" to join "the great cause of our motherland's reunification," with no timeline, and praised the November Shenzhen meeting with Trump and Putin. (AP, 2026-12-31)
+
+Open: whether Trump orders new Iran strikes (UNAVAILABLE); a third holiday truce (UNAVAILABLE); China's response when the chip law takes effect 2027-01-02 (UNAVAILABLE).
+
+Sources:
+
+- CNN, 2026-12-31: https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike
+- Reuters (republished by Yahoo News), 2027-01-01: https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html
+- Kremlin, 2026-12-31: http://en.kremlin.ru/events/president/news/81786
+- Associated Press (republished by PBS News), 2026-12-31: https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message

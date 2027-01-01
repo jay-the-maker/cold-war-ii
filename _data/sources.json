@@ -2585,6 +2585,54 @@
    ],
    "status": "Partly verified",
    "note": "Read on Yahoo Finance. Future Chinese responses are described by researchers and advisers, not announced by the Chinese government."
+  },
+  {
+   "id": "NB-10",
+   "section": "Notebook",
+   "author": "CNN",
+   "title": "\"Trump says no 'imminent' plans to strike Iran but warns regime is 'misbehaving'\"",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
+   ],
+   "status": "Verified",
+   "note": "Read. Options under consideration are from unnamed sources."
+  },
+  {
+   "id": "NB-11",
+   "section": "Notebook",
+   "author": "Reuters (republished by Yahoo News)",
+   "title": "\"Russia, Ukraine accuse each other of thousands of New Year truce violations\"",
+   "date": "2027-01-01",
+   "urls": [
+    "https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html"
+   ],
+   "status": "Partly verified",
+   "note": "Read. Reuters could not verify either side's violation counts."
+  },
+  {
+   "id": "NB-12",
+   "section": "Notebook",
+   "author": "President of Russia (Kremlin)",
+   "title": "\"New Year Address to the Nation\"",
+   "date": "2026-12-31",
+   "urls": [
+    "http://en.kremlin.ru/events/president/news/81786"
+   ],
+   "status": "Verified",
+   "note": "Read; official English text."
+  },
+  {
+   "id": "NB-13",
+   "section": "Notebook",
+   "author": "Associated Press (republished by PBS News)",
+   "title": "\"Xi calls on more people in Taiwan to join 'reunification' cause in New Year message\"",
+   "date": "2026-12-31",
+   "urls": [
+    "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+   ],
+   "status": "Verified",
+   "note": "Read."
   }
  ],
  "gaps": [

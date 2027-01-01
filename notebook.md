@@ -10,6 +10,23 @@ permalink: /notebook/
 
 Dated notes on events as they are reported, kept separate from the chapters. Each claim is attributed to the reporting it comes from.
 
+## 2027-01-01: Iran, the New Year truce in Ukraine, and Xi on Taiwan {#2027-01-01}
+
+Covering 2026-12-31 and the morning of 2027-01-01, Pacific time. What happened, per reporting:
+
+- **Iran.** On the evening of 2026-12-31, before a New Year's party at Mar-a-Lago, President Donald Trump said there were no "imminent" plans for new strikes on Iran, but said, "They're misbehaving. They're really misbehaving." He added, "I wouldn't tell you I was going to be doing it. I never talk about strikes." Asked by CNN's Alayna Treene whether he could end the war without troops on the ground, he said, "I haven't made a commitment. But when I do, it'll be a real commitment." CNN reported, citing unnamed sources, that the options include a strike on Pickaxe Mountain, a suspected underground nuclear site, and that Trump is frustrated by Iran's attacks on ships in the Strait of Hormuz. CNN also noted that before earlier strikes Trump said in public that he had not decided, then later revealed that he had already given the order. Iran's on-the-record reply to these remarks: UNAVAILABLE. Confidence: high that Trump said this; low on what he will decide. ([CNN, 2026-12-31](https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike))
+- **Russia and Ukraine.** A two-day New Year truce, the second of three holiday truces agreed in a U.S. push to end the war, began late on 2026-12-30 and is due to end on 2027-01-01. Reuters reported that there were no major airstrikes, but each side accused the other of thousands of violations. Ukraine's General Staff said Russian attacks killed at least six civilians and wounded 15, and counted 4,681 drone attacks, 990 shellings and 55 assaults as of 06:00 GMT on 2027-01-01. Russia's Defense Ministry counted 4,007 Ukrainian violations, including one missile attack and 3,840 drone strikes. Both said they were strictly observing the truce. In his New Year address on 2026-12-31, Russian President Vladimir Putin thanked Russians for their "nationwide support" of "the participants in the special military operation" and told the troops, "together, we shall prevail!" Confidence: high that the truce and the address happened; Reuters could not verify either side's violation counts. ([Reuters (republished by Yahoo News), 2027-01-01](https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html); [Kremlin, 2026-12-31](http://en.kremlin.ru/events/president/news/81786))
+- **China and Taiwan.** In his New Year message, broadcast by CCTV on 2026-12-31, Chinese President Xi Jinping said, "We hope that more of our fellow compatriots in Taiwan will get involved in promoting the peaceful development of cross-strait relations and the great cause of our motherland's reunification." He gave no timeline. AP noted that a year earlier he had called reunification "unstoppable." Xi also said the November meeting in Shenzhen with Trump and Putin, and its Declaration toward Peace, had helped global stability, and said the Communist Party will hold its 21st National Congress in 2027. AP reported that the message came after Trump recently suggested Taiwan was part of China, and that Taiwan's government has answered that "Taiwan is Taiwan." Confidence: high on what Xi said; Taiwan's official response to this message: UNAVAILABLE. ([Associated Press (republished by PBS News), 2026-12-31](https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message))
+
+<span class="gap" markdown="1"><strong>Open gap:</strong> whether Trump orders new strikes on Iran (UNAVAILABLE); whether a third holiday truce holds, and its dates (UNAVAILABLE); China's response when the U.S. chip law takes effect on 2027-01-02 (UNAVAILABLE).</span>
+
+Sources:
+
+- [CNN, 2026-12-31](https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike)
+- [Reuters (republished by Yahoo News), 2027-01-01](https://www.yahoo.com/news/articles/russia-kills-six-violation-ceasefire-074725675.html)
+- [Kremlin, 2026-12-31](http://en.kremlin.ru/events/president/news/81786)
+- [Associated Press (republished by PBS News), 2026-12-31](https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message)
+
 ## 2026-12-31: Iran, Russia and Ukraine, Cuba, and China chip controls {#2026-12-31}
 
 Covering 2026-12-30 and the morning of 2026-12-31, Pacific time. What happened, per reporting:

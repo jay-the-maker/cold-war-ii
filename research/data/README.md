@@ -4,10 +4,10 @@ Machine-readable public estimates behind [../magazine-depth.md](../magazine-dept
 
 | File | Rows | What it holds |
 | --- | --- | --- |
-| munitions.csv | 26 | One row per weapon system per country: stocks, production, cost, range, sources |
-| production-inputs.csv | 18 | Factors of production: explosives, propellants, solid rocket motors, critical minerals, metals, shipbuilding, chips, labor, lead times |
-| companies.csv | 34 | Defense primes, neoprimes and state makers |
-| people.csv | 10 | Founders, CEOs and key figures |
+| munitions.csv | 35 | One row per weapon system per country: stocks, production, cost, range, sources |
+| production-inputs.csv | 22 | Factors of production: explosives, propellants, solid rocket motors, critical minerals, metals, shipbuilding, chips, labor, lead times |
+| companies.csv | 60 | Defense primes, neoprimes and state makers |
+| people.csv | 21 | Founders, CEOs and key figures |
 | theaters.csv | 8 | Theaters and the H3 cells covering them |
 | opportunity-costs.csv | 13 | Cost comparisons, with the arithmetic shown |
 | cost-stack.csv | 5 | Fielded unit cost against cheaper neoprime comparables |

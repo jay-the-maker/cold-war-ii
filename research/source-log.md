@@ -137,3 +137,12 @@ Sources gathered for [magazine-depth.md](magazine-depth.md) and [data/](data/REA
 - Wikipedia, Center for Advanced Unmanned Technologies "Rubicon": https://en.wikipedia.org/wiki/Center_for_Advanced_Unmanned_Technologies_%22Rubicon%22
 - Army Recognition, "Strong failures of Russian Uran-9 unmanned ground vehicle in Syria," 2018-07-10: https://www.armyrecognition.com/archives/archives-land-defense/2018/strong-failures-of-russian-uran-9-unmanned-ground-vehicle-in-syria
 - Euromaidan Press, David Axe, on Russian fiber-optic drones and Chinese supply, 2026-08-06: https://euromaidanpress.com/2026/08/06/unjammable-russian-drones/
+- OFAC, Russia-related designations of 2024-02-23, including JSC Special Economic Zone of Industrial Production Alabuga (primary): https://ofac.treasury.gov/recent-actions/20240223
+- OFAC, Russia-related designations of 2023-11-02, including LLC ZALA Aero (primary): https://ofac.treasury.gov/recent-actions/20231102
+- OFAC, cyber-related designations of 2016-12-29, including Special Technology Center, St. Petersburg (primary): https://ofac.treasury.gov/recent-actions/20161229
+- Iran Watch, "Alabuga Drone Plant: A Case Study of Key Relationships Enabling Iranian Support for Russian Military Production" (page URL not recorded; text saved in working notes): sanctions timeline for Alabuga-related companies, December 2023 to June 2024.
+- Defense News, "Kalashnikov Expands Business to Drones, Boats," 2015-02-22 (company claim on buying a controlling stake in ZALA Aero): https://www.defensenews.com/digital-show-dailies/idex/2015/02/22/kalashnikov-expands-business-to-drones-boats/
+- Wikipedia, STC Orlan-10: https://en.wikipedia.org/wiki/STC_Orlan-10
+- Wikipedia, Uran-9: https://en.wikipedia.org/wiki/Uran-9
+- Army Recognition, "Russian Marker UGV robot to operate in friend-or-foe identification mode," 2021-10-27 (company claims via TASS): https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2021/russian-marker-ugv-robot-to-operate-in-friend-or-foe-identification-mode
+- www1.ru, fiber-optic drone "Knyaz Vandal" range versions, 2026-08-15 (company claims via TASS; Russian outlet): https://www1.ru/en/news/2026/08/15/428247-optovolokonnyi-dron-kniaz-vandal-polucil-versii-s-dalnostiu-do-42-km-lineika-modifikacii-rassiriaetsia.html

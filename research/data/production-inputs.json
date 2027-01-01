@@ -444,7 +444,7 @@
     "plants_or_makers": "Foreign suppliers; bulk of electronic components in Shahed navigation and anti-jamming modules",
     "lead_time": "",
     "single_point_of_failure": "",
-    "depends_systems": "Geran-2 (Shahed-136 type); Lancet",
+    "depends_systems": "Geran-2 (Shahed-136 type); Lancet; Orlan-10",
     "source_url": "https://isis-online.org/isis-reports/update-alabugas-production-rate-of-shahed-136-drones ; https://kyivindependent.com/investigation-who-helped-russians-increase-production-of-domestic-attack-drones-despite-sanctions/",
     "confidence": "think tank; press",
     "notes": "ISIS (2024-09-26): the vast bulk of electronic components in navigation and anti-jamming modules are acquired from abroad. Kyiv Independent: ZALA production depends on imported tech, largely via Chinese suppliers.",
@@ -502,5 +502,29 @@
     "lon": "52.0500",
     "h3_res1": "8110bffffffffff",
     "h3_res2": "8210affffffffff"
+  },
+  {
+    "input": "Foreign microchips in Orlan-10 drones",
+    "category": "chips",
+    "country": "Russia (imported)",
+    "measure": "",
+    "value": "",
+    "unit": "",
+    "as_of": "",
+    "world_share_pct": "",
+    "export_controls": "",
+    "plants_or_makers": "Foreign chipmakers, including STMicroelectronics and US and Swiss makers (Maxim, Microchip, u-blox), as reported from downed drones",
+    "lead_time": "",
+    "single_point_of_failure": "",
+    "depends_systems": "Orlan-10",
+    "source_url": "https://en.wikipedia.org/wiki/STC_Orlan-10",
+    "confidence": "press",
+    "notes": "Wikipedia, citing reports from 2023: components made in Ireland, STMicroelectronics microchips, and US and Swiss microchips (Maxim, Microchip and u-blox) were found in Orlan-10 drones despite sanctions.",
+    "chapters": "Ch 6; Ch 7",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": ""
   }
 ]

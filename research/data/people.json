@@ -418,5 +418,26 @@
     "lon": "",
     "h3_res1": "",
     "h3_res2": ""
+  },
+  {
+    "name": "Aleksey Krivoruchko",
+    "role": "CEO of Kalashnikov Concern (2015)",
+    "company": "Kalashnikov Concern",
+    "country": "Russia",
+    "background": "",
+    "stated_views": "",
+    "quote_date": "",
+    "quote_url": "",
+    "notable_decisions": "Said in February 2015 that Kalashnikov had decided to purchase a controlling stake in ZALA Aero.",
+    "source_url": "https://www.defensenews.com/digital-show-dailies/idex/2015/02/22/kalashnikov-expands-business-to-drones-boats/",
+    "confidence": "company claim",
+    "notes": "Role as stated in 2015; later roles not checked in this pass.",
+    "flag": "",
+    "chapters": "Ch 7",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": ""
   }
 ]

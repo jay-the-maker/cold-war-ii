@@ -146,3 +146,126 @@ Article counts used: Ch 1: 10; Ch 2: 12; Ch 3: 12; Ch 4: 9; Ch 5: 8; Ch 6: 11; C
 - **Who started the 2008 war.** Kofman (2018-08-17) argues Russia baited a trap and Saakashvili walked into it, while noting the revisionist debate described by de Waal. Ruger (2017-08-08) stresses Georgian recklessness as a reason for caution about alliance commitments.
 - **Hybrid war.** Freedman (2014-10-08) argues the “hybrid war” framing misses that Russia turned to regular forces once Ukraine used its own regular forces.
 
+## Chapter 3. Friction Across Every System (2016–2021)
+
+### Scenario setup
+
+- Real situation: the 2016 South China Sea ruling, Russian interference in the 2016 U.S. election, the trade war, Huawei, the end of the INF Treaty in 2019, COVID-19 in 2020–2021, Hong Kong in 2020, and the U.S. withdrawal from Afghanistan in August 2021.
+- Theater tags: South China Sea (7 resolution-1 cells, 33 resolution-2 cells); Korea is tagged Ch 3 in theaters.csv. Hong Kong, Afghanistan and the U.S. homeland: no theater row.
+
+### Articles
+
+| Date | Author(s) | Title | Type |
+| --- | --- | --- | --- |
+| 2016-06-26 | Patrick Cronin and Harry Krejsa | [How Will China React to the Gavel Coming Down in the South China Sea?](https://warontherocks.com/how-will-china-react-to-the-gavel-coming-down-in-the-south-china-sea/) | Pre-ruling analysis |
+| 2016-09-01 | Michael Poznansky | [The Ordinary and Unique in Russia's Electoral Information Warfare Game](https://warontherocks.com/the-ordinary-and-unique-in-russias-electoral-information-warfare-game/) | Analysis |
+| 2018-02-06 | Joshua Rovner | [Could Obama Have Stopped the Election Hack?](https://warontherocks.com/obama-stopped-election-hack/) | Analysis |
+| 2018-08-03 | Wilson VornDick | [The Unintended Consequences of a Trade War With China](https://warontherocks.com/the-unintended-consequences-of-a-trade-war-with-china/) | Opinion, historical analogy |
+| 2018-10-26 | Michael Kofman | [Under the Missile's Shadow: What Does the Passing of the INF Treaty Mean?](https://warontherocks.com/under-the-missiles-shadow-what-does-the-passing-of-the-inf-treaty-mean/) | Analysis |
+| 2019-05-30 | Darren Lim and Victor Ferguson | [Huawei and the U.S.-China Supply Chain Wars: The Contradictions of a Decoupling Strategy](https://warontherocks.com/huawei-and-the-u-s-china-supply-chain-wars-the-contradictions-of-a-decoupling-strategy/) | Analysis |
+| 2019-07-16 | Thomas G. Mahnken | [Countering Missiles with Missiles: U.S. Military Posture After the INF Treaty](https://warontherocks.com/countering-missiles-with-missiles-the-u-s-military-after-the-inf-treaty/) | Policy advocacy |
+| 2019-08-23 | Joel Wuthnow | [The Re-conquerors of Hong Kong? A Primer on China's People's Armed Police](https://warontherocks.com/the-re-conquerors-of-hong-kong-a-primer-on-chinas-peoples-armed-police/) | Analysis |
+| 2020-04-03 | Stephen Biddle and Tami Davis Biddle | [Wartime Lessons for Industrial Mobilization in a Time of Pandemic](https://warontherocks.com/wartime-lessons-for-industrial-mobilization-in-a-time-of-pandemic/) | Historical analysis |
+| 2020-04-13 | Dan Else | [The History of the Defense Production Act and What it Means for COVID-19](https://warontherocks.com/the-history-of-the-defense-production-act-and-what-it-means-for-covid-19/) | Historical analysis, advocacy |
+| 2020-07-31 | Matt Vallone | [U.S. Defense Spending During and After the Pandemic](https://warontherocks.com/u-s-defense-spending-during-and-after-the-pandemic/) | Analysis |
+| 2021-09-15 | Cole Livieratos | [The Subprime Strategy Crisis: Failed Strategic Assessment in Afghanistan](https://warontherocks.com/the-subprime-strategy-crisis-failed-strategic-assessment-in-afghanistan/) | Analysis, critique |
+
+Also relevant: Evan Braden Montgomery, [Credibility Controversies: The Implications of Afghanistan for the Indo-Pacific](https://warontherocks.com/credibility-controversies-the-implications-of-afghanistan-for-the-indo-pacific/), 2021-09-07; Joseph S. Nye Jr., [COVID-19's Painful Lesson About Strategy and Power](https://warontherocks.com/covid-19s-painful-lesson-about-strategy-and-power/), 2020-03-26; Dov H. Levin, [How to Manage the Threat of Foreign Election Interference](https://warontherocks.com/how-to-manage-the-threat-of-foreign-election-interference/), 2020-10-15.
+
+### Key people and on-record positions
+
+- **Ash Carter, 2016.** Quoted by Cronin and Krejsa (2016-06-26): China was building a “Great Wall of self-isolation”.
+- **Xi Jinping's pledge on militarization.** Cronin and Krejsa (2016-06-26): “President Xi himself has pledged not to militarize at least the Spratly Islands (having now made clear that militarizing the Paracel Islands was not part of that pledge to made to President Obama last fall).”
+- **John Bolton on the INF Treaty.** Kofman (2018-10-26) describes Bolton's view that the treaty was a “bilateral treaty in a multipolar ballistic missile world”.
+- **Russian view of the INF Treaty.** Kofman (2018-10-26): “On numerous occasions, I've heard Russians describe the treaty as a form of unilateral disarmament”. He adds that “Russian Defence Minister Sergey Ivanov repeatedly raised with then-Secretary of Defense Donald Rumsfeld the idea that both the U.S. and Russia jointly renounce the treaty.”
+- **Barack Obama's choice in 2016.** Rovner (2018-02-06): “Ultimately, Obama chose caution that summer. Senior intelligence leaders warned their Russian counterparts to “knock it off,” and in September the president privately passed the same message to Putin. But the administration did not go public until early October”. Critics, including Michael McFaul, said the “punishment didn't fit the crime.” One anonymous official: “I feel like we sort of choked.”
+- **Ely Ratner on decoupling.** Cited by Lim and Ferguson (2019-05-30): “the vulnerabilities associated with being overly interdependent with China is a problem in and of itself.”
+- **Beijing on Hong Kong, 2019-08-12.** Quoted by Wuthnow (2019-08-23): a State Council spokesman warned the protests were showing “signs of terrorism” and “must be resolutely combated according to law, with no hesitation or mercy.”
+- **George W. Bush, 2005-11.** Quoted by Else (2020-04-13): “our country must have a surge capacity”.
+- **Nye's bias (2020-03-26):** argues “America First” should mean leading cooperation, and that strategy must learn “power with” as well as “power over” others.
+
+### Hard numbers
+
+- INF Treaty: banned “U.S. and Soviet land-based missiles in the 500–5,500-kilometer range” (Kofman, 2018-10-26); approved by the Senate “by a 93-5 vote” (Mahnken, 2019-07-16). “Today, China possesses up to 2,650 land-based missiles of types that would be banned if it was party to the INF.” (Mahnken, 2019-07-16)
+- Hong Kong: “the PLA does maintain a Hong Kong garrison of roughly 6,000 to 10,000 soldiers” (Wuthnow, 2019-08-23). People's Armed Police total strength: “unknown” per the same article.
+- Election interference: interventions “increase overall the vote share of the preferred candidate by 3 percent on average” (Levin, 2020-10-15, dataset 1946–2000). “Of the 117 electoral interventions that Levin identifies, the United States was actually the worse offender, having intervened in two-thirds of these cases.” (Poznansky, 2016-09-01)
+- Pandemic economy: “The U.S. economy contracted by a record 32.9 percent annualized rate in the second quarter of 2020.” (Vallone, 2020-07-31). “As of this writing, more than 16,000 Americans have lost their lives to COVID-19” (Else, 2020-04-13).
+- Debt service: “a 1 percent increase on servicing a debt of $25 trillion is $250 billion” (Vallone, 2020-07-31). Useful for the game's budget model.
+- Afghanistan special operations: “Total military personnel in Special Operations Command roughly doubled from 2001 to 2020, while the total military force shrank by 1.5 percent over the same period.” The command's budget “grew from 1.2 percent of total defense spending in 2001 to 1.9 percent in 2020” (Livieratos, 2021-09-15).
+
+### Decision points and real outcomes
+
+- **South China Sea ruling (2016-07).** Cronin and Krejsa (2016-06-26) expected China to treat the ruling as “a legal nullity” and had prepared “to render the ruling virtually meaningless”. Outcome: the tribunal ruled against China on 2016-07-12 (chapter draft); China rejected it.
+- **Respond to election interference publicly or privately (2016).** Rovner (2018-02-06) lays out the caution argument: going public risks politicizing intelligence, since “sources of information that the agencies rely upon may dry up”.
+- **Leave the INF Treaty (2018–2019).** Kofman (2018-10-26): “walking away from the treaty is not necessarily a mistake”, but doing so “without a plan will simply further enable Russia”. Outcome: the United States withdrew in August 2019 (chapter draft). Mahnken (2019-07-16) argues for land-based missiles in the Pacific.
+- **Decouple from Huawei (2019).** Lim and Ferguson (2019-05-30) warn of a “decoupling dilemma” and suggest “managed interdependence”.
+- **Use the Defense Production Act (2020).** Else (2020-04-13) describes the Act's powers to prioritize contracts. Biddle and Biddle (2020-04-03) use World War II mobilization to show how input shortages and hoarding slowed output.
+- **Withdraw from Afghanistan (2021).** Livieratos (2021-09-15) argues the war's assessments measured the wrong things. Outcome: the Taliban took Kabul in August 2021 (chapter draft).
+
+### Opportunity costs
+
+- Vallone (2020-07-31) links deficits and interest costs to defense spending: after 2008, the Budget Control Act cut spending, and rising debt service can crowd out defense. This fits the game's budget model.
+- Livieratos (2021-09-15) describes special operations growth relative to the rest of the force, an internal trade-off within the defense budget.
+
+### Competing WOTR views
+
+- **INF withdrawal.** Kofman (2018-10-26) is conditional; Mahnken (2019-07-16) welcomes the chance to field land-based missiles: “Washington should capitalize on the INF Treaty's end”.
+- **Trade war.** VornDick (2018-08-03) draws an analogy with U.S. pressure on Japan before 1941 and warns of unintended consequences.
+
+## Chapter 4. February 24, 2022
+
+### Scenario setup
+
+- Real situation: the Russian buildup around Ukraine from late 2021, Russia's December 2021 demands, recognition of the Donetsk and Luhansk "people's republics" on 2022-02-21, the invasion on 2022-02-24, the sanctions sequence, and Germany's Zeitenwende.
+- Theater tags: Ukraine (6 resolution-1 cells, 15 resolution-2 cells). Baltic is tagged Ch 5 only, though Vershinin's logistics piece is about a Baltic scenario.
+
+### Articles
+
+| Date | Author(s) | Title | Type |
+| --- | --- | --- | --- |
+| 2021-11-23 | Alex Vershinin | [Feeding the Bear: A Closer Look at Russian Army Logistics and the Fait Accompli](https://warontherocks.com/feeding-the-bear-a-closer-look-at-russian-army-logistics/) | Analysis, logistics |
+| 2021-12-29 | Ralph Clem and Ray Finch | [Strategic Ambiguity and the Risk of War with Russia over Ukraine](https://warontherocks.com/strategic-ambiguity-and-the-risk-of-war-with-russia-over-ukraine/) | Opinion, advocacy for de-escalation |
+| 2022-01-07 | Maxim A. Suchkov | [What Is Russia's Logic for the Current Crisis?](https://warontherocks.com/what-is-russias-logic-for-the-current-crisis/) | Analysis of Russian motives |
+| 2022-01-24 | Michael Kofman | [Putin's Wager in Russia's Standoff with the West](https://warontherocks.com/putins-wager-in-russias-standoff-with-the-west/) | Analysis, pre-war assessment |
+| 2022-02-17 | Fabian Burkhardt | [Passports as Pretext: How Russia's Invasion of Ukraine Could Start](https://warontherocks.com/passports-as-pretext-how-russias-war-on-ukraine-could-start/) | Analysis, pre-war |
+| 2022-02-18 | Brian Petit | [Can Ukrainian Resistance Foil a Russian Victory?](https://warontherocks.com/can-ukrainian-resistance-foil-a-russian-victory/) | Analysis |
+| 2022-03-02 | James Lacey, Tim Barrick and Nathan Barrick | [The Wargame Before the War: Russia Attacks Ukraine](https://warontherocks.com/the-wargame-before-the-war-russia-attacks-ukraine/) | Wargame report |
+| 2022-03-08 | Erik Sand and Suzanne Freeman | [The Russian Sanctions Regime and the Risk of Catastrophic Success](https://warontherocks.com/the-russian-sanctions-regime-and-the-risk-of-catastrophic-success/) | Analysis, historical analogy |
+| 2022-03-16 | Joshua Rovner | [Putin's Folly: A Case Study of an Inept Strategist](https://warontherocks.com/putins-folly-a-case-study-of-an-inept-strategist/) | Opinion |
+
+### Key people and on-record positions
+
+- **Vladimir Putin.** Suchkov (2022-01-07) reads Russia's December 2021 demands as a third attempt to force a revision of European security: "Putin's current “ultimatum” is thus a third attempt to coerce the United States and its European allies to review the entire European security architecture". He quotes Putin: "We must not lead anyone into temptation with our weakness." And Putin to Biden: "too many mistakes were made in the last 30 years [in U.S.-Russian relations]".
+- **Sergei Lavrov and Konstantin Kosachev, December 2021.** Burkhardt (2022-02-17): Lavrov repeated that Russia would "undertake all necessary steps for the protection" of its citizens in the Donbas. Kosachev said Russia "without any doubt had the right to protect its citizens".
+- **Kofman's pre-war judgment (2022-01-24):** "A large war in Europe is likely in the coming weeks." And: "it is more likely that Moscow was leaning towards a military solution." His forecast: "it seems plausible that Russian forces would seize Ukraine's eastern regions, as well as the southern port city of Odessa, and encircle Kyiv. The Russian goal would be regime change".
+- **Rovner's bias (2022-03-16):** "Vladimir Putin is a bad strategist. He does not understand the relationship between force and politics, and he is incapable of predicting international reactions to his ham-fisted military campaigns."
+- **Clem and Finch's bias (2021-12-29):** they urge NATO and Russia to pursue "reciprocal de-escalation."
+- **Wargame authors (2022-03-02):** "One must be very careful when using a wargame for predictive purposes." They add that the game showed Russian ground fires could still overwhelm Ukraine "at any chosen point."
+
+### Hard numbers
+
+- Russian buildup: "roughly 55,000 to 60,000 ground troops permanently stationed in the region (a 250 to 300-kilometer range)"; mobilized forces "represent another 35 to 40 battalion tactical groups"; "Total estimated end strength is therefore already north of 90,000 personnel." "Russian-led forces in Ukraine's Donbas region might account for another 15,000 troops". Reserves: "over $620 billion". (Kofman, 2022-01-24)
+- Passports: "635,000 residents received Russian passports by the end of January 2022, amounting to as much as 35 percent of the local population." Surveys: "55 percent of residents preferred a future within Ukraine" up to 2019. (Burkhardt, 2022-02-17)
+- Resistance: "A recent poll indicated that 24 percent of Ukrainians plan to engage in armed resistance if attacked." (Petit, 2022-02-18)
+- Russian logistics: "The Russian army does not have enough trucks to meet its logistic requirement more than 90 miles beyond supply dumps. To reach a 180-mile range, the Russian army would have to double truck allocation to 400 trucks for each of the material-technical support brigades." Pipeline battalions "can be emplaced within three to four days". (Vershinin, 2021-11-23)
+- Sanctions: "The ruble has lost almost 30 percent its value against the dollar". "a plant in Odessa purifies 60 percent of the world's supply of neon, which is used in microchip production." (Sand and Freeman, 2022-03-08)
+- Wargame: Ukraine had "17 to 20 battalions arrayed on the line of control in the Donbas area"; a counterattack led to "a major engagement about 40 kilometers northwest of Kharkiv". (Lacey, Barrick and Barrick, 2022-03-02)
+
+### Decision points and real outcomes
+
+- **Putin: negotiate or invade (winter 2021–2022).** Kofman and Suchkov set out the choice as Moscow framed it. Outcome: invasion on 2022-02-24.
+- **Pretext: recognize the Donbas republics (2022-02-21).** Burkhardt (2022-02-17) laid out the passport route a week before it happened.
+- **Ukraine: mobilize and reposition before the attack, or not.** The wargame (2022-03-02) notes "the Ukrainian government made a political calculation not to mobilize or move units into defensive positions". In the game, the Ukrainian side pulled back from the Donbas line to lure Russian forces into costly attacks.
+- **West: how hard to sanction.** Sand and Freeman (2022-03-08) warn of "catastrophic success", drawing on the 1941 U.S. oil embargo on Japan.
+- **Ukraine: citizen resistance.** Petit (2022-02-18) argues resistance can deter as well as fight.
+
+### Opportunity costs
+
+- Kofman (2022-01-24): a large war would force Washington to reinforce Europe, "likely to the detriment of its aim to focus on the Indo-Pacific."
+- Vershinin (2021-11-23): mobilizing civilians "has major economic and political costs."
+
+### Competing WOTR views
+
+- **De-escalation vs deterrence.** Clem and Finch (2021-12-29) argue for reducing military signaling around the Black Sea. Kofman (2022-01-24) judged Moscow was leaning toward war regardless.
+- **Putin's competence.** Rovner (2022-03-16) calls Putin an inept strategist. Suchkov (2022-01-07) presents the Russian logic on its own terms.
+

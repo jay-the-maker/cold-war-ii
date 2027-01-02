@@ -269,3 +269,109 @@ Also relevant: Evan Braden Montgomery, [Credibility Controversies: The Implicati
 - **De-escalation vs deterrence.** Clem and Finch (2021-12-29) argue for reducing military signaling around the Black Sea. Kofman (2022-01-24) judged Moscow was leaning toward war regardless.
 - **Putin's competence.** Rovner (2022-03-16) calls Putin an inept strategist. Suchkov (2022-01-07) presents the Russian logic on its own terms.
 
+## Chapter 5. The Shock (2022)
+
+### Scenario setup
+
+- Real situation: the 2022 energy shock, inflation and rate hikes, and Finland and Sweden moving toward NATO.
+- Theater tags: Baltic (5 resolution-1 cells, 21 resolution-2 cells; tagged Ch 5); Ukraine (6 resolution-1 cells, 15 resolution-2 cells).
+
+### Articles
+
+| Date | Author(s) | Title | Type |
+| --- | --- | --- | --- |
+| 2022-03-04 | Gregory Brew | [From Pledges to Action? Europe's Move Away from Russian Fossil Fuels](https://warontherocks.com/from-pledges-to-action-europes-move-away-from-russian-fossil-fuels/) | Analysis |
+| 2022-03-24 | Emily Holland and Marco Giuli | [The Urgent Case for Energy Austerity](https://warontherocks.com/the-urgent-case-for-energy-austerity/) | Opinion, advocacy |
+| 2022-05-09 | Heljä Ossa and Tommi Koivula | [What Would Finland Bring to the Table for NATO?](https://warontherocks.com/what-would-finland-bring-to-the-table-for-nato/) | Analysis |
+| 2022-05-31 | Zachary Selden | [Will Finland and Sweden Joining NATO Deepen the Alliance's Problems?](https://warontherocks.com/will-finland-and-sweden-joining-nato-deepen-the-alliances-problems/) | Analysis |
+| 2022-08-04 | Morgan Bazilian and Cullen Hendrix | [New Winners, New Losers: Toward a New Energy Security](https://warontherocks.com/new-winners-new-losers-toward-a-new-energy-security/) | Analysis |
+| 2022-10-03 | Emily Holland | [Permanent Rupture: The European-Russian Energy Relationship Has Ended with Nord Stream](https://warontherocks.com/permanent-rupture-the-european-russian-energy-relationship-has-ended-with-nord-stream/) | Analysis |
+| 2022-12-08 | Minna Ålander and William Alberque | [NATO's Nordic Enlargement: Contingency Planning and Learning Lessons](https://warontherocks.com/natos-nordic-enlargement-contingency-planning-and-learning-lessons/) | Analysis |
+| 2024-03-06 | Heli Hautala, Minna Ålander, Gen. Michael Claesson, Nicholas Lokker and Magnus Christiansson | [In Brief: NATO Enlargement](https://warontherocks.com/in-brief-nato-enlargement/) | Expert roundtable |
+
+### Key people and on-record positions
+
+- **Holland and Giuli (2022-03-24)** call for governments to "deal with the energy problem on a war footing."
+- **NATO Strategic Concept, 2022.** Quoted by Ålander and Alberque (2022-12-08): "defend every inch of Allied territory at all times".
+- **European Commission President on Nord Stream.** Quoted by Holland (2022-10-03): "Deliberate disruption of European energy infrastructure is utterly unacceptable and will be met with a robust and united response."
+- **Selden's bias (2022-05-31):** he asks whether enlargement deepens NATO's problems, and notes Sweden's old instinct, "Don't rock the boat".
+
+### Hard numbers
+
+- E.U. energy dependence: "increased from 56 percent in 2000 to 60.5 percent in 2019"; imports "met 80 percent of E.U. natural gas needs in 2020, and 41 percent of those imports came from Russia." (Brew, 2022-03-04) "16 major terminals operating in 2021." The planned EastMed pipeline "would cost $6 billion".
+- Russia: "Europe accounts for over 70 percent of Russian natural gas exports"; "Gas and oil exports make up roughly 40 percent of Russian revenues"; China "consumes only 5 percent of Russian gas exports." (Brew, 2022-03-04)
+- Replacement gap: Europe's plan to cut Russian gas by two-thirds means "replacing about 100 billion cubic meters (bcm)"; "100 bcm of Gazprom's pipeline supply would be left stranded", and "14 percent of globally traded gas volumes will instantly disappear from the market". Storage target "90 percent by Oct. 1". (Holland and Giuli, 2022-03-24)
+- Finland: "about 19,000 plus the roughly 3,000-strong paramilitary Border Guard"; "The fully mobilized field army is sized at 280,000"; defense budget "5.1 billion euros —1.9 percent of GDP", up from "1.3 percent" two years earlier; in December 2021 "84 percent of respondents said that they would be ready to defend their country" Sweden: "active personnel of approximately 24,000 soldiers and a reserve of 31,800." (Ossa and Koivula, 2022-05-09)
+- New NATO border: "the 1,343 kilometers of new NATO border with Finland". (Ålander and Alberque, 2022-12-08)
+
+### Decision points and real outcomes
+
+- **Europe: cut Russian gas fast, or phase it out.** Brew (2022-03-04) and Holland and Giuli (2022-03-24) set out the supply limits. Outcome: Holland (2022-10-03) concludes the relationship "has ended".
+- **Finland and Sweden: apply to NATO or stay outside.** Outcome: Finland joined in April 2023; Sweden's accession was delayed by Turkey and Hungary (Hautala et al., 2024-03-06: "After more than 18 months of delays, Sweden's bid to join the NATO alliance was finally approved last week.").
+
+### Opportunity costs
+
+- Holland and Giuli (2022-03-24) warn the shock could bring stagflation, and that filling storage "will be exorbitantly expensive".
+- Brew (2022-03-04): losing Europe costs Russia its largest gas customer, but Russia can redirect oil.
+
+### Competing WOTR views
+
+- On Nordic enlargement, Selden (2022-05-31) weighs the costs; Ossa and Koivula (2022-05-09) and Ålander and Alberque (2022-12-08) stress what Finland and Sweden add.
+
+## Chapter 6. The Chip War (2022–2023)
+
+### Scenario setup
+
+- Real situation: the CHIPS and Science Act (August 2022), the U.S. export controls of 2022-10-07, Dutch and Japanese controls in 2023, the AI race, munitions shortages exposed by Ukraine, and China's exercises around Taiwan in August 2022.
+- Theater tags: Taiwan Strait (4 resolution-1 cells, 7 resolution-2 cells; tagged Ch 6 and Ch 7).
+
+### Articles
+
+| Date | Author(s) | Title | Type |
+| --- | --- | --- | --- |
+| 2022-08-16 | Bonny Lin and Joel Wuthnow | [Pushing Back Against China's New Normal in the Taiwan Strait](https://warontherocks.com/pushing-back-against-chinas-new-normal-in-the-taiwan-strait/) | Analysis |
+| 2022-08-22 | Christopher P. Twomey | [The Fourth Taiwan Strait Crisis Is Just Starting](https://warontherocks.com/the-fourth-taiwan-strait-crisis-is-just-starting/) | Analysis |
+| 2022-11-18 | Lyle Morris | [Listen to Xi Jinping about Taiwan](https://warontherocks.com/listen-to-xi-jingping-about-taiwan/) | Analysis |
+| 2023-01-06 | Emily Kilcrease | [How to Win Friends and Choke China's Chip Supply](https://warontherocks.com/how-to-win-friends-and-choke-chinas-chip-supply/) | Analysis, policy recommendations |
+| 2023-01-25 | Trevor Phillips-Levine, Andrew Tenbusch, Walker Mills, Dylan "Joose" Phillips-Levine and Collin Fox | [Into the Pickle Barrel: How Thinking About Precision as a System Can Expand the Munition Stockpile](https://warontherocks.com/into-the-pickle-barrel-how-thinking-about-precision-as-a-system-can-expand-the-munition-stockpile/) | Analysis, advocacy |
+| 2023-02-24 | Elliot Ji | [Great Leap Nowhere: The Challenges of China's Semiconductor Industry](https://warontherocks.com/great-leap-nowhere-the-challenges-of-chinas-semiconductor-industry/) | Analysis |
+| 2023-03-16 | Vasabjit Banerjee and Benjamin Tkach | [Munitions Return to a Place of Prominence in National Security](https://warontherocks.com/munitions-return-to-a-place-of-prominence-in-national-security/) | Analysis |
+| 2023-04-24 | Tyler Hacker | [Money Isn't Enough: Getting Serious About Precision Munitions](https://warontherocks.com/money-isnt-enough-getting-serious-about-precision-munitions/) | Analysis, advocacy |
+| 2023-08-16 | John Barrett | [You Go to War With the Industrial Base You Have, Not the Industrial Base You Want](https://warontherocks.com/you-go-to-war-with-the-industrial-base-you-have-not-the-industrial-base-you-want/) | Analysis |
+| 2023-10-25 | Sarah Bauerle Danzman, Stephen Ezell, Emily Kilcrease and Chris Miller | [In Brief: New Controls on Chips](https://warontherocks.com/in-brief-new-controls-on-chips/) | Expert roundtable |
+| 2023-12-22 | Megan Hogan | [Export Controls Are Only a Short-Term Solution to China's Chip Progress](https://warontherocks.com/export-controls-are-only-a-short-term-solution-to-chinas-chip-progress/) | Analysis |
+
+Also relevant: Ben Noon, [How Washington Can Save its Semiconductor Controls on China](https://warontherocks.com/how-washington-can-save-its-semiconductor-controls-on-china/), 2024-04-22.
+
+### Key people and on-record positions
+
+- **U.S. strategy.** Kilcrease (2023-01-06): "The U.S. approach is to freeze China at the 14 nanometer threshold for logic chips as well as comparable thresholds for memory chips."
+- **Hogan's bias (2023-12-22):** "Even though the current “small yard, high fence” strategy is working, it is not infallible."
+- **China's chip drive.** Ji (2023-02-24): "The Chinese government has allocated the semiconductor industry not only one trillion yuan through state capital such as the Integrated Circuit Investment Fund (the Big Fund) but also high political priority".
+- **Munitions demand.** Hacker (2023-04-24) opens with a quoted plea: "We're expending munitions faster than we can replenish them … We need the funding in place to ensure we're prepared for the long fight. This is a critical need."
+
+### Hard numbers
+
+- Big Fund: "Out of the 98.72 billion yuan raised by Big Fund, 30 billion went to expanding foundries and 20 billion went to integrated circuit design". (Ji, 2023-02-24)
+- Chinese equipment: "Chinese equipment vendors' share of sales to Chinese chip foundries has, according to some estimates, risen from 21 percent in 2021 to 47 percent in the first eight months of last year." (Noon, 2024-04-22)
+- Huawei: "half to two thirds of the silicon used in the new Huawei phones was produced domestically in China." (Hogan, 2023-12-22)
+- Defense industry: "Before the infamous Last Supper in 1993 there were 75 defense companies, today there are five. In 1985 three million people worked in defense. Today, the total is around 1 million." Manufacturing employment "from 34 percent of all U.S. jobs in 1950 to roughly 9 percent today." Rare earths: China "controls between 80 and 90 percent of the separation and refining processes." Chip reshoring "cost $52 billion". (Barrett, 2023-08-16)
+- Precision: unguided bombs "required 21,000 bombs to destroy 100 targets or 210 bombs per target"; laser-guided bombs "took just 100 bombs to destroy 100 targets". (Phillips-Levine et al., 2023-01-25, citing a 1974 RAND study)
+- Taiwan Strait, August 2022: "Some five to nine missiles passed over Taiwan"; "of the 114 ships currently operationally deployed across the entire globe, 59 are attached to the Seventh Fleet". (Twomey, 2022-08-22)
+
+### Decision points and real outcomes
+
+- **Tighten chip controls or hold back (2022–2023).** Kilcrease (2023-01-06) argues controls work only with allies. Outcome: the Netherlands and Japan joined controls in 2023 (chapter draft); controls were tightened again in October 2023 (Danzman et al., 2023-10-25).
+- **Respond to the August 2022 exercises.** Lin and Wuthnow (2022-08-16) judge the exercises did not undermine support for Taiwan.
+- **Buy exquisite munitions or cheap mass.** Hacker (2023-04-24) and Phillips-Levine et al. (2023-01-25) argue for cheaper precision.
+
+### Opportunity costs
+
+- Barrett (2023-08-16) ties the peace dividend and consolidation to today's thin industrial base.
+- Munitions sent to Ukraine versus stocks for a Pacific war is the core trade-off in Banerjee and Tkach (2023-03-16) and Hacker (2023-04-24).
+
+### Competing WOTR views
+
+- **Do export controls work?** Kilcrease (2023-01-06) is cautiously positive; Hogan (2023-12-22) says in its title that export controls are only a short-term solution; Ji (2023-02-24) stresses China's own weaknesses.
+- **Taiwan crisis.** Twomey (2022-08-22) calls it the start of a fourth crisis; Lin and Wuthnow (2022-08-16) focus on the "new normal".
+

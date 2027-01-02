@@ -375,3 +375,103 @@ Also relevant: Ben Noon, [How Washington Can Save its Semiconductor Controls on 
 - **Do export controls work?** Kilcrease (2023-01-06) is cautiously positive; Hogan (2023-12-22) says in its title that export controls are only a short-term solution; Ji (2023-02-24) stresses China's own weaknesses.
 - **Taiwan crisis.** Twomey (2022-08-22) calls it the start of a fourth crisis; Lin and Wuthnow (2022-08-16) focus on the "new normal".
 
+## Chapter 7. Many Fronts (2023–2026)
+
+### Scenario setup
+
+- Real situation: Russia's suspension of New START (February 2023), the Hamas attack of 2023-10-07 and the Gaza war, Houthi attacks in the Red Sea, Iran's direct strikes on Israel in April 2024, Taiwan after the May 2024 inauguration, the Russia–North Korea treaty (2024-06-19), the Twelve-Day War (June 2025), NATO's 5 percent target (June 2025), the expiry of New START (February 2026), and the 2026 war with Iran, blockade and memorandum.
+- Theater tags: Red Sea and Persian Gulf (11 resolution-1 cells, 45 resolution-2 cells); Taiwan Strait (4 resolution-1 cells, 7 resolution-2 cells); Korea (4 resolution-1 cells, 13 resolution-2 cells); Ukraine (6 resolution-1 cells, 15 resolution-2 cells); Cuba and Caribbean (13 resolution-1 cells, 71 resolution-2 cells).
+
+### Articles
+
+| Date | Author(s) | Title | Type |
+| --- | --- | --- | --- |
+| 2023-10-10 | Bruce Hoffman and Jacob Ware | [Israel's 9/11? How Hamas Terrorist Attacks Will Change the Middle East](https://warontherocks.com/israels-9-11-how-hamas-terrorist-attacks-will-change-the-middle-east/) | Analysis, written three days after the attack |
+| 2023-10-18 | Raz Zimmt | [Iran's Support for Hamas and the Risk of Multi-Front Escalation](https://warontherocks.com/irans-support-for-hamas-and-the-risk-of-multi-front-escalation/) | Analysis |
+| 2023-11-21 | Jennifer Kavanagh and Jordan Cohen | [The True Military Assistance Tradeoff Is Between Israel and Taiwan](https://warontherocks.com/the-true-military-assistance-tradeoff-is-between-israel-and-taiwan/) | Analysis, restraint-leaning advocacy |
+| 2024-04-10 | Alex Vatanka, Mona Yacoubian, Michael Koplow, Naysan Rafati and Hanin Ghaddar | [In Brief: Further Escalation Between Iran and Israel](https://warontherocks.com/in-brief-further-escalation-between-iran-and-israel/) | Expert roundtable |
+| 2024-04-16 | Kevin McCranie | [Houthi Attacks in the Red Sea: A New Twist on the Jeune École?](https://warontherocks.com/houthi-attacks-in-the-red-sea-a-new-twist-on-the-jeune-ecole/) | Historical analysis |
+| 2024-05-29 | Bonny Lin, Amanda Hsiao and Zack Cooper | [In Brief: The New President of Taiwan](https://warontherocks.com/in-brief-the-new-president-of-taiwan/) | Expert roundtable |
+| 2025-04-02 | Joshua Tallis | [How the Biden Administration Won Tactically but Failed Strategically in the Red Sea](https://warontherocks.com/how-the-biden-administration-won-tactically-but-failed-strategically-in-the-red-sea/) | Analysis |
+| 2025-07-01 | Sara Moller, Rick Landgraf, Andrew A. Michta, Luis Simon and Jean-Loup Samaan | [What Did the 2025 NATO Summit Achieve?](https://warontherocks.com/what-did-the-2025-nato-summit-achieve/) | Expert roundtable |
+| 2025-07-16 | Bilal Y. Saab and Darren D. White | [Lessons Observed from the War Between Israel and Iran](https://warontherocks.com/lessons-observed-from-the-war-between-israel-and-iran/) | Analysis |
+| 2026-02-13 | Michael Kofman | [Running to Stand Still: Russian Nuclear Modernization after New START](https://warontherocks.com/running-to-stand-still-russian-nuclear-modernization-after-new-start/) | Analysis |
+| 2026-03-16 | Kelly A. Grieco | [Don't Count Launches: Misreading Iran's Drone Capacity](https://warontherocks.com/dont-count-launches-misreading-irans-drone-capacity/) | Analysis, critique of official claims |
+| 2026-04-02 | Emily Holland | [The Iran War and the Energy Lesson We Failed to Learn](https://warontherocks.com/the-iran-war-and-the-energy-lesson-we-failed-to-learn/) | Analysis, advocacy |
+
+Also relevant: Afshon Ostovar, [Iran, Israel, and War in the Middle East](https://warontherocks.com/iran-israel-and-war-in-the-middle-east/), 2023-10-17; Erwin van Veen and Hamidreza Azizi, [Playing with Fire: Patterns of Iranian-Israeli Military Confrontation](https://warontherocks.com/playing-with-fire-patterns-of-iranian-israeli-military-confrontation/), 2024-06-25; Joshua Rovner, [Intelligence, Strategy, and the Israeli-Iranian War](https://warontherocks.com/intelligence-strategy-and-the-israeli-iranian-war/), 2025-06-20; Nima Gerami, [Twice Bombed, Still Nuclear: The Limits of Force Against Iran's Atomic Program](https://warontherocks.com/twice-bombed-still-nuclear-the-limits-of-force-against-irans-atomic-program/), 2026-02-28; Tyler Hacker, Greg Malandrino and Evan Braden Montgomery, [The Arsenal as the Battlefield: The War on Iran and the Return of Counter-Industrial Targeting](https://warontherocks.com/the-arsenal-as-the-battlefield-the-war-on-iran-and-the-return-of-counter-industrial-targeting/), 2026-04-01; [Bonus In Brief: Choke Point: The Risks and Realities of America's Iran Blockade](https://warontherocks.com/bonus-in-brief-choke-point-the-risks-and-realities-of-americas-iran-blockade/), 2026-04-15; Choong-Koo Lee, [A Check-In On North Korea and Russia's Wartime Partnership](https://warontherocks.com/a-check-in-on-north-korea-and-russias-wartime-partnership/), 2026-05-20; Gregory Brew, [Red Sea Shocks and the New More Stable Normal](https://warontherocks.com/red-sea-shocks-and-the-new-more-stable-normal/), 2024-02-23; Allison Minor, [Solving the Houthi Threat to Freedom of Navigation](https://warontherocks.com/solving-the-houthi-threat-to-freedom-of-navigation/), 2024-04-23.
+
+### Key people and on-record positions
+
+- **Hamas covenant.** Quoted by Hoffman and Ware (2023-10-10): “Israel will exist and will continue to exist until Islam will obliterate it, just as it obliterated others before it”.
+- **Iran's regional reach.** Zimmt (2023-10-18) quotes Ayatollah Ahmad Alamolhoda (2019-09): “But today, Iran encompasses more than its physical borders.”
+- **Joe Biden, 2023.** Quoted by Kavanagh and Cohen (2023-11-21): America would arm Ukraine and Israel “for as long as it takes.”
+- **Benjamin Netanyahu, June 2025.** Quoted by Rovner (2025-06-20): a comprehensive attack was needed because “We can't leave these threats for the next generation,” and “if we don't act now, there won't be a next generation.”
+- **Tulsi Gabbard and Donald Trump on Iran's nuclear program.** Rovner (2025-06-20) quotes Gabbard's assessment that Iran “is not building a nuclear weapon and Supreme Leader [Ali] Khamenei has not authorized the nuclear weapons program he suspended in 2003.” Trump: “I don't care at all about what she said. I think they were very close to having one.”
+- **Trump on the June 2025 strikes.** Quoted by Saab and White (2025-07-16): the strikes “completely and totally obliterated” Iran's ability to produce nuclear weapons. The authors note the effectiveness “is very much unclear.”
+- **William Lai, 2024-05.** Quoted by Lin, Hsiao and Cooper (2024-05-29): Lai told mainland China to “stop threatening Taiwan”.
+- **Gen. Dan Caine, March 2026.** Quoted by Grieco (2026-03-16): Iranian launches of “one way attack drones have decreased 83 percent since the beginning of the operation.” Grieco argues this measures behavior, not remaining capacity.
+- **Pete Hegseth.** Quoted by Grieco (2026-03-16): “If the enemy can simply wait and then project power, that's problematic.”
+- **Vice Adm. Brad Cooper on the Red Sea.** Quoted by McCranie (2024-04-16): “I think you'd have to go back to World War II where you have ships who are engaged in combat.”
+- **Mohammed bin Salman.** Quoted by Gerami (2026-02-28): “If [Iran] gets one, we have to get one.”
+- **Kofman's bias (2026-02-13):** “The end of New START does not augur the start of an arms race.”
+
+### Hard numbers
+
+- October 7: “at least 700 killed, 2,000 wounded, and hundreds more missing” as of 2023-10-10 (Hoffman and Ware, 2023-10-10; early count).
+- Hizballah: “somewhere between 20,000 and 50,000 fighters and a stockpile of around 150,000 missiles”. “With Taiwan waiting for 800 Harpoon missiles” (Kavanagh and Cohen, 2023-11-21).
+- Red Sea: “U.S. sailors downed nearly 400 drones and missiles in the theater”; war risk insurance “up to tripled”, “with quotes as high as 1 percent of the value of a ship”. (Tallis, 2025-04-02). “Within a month, three-quarters of container traffic was avoiding the Red Sea” (Brew, 2024-02-23).
+- Twelve-Day War: Operation Midnight Hammer used “more than 125 aircraft and seven B-2 Spirit bombers — the latter dropping 14 bunker-buster bombs, 30,000 pounds each”. Iran launched “anywhere from 370 to 550 ballistic missiles and over 1,000 drones against Israel”; Israel claimed “a 90 percent interception rate”. (Saab and White, 2025-07-16)
+- Iran, 2026: last verified stockpile “440 kilograms of uranium enriched to 60 percent purity — sufficient for as many as ten nuclear weapons, if further enriched” (Gerami, 2026-02-28, citing an IAEA report). CENTCOM “reported striking more than 6,000 Iranian targets”; the Shahed-136 weighs “roughly 200 kilograms” (Grieco, 2026-03-16).
+- Energy, 2026: “Brent crude oil prices rising 59 percent since Iran's effective closure of the Strait of Hormuz”; on March 11 Trump “authorized the release of 172 million barrels of oil from the U.S. Strategic Petroleum Reserve when Brent crude hit $92 a barrel”; a prolonged disruption could remove “13–14 million barrels of oil per day from the market.” (Holland, 2026-04-02)
+- Blockade: “On April 13, the U.S. military began a “blockade of all maritime traffic entering and exiting Iranian ports.”” (Choke Point roundtable, 2026-04-15)
+- NATO: leaders met “On June 24 and 25” 2025 and committed “to 5 percent of GDP annually”, “minus Spain”. (Moller et al., 2025-07-01)
+- Nuclear forces: Russia “has 1,718 strategic warheads deployed, with 870 on intercontinental ballistic missiles, 640 on submarine-launched ballistic missiles, and over 200 at heavy bomber bases” (Kristensen and Korda, as cited by Kofman, 2026-02-13). September 2022 New START data: United States “659 deployed”, Russia “540”, with “1,549 deployed warheads”. Ukraine's 2025 strike “removed a further nine heavy bombers”. Non-strategic weapons: “1,000 to 2,000”. Russian military spending: the military “is currently consuming 40 percent of government spending”. (Kofman, 2026-02-13)
+- North Korea: “by March 2026, North Korea had exported military supplies to Russia, amounting to roughly 33,000 containers”; “approximately 10,000 North Korean combat troops” in Kursk; “approximately 7,000 casualties”. (Lee, 2026-05-20)
+
+### Decision points and real outcomes
+
+- **Israel after October 7: limited campaign or wider war.** Hoffman and Ware (2023-10-10) expected escalation. Zimmt (2023-10-18) weighs whether Iran would open other fronts.
+- **United States: arm Israel, Ukraine and Taiwan at once.** Kavanagh and Cohen (2023-11-21) argue for limits on aid to Israel to protect Taiwan's needs.
+- **Red Sea: strike the Houthis or escort shipping.** Tallis (2025-04-02) argues tactical success did not restore shipping. Outcome: diversions continued through 2024.
+- **Iran, April 2024: direct strikes.** The roundtable of 2024-04-10 covers escalation choices.
+- **June 2025: U.S. strikes on Iranian nuclear sites.** Rovner (2025-06-20) sets Israeli claims against U.S. intelligence assessments.
+- **February 2026: second campaign against Iran.** Gerami (2026-02-28) argues strikes cannot account for material already produced.
+- **Blockade (April 2026).** The roundtable of 2026-04-15 weighs enforcement costs.
+
+### Opportunity costs
+
+- Kavanagh and Cohen (2023-11-21): “the most significant potential tradeoff isn't between Ukraine and Israel … Rather, the tradeoff that Washington should be focused on is between Israel and Taiwan.”
+- Holland (2026-04-02): the Iran war became “a global energy shock”, with costs falling hardest on Asian importers.
+- Grieco (2026-03-16) and Hacker et al. (2026-04-01) point to interceptor stocks as the constraint: cheap drones and missiles force expensive defenses to spend.
+
+### Competing WOTR views
+
+- **Red Sea.** Tallis (2025-04-02) judges the campaign a strategic failure despite tactical success; McCranie (2024-04-16) reads the Houthis through the Jeune École as a cheap way to impose costs.
+- **Iran's nuclear program.** Israeli claims and U.S. intelligence differed in June 2025 (Rovner, 2025-06-20). Gerami (2026-02-28) argues force has limits against the program.
+- **Arms race after New START.** Kofman (2026-02-13) argues against the arms-race view and notes the opposing argument.
+
+## Chapters 8 and 9
+
+Not yet written. Subjects: UNAVAILABLE. See the candidates below for episodes WOTR covers that could feed later campaigns.
+
+## Campaign candidates
+
+Episodes covered by WOTR that could make scenarios, whether or not they sit inside an existing chapter.
+
+1. **The pandemic and industrial mobilization, 2020.** Biddle and Biddle, [Wartime Lessons for Industrial Mobilization in a Time of Pandemic](https://warontherocks.com/wartime-lessons-for-industrial-mobilization-in-a-time-of-pandemic/), 2020-04-03; Else, [The History of the Defense Production Act and What it Means for COVID-19](https://warontherocks.com/the-history-of-the-defense-production-act-and-what-it-means-for-covid-19/), 2020-04-13; Vallone, [U.S. Defense Spending During and After the Pandemic](https://warontherocks.com/u-s-defense-spending-during-and-after-the-pandemic/), 2020-07-31. Fits Chapter 3. Game use: supply shocks and budget pressure.
+2. **Force Design 2030.** Jensen, [The Rest of the Story: Evaluating the U.S. Marine Corps Force Design 2030](https://warontherocks.com/the-rest-of-the-story-evaluating-the-u-s-marine-corps-force-design-2030/), 2020-04-27: the design “cuts tanks, some traditional artillery formations, law enforcement battalions, amphibious armored vehicles, engineering assets, helicopter squadrons, and redesigns the infantry battalion to free up $12 billion dollars for modernization”. Fay and Hunzeker, [No Sure Victory: The Marines New Force Design Plan and the Politics of Implementation](https://warontherocks.com/no-sure-victory-the-marines-new-force-design-plan-and-the-politics-of-implementation/), 2020-05-14. Cuomo, [On-the-Ground Truth and Force Design 2030 Reconciliation: A Way Forward](https://warontherocks.com/on-the-ground-truth-and-force-design-2030-reconciliation-a-way-forward/), 2022-07-12. Reese et al., [Trends in Maritime Challenges Indicate Force Design 2030 Is the Proper Path](https://warontherocks.com/trends-in-maritime-challenges-indicate-force-design-2030-is-the-proper-path/), 2024-01-29. Pallas, [Marine Force Design Is Four Decades in the Making](https://warontherocks.com/marine-force-design-is-four-decades-in-the-making/), 2025-07-01. See also [theme-force-design.md](theme-force-design.md).
+3. **Taiwan drone defense.** Pettyjohn and Campbell, [Hellscape Taiwan: A Porcupine Defense in the Drone Age](https://warontherocks.com/hellscape-taiwan-a-porcupine-defense-in-the-drone-age/), 2026-03-27. Opens with a hypothetical 2029 invasion. Numbers: Taiwan's strait is “170-kilometer”; drone output “roughly 10,000 units annually” against “the 180,000-unit production target for 2028”; Ukraine “producing an estimated 200,000 drones a month — roughly 4.5 million in 2025.” Theater: Taiwan Strait.
+4. **Drones as ammunition.** Griffiths and Ivas, [The Case for Treating Drones as Ammunition](https://warontherocks.com/the-case-for-treating-drones-as-ammunition/), 2025-11-21: “This summer, Ukraine's drone production increased 900 percent to 200,000 per month from 20,000 the previous year.” Quotes Hegseth: “Small [aerial drones] resemble munitions more than high-end airplanes.” Feldmann and Keselman, [Factories First: Winning the Drone War Before It Starts](https://warontherocks.com/cogs-of-war/factories-first-winning-the-drone-war-before-it-starts/), 2025-07-17.
+5. **Venezuela and Cuba, 2025–2026.** Evans, [Trump's Venezuelan Regime Change: Why Do People Keep Getting Him Wrong on Foreign Policy?](https://warontherocks.com/trumps-venezuelan-regime-change-why-do-people-keep-getting-him-wrong-on-foreign-policy/), 2026-01-03 (Evans writes that he thought the operation “was a bad idea, and I still think so”). Larratt-Smith, [The Limits of Trump's Regime Capture Strategy from Venezuela to Cuba](https://warontherocks.com/the-limits-of-trumps-regime-capture-strategy-from-venezuela-to-cuba/), 2026-04-03: Maduro's “capture” in “a successful raid and arrest on Jan. 3.” Theater: Cuba and Caribbean.
+6. **Red Sea shipping, energy routes.** Brew, [Red Sea Shocks and the New More Stable Normal](https://warontherocks.com/red-sea-shocks-and-the-new-more-stable-normal/), 2024-02-23. Theater: Red Sea and Persian Gulf.
+
+## Gaps and UNAVAILABLE items
+
+- Chapters 8 and 9 subjects: UNAVAILABLE (not yet written).
+- WOTR peace dividend budget figures for the 1990s: UNAVAILABLE.
+- China joining the WTO (2001): no WOTR article found by title search; UNAVAILABLE from WOTR.
+- Putin's 2007 Munich speech: WOTR mentions it (Goldgeier 2018-02-12; Suchkov 2022-01-07) but no dedicated WOTR article was found.
+- Inflation and Federal Reserve decisions in 2022: no WOTR article found by title search; UNAVAILABLE from WOTR.
+- Members-only material (members-only newsletters, podcasts and briefings) was not used. None of the articles used here showed a paywall; the full text was readable without signing in.
+- Podcast episode pages carry only summaries and link lists, so they were not used as sources.

@@ -514,3 +514,20 @@ Sources gathered from the freely readable War on the Rocks archive for [campaign
 - WOTR-95: 2025-07-17 — Martin C. Feldmann and Gene Keselman, Factories First: Winning the Drone War Before It Starts [commentary/analysis]: https://warontherocks.com/cogs-of-war/factories-first-winning-the-drone-war-before-it-starts/
 - WOTR-96: 2026-01-03 — Ryan Evans, Trump’s Venezuelan Regime Change: Why Do People Keep Getting Him Wrong on Foreign Policy? [commentary/analysis]: https://warontherocks.com/trumps-venezuelan-regime-change-why-do-people-keep-getting-him-wrong-on-foreign-policy/
 - WOTR-97: 2026-04-03 — Charles Larratt-Smith, The Limits of Trump’s Regime Capture Strategy from Venezuela to Cuba [commentary/analysis]: https://warontherocks.com/the-limits-of-trumps-regime-capture-strategy-from-venezuela-to-cuba/
+
+## 2027-01-01 - Client-state index for the United States and China
+
+Research note [client-states.md](client-states.md), with data in [data/client-states.csv](data/client-states.csv) and [data/client-states.json](data/client-states.json). Sources used:
+
+- SIPRI Arms Transfers Database, top recipients and main suppliers, 2021–2025 and 2016–2020, generated 2027-01-02: https://armstransfers.sipri.org/ArmsTransfer/
+- AidData, China's Loans and Grants to Low- and Middle-Income Countries and to High-Income Countries datasets, Version 1.0, 2025-11-18: https://www.aiddata.org/data/chinas-loans-and-grants-to-low-and-middle-income-countries-dataset-1-0
+- World Bank International Debt Statistics bulk CSV, November 2026: https://databank.worldbank.org/data/download/IDS_CSV.zip
+- IMF IMTS goods trade by partner, 2024, and Bailey–Strezhnev–Voeten UNGA agreement scores, 2022–2024, via Nations on Record: https://nationsonrecord.org/data
+- Taiwan Ministry of Finance, Trade Figures for Dec. 2024, 2025-01-09: https://service.mof.gov.tw/public/Data/statistic/trade/news/11312/11312_%E8%8B%B1%E6%96%87%E6%96%B0%E8%81%9E%E7%A8%BF.pdf
+- NATO member countries: https://www.nato.int/cps/en/natohq/nato_countries.htm
+- US Department of State, Major Non-NATO Ally Status, 2025-01-20: https://www.state.gov/major-non-nato-ally-status./
+- DMDC active-duty personnel by country, 2026-09-30, via AtlasBig: https://www.atlasbig.com/military/us-troops-abroad-by-country
+- Xinhua, China opens its first army support base overseas, 2017-08-01: https://www.xinhuanet.com/english/2017-08/01/c_136491533.htm
+- PBOC bilateral local currency swap agreements at end-2025: https://www.pbc.gov.cn/en/3688241/3688636/3688657/2026033110452257078/index.html
+- Federal Reserve central bank liquidity swaps: https://federalreserve.gov/monetarypolicy/bst_liquidityswaps.htm
+- Reuters, Solomon Islands plans to replace China security pact with Australia treaty, report says, 2026-11-24: https://www.reuters.com/world/china/solomon-islands-plans-replace-china-security-pact-with-australia-treaty-report-2026-11-24/

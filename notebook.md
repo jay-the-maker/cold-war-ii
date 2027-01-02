@@ -10,6 +10,37 @@ permalink: /notebook/
 
 Dated notes on events as they are reported, kept separate from the chapters. Each claim is attributed to the reporting it comes from.
 
+## <a id="2027-01-01-evening"></a>2027-01-01 (evening): U.S. and Israel resume strikes on Iran
+{: #us-and-israel-resume-strikes-on-iran-2027-01-01 }
+
+Developing story, compiled on the evening of 2027-01-01. All times below are 2027-01-01 Pacific time; it was already 2027-01-02 in Iran and in UTC. Military claims by each side are reported as that side's claims.
+
+- **United States.** At 15:25 PT, the White House posted a statement by President Donald Trump: "This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack." He said, "I had an absolute duty to act," and that the Islamic Revolutionary Guard Corps (IRGC) must be "eradicated." He warned that if Iran attacked regional energy, Iran's energy and other parts of its infrastructure and economy "WILL BE SIMULTANEOUSLY OBLITERATED." ([White House, 2027-01-01 15:25 PT](https://x.com/WhiteHouse/status/2139140876320321848))
+- **U.S. Central Command.** At 16:46 PT, CENTCOM said that, at the direction of the Commander in Chief, it "has initiated major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC)" and advised Iranian civilians to remain indoors and stay away from the IRGC. At 18:28 PT, it said that during the first hour of the resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island it said the IRGC used to threaten regional neighbors and commercial shipping. ([CENTCOM, 2027-01-01 16:46 PT](https://x.com/CENTCOM/status/2139161443886829708); [CENTCOM, 2027-01-01 18:28 PT](https://x.com/CENTCOM/status/2139186972681785378))
+- **Israel.** At 15:21 PT, the Israel Defense Forces (IDF) said it had identified missiles launched from Iran toward Israel and that defensive systems were operating to intercept them. At 15:26 PT, the IDF announced Operation True Alliance, a joint Israeli and U.S. operation, and said the opening strikes "targeted military assets across Iran, including military commanders, missile launch sites & aerial defense systems in central and western Iran." At 18:40 PT, it quoted IDF Chief of the General Staff Eyal Zamir as saying the operation was launched "to further diminish grave, existential threats posed to the State of Israel," including further degrading Iran's nuclear program. ([IDF, 2027-01-01 15:21 PT](https://x.com/IDF/status/2139139862171136099); [IDF, 2027-01-01 15:26 PT](https://x.com/IDF/status/2139141125348700508); [IDF, 2027-01-01 18:40 PT](https://x.com/IDF/status/2139189939455635694))
+- **Iran.** Iran's Foreign Ministry called the strikes "a flagrant violation of the Charter of the United Nations, particularly Article 2(4)," said Iran's armed forces would defend the country, and called on regional countries not to assist the United States or Israel. Iran's embassy in Ghana posted the statement at 18:33 PT; the ministry's English-language account posted it at 21:43 PT. The ministry's English page is dated 2027-01-02 07:55, with no time zone shown; if that is Tehran time, it is 2027-01-01 20:25 PT. ([Iran's embassy in Ghana, 2027-01-01 18:33 PT](https://x.com/IRAN_GHANA/status/2139188397520425296); [Iranian Ministry of Foreign Affairs](https://en.mfa.ir/portal/NewsView/800368); [Iranian Foreign Ministry on X, 2027-01-01 21:43 PT](https://x.com/IRIMFA_EN/status/2139236055421190363))
+- **Iranian retaliation.** At 19:55 PT, Iran's state broadcaster Press TV reported that the IRGC had launched "Operation Manifest Triumph" in response. At 19:17 PT, Press TV reported that Iran's Atomic Energy Organization said the nuclear facility at Fordow was targeted. ([Press TV, 2027-01-01 19:55 PT](https://x.com/PressTV/status/2139208963166224760); [Press TV, 2027-01-01 19:17 PT](https://x.com/PressTV/status/2139199419635372417))
+- **Earlier statement.** A day before, on the evening of 2026-12-31, Trump had said there were no "imminent" plans for new strikes on Iran (see the morning entry for 2027-01-01 below).
+
+Confidence: high that the United States and Israel resumed strikes on Iran and that Iran retaliated; low on either side's claims about damage.
+
+<span class="gap" markdown="1"><strong>Open gap:</strong> independently verified casualty figures and damage on all sides (UNAVAILABLE).</span>
+
+Sources:
+
+- [IDF, 2027-01-01 15:21 PT](https://x.com/IDF/status/2139139862171136099)
+- [White House, 2027-01-01 15:25 PT](https://x.com/WhiteHouse/status/2139140876320321848)
+- [IDF, 2027-01-01 15:26 PT](https://x.com/IDF/status/2139141125348700508)
+- [CENTCOM, 2027-01-01 16:46 PT](https://x.com/CENTCOM/status/2139161443886829708)
+- [CENTCOM, 2027-01-01 18:28 PT](https://x.com/CENTCOM/status/2139186972681785378)
+- [Iran's embassy in Ghana, 2027-01-01 18:33 PT](https://x.com/IRAN_GHANA/status/2139188397520425296)
+- [IDF, 2027-01-01 18:40 PT](https://x.com/IDF/status/2139189939455635694)
+- [Press TV, 2027-01-01 19:17 PT](https://x.com/PressTV/status/2139199419635372417)
+- [Press TV, 2027-01-01 19:55 PT](https://x.com/PressTV/status/2139208963166224760)
+- [Iranian Ministry of Foreign Affairs, dated 2027-01-02](https://en.mfa.ir/portal/NewsView/800368)
+- [Iranian Foreign Ministry on X, 2027-01-01 21:43 PT](https://x.com/IRIMFA_EN/status/2139236055421190363)
+- [Reuters live coverage](https://www.reuters.com/live/iran-war-live-us-israel-launch-new-wave-major-air-attacks-tehran-2027-01-02/)
+
 ## <a id="2027-01-01"></a>2027-01-01: Iran, the New Year truce in Ukraine, and Xi on Taiwan
 {: #iran-the-new-year-truce-in-ukraine-and-xi-on-taiwan-2027-01-01 }
 

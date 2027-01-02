@@ -389,3 +389,128 @@ Added 2027-01-01. Sources gathered for [china-primary-sources.md](china-primary-
 - CN-MD23: 2025-05-28 — 军队采购网, 无人机配套采购更正公告 (Army Procurement Network, Correction notice for drone accessories procurement) [primary Chinese source, official procurement notice]: https://www.plap.mil.cn/freecms/site/juncai/ggxx/info/2025/8a1d04ed970696e5019714e0f0e660f9.html
 - CN-MD24: 2015-01-04 — 新华网 via 人民网, 全军武器装备采购信息网上线运行 (Xinhua via People's Daily Online, The Military Weapons and Equipment Procurement Network goes online) [primary Chinese source, state media]: http://politics.people.com.cn/n/2015/0104/c1001-26321981.html
 - Not reached: 全军武器装备采购信息网 (Military Weapons and Equipment Procurement Network), https://www.weain.mil.cn/ (fetch timed out; direct request returned 403).
+
+## 2027-01-01 - War on the Rocks campaign material
+
+Sources gathered from the freely readable War on the Rocks archive for [campaigns-wotr.md](campaigns-wotr.md). War on the Rocks is commentary and analysis, not a primary source.
+
+### Chapter 1. The Peace Dividend (1991–2001)
+
+- WOTR-01: 2016-07-12 — James Goldgeier, Promises Made, Promises Broken? What Yeltsin Was Told About NATO in 1993 and Why It Matters [commentary/analysis]: https://warontherocks.com/promises-made-promises-broken-what-yeltsin-was-told-about-nato-in-1993-and-why-it-matters/
+- WOTR-02: 2017-09-07 — James Graham Wilson, Until He Ran Out of Fight: How Gorbachev’s Convictions Shaped the End of the Cold War [commentary/analysis]: https://warontherocks.com/until-he-ran-out-of-fight-how-gorbachevs-convictions-shaped-the-end-of-the-cold-war/
+- WOTR-03: 2017-12-22 — John R. Deni, Tie Lethal Aid for Ukraine to an Admission that NATO Made a Mistake [commentary/analysis]: https://warontherocks.com/tie-lethal-aid-ukraine-admission-nato-made-mistake/
+- WOTR-04: 2018-02-12 — James Goldgeier, Less Whole, Less Free, Less at Peace: Whither America’s Strategy for a Post-Cold War Europe? [commentary/analysis]: https://warontherocks.com/less-whole-less-free-less-peace-whither-americas-strategy-post-cold-war-europe/
+- WOTR-05: 2018-12-10 — Joshua Shifrinson, George H.W. Bush: American Radical [commentary/analysis]: https://warontherocks.com/george-hw-bush-american-radical/
+- WOTR-06: 2019-03-01 — Matthew Cancian and Mark Cancian, It Is Long Past Time to Stop Expanding NATO [commentary/analysis]: https://warontherocks.com/it-is-long-past-time-to-stop-expanding-nato/
+- WOTR-07: 2019-03-07 — Mike Sweeney, NATO Expansion Got Some Big Things Right [commentary/analysis]: https://warontherocks.com/nato-expansion-got-some-big-things-right/
+- WOTR-08: 2019-03-24 — James Goldgeier and Gorana Grgić, The Kosovo War in Retrospect [commentary/analysis]: https://warontherocks.com/the-kosovo-war-in-retrospect/
+- WOTR-09: 2021-09-10 — Philip Zelikow, Reflections on 9/11 Twenty Years After [commentary/analysis]: https://warontherocks.com/reflections-on-9-11-twenty-years-after/
+- WOTR-10: 2026-08-17 — Jonathan Schroden, What Have We Learned from the 9/11 Wars? Not Nearly Enough [commentary/analysis]: https://warontherocks.com/what-have-we-learned-from-the-9-11-wars-not-nearly-enough/
+
+### Chapter 2. The Turn (2007–2014)
+
+- WOTR-11: 2014-07-18 — Ryan Evans, #MH17: What we know so far – UPDATED [commentary/analysis]: https://warontherocks.com/mh17-what-we-know-so-far/
+- WOTR-12: 2014-07-20 — Ryan Evans, United States Assessment of the Downing of Flight MH17 and its Aftermath [commentary/analysis]: https://warontherocks.com/hasty-ambush/united-states-assessment-of-the-downing-of-flight-mh17-and-its-aftermath/
+- WOTR-13: 2014-07-23 — Harry Kazianis, The Missile Launcher that Shot Down MH17 [commentary/analysis]: https://warontherocks.com/the-missile-launcher-that-shot-down-mh17/
+- WOTR-14: 2014-10-08 — Lawrence Freedman, Ukraine and the Art of Limited War [commentary/analysis]: https://warontherocks.com/ukraine-and-the-art-of-limited-war/
+- WOTR-15: 2014-11-10 — Dmitry Gorenburg, Russia and Ukraine: Not the Military Balance You Think [commentary/analysis]: https://warontherocks.com/russia-and-ukraine-not-the-military-balance-you-think/
+- WOTR-16: 2015-03-02 — Andrew Erickson, Austin Strange, Dean Cheng, Ely Ratner, Shawn Brimley, Robert Haddick, Mira Rapp-Hooper, and Zack Cooper, China’s Menacing Sandcastles in the South China Sea [commentary/analysis]: https://warontherocks.com/chinas-menacing-sandcastles-in-the-south-china-sea/
+- WOTR-17: 2015-06-10 — David S. Yost, The Budapest Memorandum and the Russia-Ukraine Crisis [commentary/analysis]: https://warontherocks.com/the-budapest-memorandum-and-the-russia-ukraine-crisis/
+- WOTR-18: 2016-05-02 — Zack Cooper and Jake Douglas, Successful Signaling at Scarborough Shoal? [commentary/analysis]: https://warontherocks.com/successful-signaling-at-scarborough-shoal/
+- WOTR-19: 2016-08-19 — Michael Kofman, The Crimean Crisis and Russia’s Military Posture in the Black Sea [commentary/analysis]: https://warontherocks.com/the-crimean-crisis-and-russias-military-posture-in-the-black-sea/
+- WOTR-20: 2017-08-08 — William Ruger, Can Georgia be a Useful American Ally? [commentary/analysis]: https://warontherocks.com/can-georgia-be-a-useful-american-ally/
+- WOTR-21: 2018-08-17 — Michael Kofman, The August War, Ten Years On: A Retrospective on the Russo-Georgian War [commentary/analysis]: https://warontherocks.com/the-august-war-ten-years-on-a-retrospective-on-the-russo-georgian-war/
+- WOTR-22: 2018-09-04 — Michael Kofman, Russian Performance in the Russo-Georgian War Revisited [commentary/analysis]: https://warontherocks.com/russian-performance-in-the-russo-georgian-war-revisited/
+
+### Chapter 3. Friction Across Every System (2016–2021)
+
+- WOTR-23: 2016-06-26 — Patrick Cronin and Harry Krejsa, How Will China React to the Gavel Coming Down in the South China Sea? [commentary/analysis]: https://warontherocks.com/how-will-china-react-to-the-gavel-coming-down-in-the-south-china-sea/
+- WOTR-24: 2016-09-01 — Michael Poznansky, The Ordinary and Unique in Russia’s Electoral Information Warfare Game [commentary/analysis]: https://warontherocks.com/the-ordinary-and-unique-in-russias-electoral-information-warfare-game/
+- WOTR-25: 2018-02-06 — Joshua Rovner, Could Obama Have Stopped the Election Hack? [commentary/analysis]: https://warontherocks.com/obama-stopped-election-hack/
+- WOTR-26: 2018-08-03 — Wilson VornDick, The Unintended Consequences of a Trade War With China [commentary/analysis]: https://warontherocks.com/the-unintended-consequences-of-a-trade-war-with-china/
+- WOTR-27: 2018-10-26 — Michael Kofman, Under the Missile’s Shadow: What Does the Passing of the INF Treaty Mean? [commentary/analysis]: https://warontherocks.com/under-the-missiles-shadow-what-does-the-passing-of-the-inf-treaty-mean/
+- WOTR-28: 2019-05-30 — Darren Lim and Victor Ferguson, Huawei and the U.S.-China Supply Chain Wars: The Contradictions of a Decoupling Strategy [commentary/analysis]: https://warontherocks.com/huawei-and-the-u-s-china-supply-chain-wars-the-contradictions-of-a-decoupling-strategy/
+- WOTR-29: 2019-07-16 — Thomas G. Mahnken, Countering Missiles with Missiles: U.S. Military Posture After the INF Treaty [commentary/analysis]: https://warontherocks.com/countering-missiles-with-missiles-the-u-s-military-after-the-inf-treaty/
+- WOTR-30: 2019-08-23 — Joel Wuthnow, The Re-conquerors of Hong Kong? A Primer on China’s People’s Armed Police [commentary/analysis]: https://warontherocks.com/the-re-conquerors-of-hong-kong-a-primer-on-chinas-peoples-armed-police/
+- WOTR-31: 2020-04-03 — Stephen Biddle and Tami Davis Biddle, Wartime Lessons for Industrial Mobilization in a Time of Pandemic [commentary/analysis]: https://warontherocks.com/wartime-lessons-for-industrial-mobilization-in-a-time-of-pandemic/
+- WOTR-32: 2020-04-13 — Dan Else, The History of the Defense Production Act and What it Means for COVID-19 [commentary/analysis]: https://warontherocks.com/the-history-of-the-defense-production-act-and-what-it-means-for-covid-19/
+- WOTR-33: 2020-07-31 — Matt Vallone, U.S. Defense Spending During and After the Pandemic [commentary/analysis]: https://warontherocks.com/u-s-defense-spending-during-and-after-the-pandemic/
+- WOTR-34: 2021-09-15 — Cole Livieratos, The Subprime Strategy Crisis: Failed Strategic Assessment in Afghanistan [commentary/analysis]: https://warontherocks.com/the-subprime-strategy-crisis-failed-strategic-assessment-in-afghanistan/
+- WOTR-35: 2021-09-07 — Evan Braden Montgomery, Credibility Controversies: The Implications of Afghanistan for the Indo-Pacific [commentary/analysis]: https://warontherocks.com/credibility-controversies-the-implications-of-afghanistan-for-the-indo-pacific/
+- WOTR-36: 2020-03-26 — Joseph S. Nye Jr., COVID-19’s Painful Lesson About Strategy and Power [commentary/analysis]: https://warontherocks.com/covid-19s-painful-lesson-about-strategy-and-power/
+- WOTR-37: 2020-10-15 — Dov H. Levin, How to Manage the Threat of Foreign Election Interference [commentary/analysis]: https://warontherocks.com/how-to-manage-the-threat-of-foreign-election-interference/
+
+### Chapter 4. February 24, 2022
+
+- WOTR-38: 2021-11-23 — Alex Vershinin, Feeding the Bear: A Closer Look at Russian Army Logistics and the Fait Accompli [commentary/analysis]: https://warontherocks.com/feeding-the-bear-a-closer-look-at-russian-army-logistics/
+- WOTR-39: 2021-12-29 — Ralph Clem and Ray Finch, Strategic Ambiguity and the Risk of War with Russia over Ukraine [commentary/analysis]: https://warontherocks.com/strategic-ambiguity-and-the-risk-of-war-with-russia-over-ukraine/
+- WOTR-40: 2022-01-07 — Maxim A. Suchkov, What Is Russia’s Logic for the Current Crisis? [commentary/analysis]: https://warontherocks.com/what-is-russias-logic-for-the-current-crisis/
+- WOTR-41: 2022-01-24 — Michael Kofman, Putin’s Wager in Russia’s Standoff with the West [commentary/analysis]: https://warontherocks.com/putins-wager-in-russias-standoff-with-the-west/
+- WOTR-42: 2022-02-17 — Fabian Burkhardt, Passports as Pretext: How Russia’s Invasion of Ukraine Could Start [commentary/analysis]: https://warontherocks.com/passports-as-pretext-how-russias-war-on-ukraine-could-start/
+- WOTR-43: 2022-02-18 — Brian Petit, Can Ukrainian Resistance Foil a Russian Victory? [commentary/analysis]: https://warontherocks.com/can-ukrainian-resistance-foil-a-russian-victory/
+- WOTR-44: 2022-03-02 — James Lacey, Tim Barrick, and Nathan Barrick, The Wargame Before the War: Russia Attacks Ukraine [commentary/analysis]: https://warontherocks.com/the-wargame-before-the-war-russia-attacks-ukraine/
+- WOTR-45: 2022-03-08 — Erik Sand and Suzanne Freeman, The Russian Sanctions Regime and the Risk of Catastrophic Success [commentary/analysis]: https://warontherocks.com/the-russian-sanctions-regime-and-the-risk-of-catastrophic-success/
+- WOTR-46: 2022-03-16 — Joshua Rovner, Putin’s Folly: A Case Study of an Inept Strategist [commentary/analysis]: https://warontherocks.com/putins-folly-a-case-study-of-an-inept-strategist/
+
+### Chapter 5. The Shock (2022)
+
+- WOTR-47: 2022-03-04 — Gregory Brew, From Pledges to Action? Europe’s Move Away from Russian Fossil Fuels [commentary/analysis]: https://warontherocks.com/from-pledges-to-action-europes-move-away-from-russian-fossil-fuels/
+- WOTR-48: 2022-03-24 — Emily Holland and Marco Giuli, The Urgent Case for Energy Austerity [commentary/analysis]: https://warontherocks.com/the-urgent-case-for-energy-austerity/
+- WOTR-49: 2022-05-09 — Heljä Ossa and Tommi Koivula, What Would Finland Bring to the Table for NATO? [commentary/analysis]: https://warontherocks.com/what-would-finland-bring-to-the-table-for-nato/
+- WOTR-50: 2022-05-31 — Zachary Selden, Will Finland and Sweden Joining NATO Deepen the Alliance’s Problems? [commentary/analysis]: https://warontherocks.com/will-finland-and-sweden-joining-nato-deepen-the-alliances-problems/
+- WOTR-51: 2022-08-04 — Morgan Bazilian and Cullen Hendrix, New Winners, New Losers: Toward a New Energy Security [commentary/analysis]: https://warontherocks.com/new-winners-new-losers-toward-a-new-energy-security/
+- WOTR-52: 2022-10-03 — Emily Holland, Permanent Rupture: The European-Russian Energy Relationship Has Ended with Nord Stream [commentary/analysis]: https://warontherocks.com/permanent-rupture-the-european-russian-energy-relationship-has-ended-with-nord-stream/
+- WOTR-53: 2022-12-08 — Minna Ålander and William Alberque, NATO’s Nordic Enlargement: Contingency Planning and Learning Lessons [commentary/analysis]: https://warontherocks.com/natos-nordic-enlargement-contingency-planning-and-learning-lessons/
+- WOTR-54: 2024-03-06 — Heli Hautala, Minna Ålander, Gen. Michael Claesson, Nicholas Lokker, and Magnus Christiansson, In Brief: NATO Enlargement [commentary/analysis]: https://warontherocks.com/in-brief-nato-enlargement/
+
+### Chapter 6. The Chip War (2022–2023)
+
+- WOTR-55: 2022-08-16 — Bonny Lin and Joel Wuthnow, Pushing Back Against China’s New Normal in the Taiwan Strait [commentary/analysis]: https://warontherocks.com/pushing-back-against-chinas-new-normal-in-the-taiwan-strait/
+- WOTR-56: 2022-08-22 — Christopher P. Twomey, The Fourth Taiwan Strait Crisis Is Just Starting [commentary/analysis]: https://warontherocks.com/the-fourth-taiwan-strait-crisis-is-just-starting/
+- WOTR-57: 2022-11-18 — Lyle Morris, Listen to Xi Jinping about Taiwan [commentary/analysis]: https://warontherocks.com/listen-to-xi-jingping-about-taiwan/
+- WOTR-58: 2023-01-06 — Emily Kilcrease, How to Win Friends and Choke China’s Chip Supply [commentary/analysis]: https://warontherocks.com/how-to-win-friends-and-choke-chinas-chip-supply/
+- WOTR-59: 2023-01-25 — Trevor Phillips-Levine, Andrew Tenbusch, Walker Mills, Dylan “Joose” Phillips-Levine, and Collin Fox, Into the Pickle Barrel: How Thinking About Precision as a System Can Expand the Munition Stockpile [commentary/analysis]: https://warontherocks.com/into-the-pickle-barrel-how-thinking-about-precision-as-a-system-can-expand-the-munition-stockpile/
+- WOTR-60: 2023-02-24 — Elliot Ji, Great Leap Nowhere: The Challenges of China’s Semiconductor Industry [commentary/analysis]: https://warontherocks.com/great-leap-nowhere-the-challenges-of-chinas-semiconductor-industry/
+- WOTR-61: 2023-03-16 — Vasabjit Banerjee and Benjamin Tkach, Munitions Return to a Place of Prominence in National Security [commentary/analysis]: https://warontherocks.com/munitions-return-to-a-place-of-prominence-in-national-security/
+- WOTR-62: 2023-04-24 — Tyler Hacker, Money Isn’t Enough: Getting Serious About Precision Munitions [commentary/analysis]: https://warontherocks.com/money-isnt-enough-getting-serious-about-precision-munitions/
+- WOTR-63: 2023-08-16 — John Barrett, You Go to War With the Industrial Base You Have, Not the Industrial Base You Want [commentary/analysis]: https://warontherocks.com/you-go-to-war-with-the-industrial-base-you-have-not-the-industrial-base-you-want/
+- WOTR-64: 2023-10-25 — Sarah Bauerle Danzman, Stephen Ezell, Emily Kilcrease, and Chris Miller, In Brief: New Controls on Chips [commentary/analysis]: https://warontherocks.com/in-brief-new-controls-on-chips/
+- WOTR-65: 2023-12-22 — Megan Hogan, Export Controls Are Only a Short-Term Solution to China’s Chip Progress [commentary/analysis]: https://warontherocks.com/export-controls-are-only-a-short-term-solution-to-chinas-chip-progress/
+- WOTR-66: 2024-04-22 — Ben Noon, How Washington Can Save its Semiconductor Controls on China [commentary/analysis]: https://warontherocks.com/how-washington-can-save-its-semiconductor-controls-on-china/
+
+### Chapter 7. Many Fronts (2023–2026)
+
+- WOTR-67: 2023-10-10 — Bruce Hoffman and Jacob Ware, Israel’s 9/11? How Hamas Terrorist Attacks Will Change the Middle East [commentary/analysis]: https://warontherocks.com/israels-9-11-how-hamas-terrorist-attacks-will-change-the-middle-east/
+- WOTR-68: 2023-10-18 — Raz Zimmt, Iran’s Support for Hamas and the Risk of Multi-Front Escalation [commentary/analysis]: https://warontherocks.com/irans-support-for-hamas-and-the-risk-of-multi-front-escalation/
+- WOTR-69: 2023-11-21 — Jennifer Kavanagh and Jordan Cohen, The True Military Assistance Tradeoff Is Between Israel and Taiwan [commentary/analysis]: https://warontherocks.com/the-true-military-assistance-tradeoff-is-between-israel-and-taiwan/
+- WOTR-70: 2024-04-10 — Alex Vatanka, Mona Yacoubian, Michael Koplow, Naysan Rafati, and Hanin Ghaddar, In Brief: Further Escalation Between Iran and Israel [commentary/analysis]: https://warontherocks.com/in-brief-further-escalation-between-iran-and-israel/
+- WOTR-71: 2024-04-16 — Kevin McCranie, Houthi Attacks in the Red Sea: A New Twist on the Jeune École? [commentary/analysis]: https://warontherocks.com/houthi-attacks-in-the-red-sea-a-new-twist-on-the-jeune-ecole/
+- WOTR-72: 2024-05-29 — Bonny Lin, Amanda Hsiao, and Zack Cooper, In Brief: The New President of Taiwan [commentary/analysis]: https://warontherocks.com/in-brief-the-new-president-of-taiwan/
+- WOTR-73: 2025-04-02 — Joshua Tallis, How the Biden Administration Won Tactically but Failed Strategically in the Red Sea [commentary/analysis]: https://warontherocks.com/how-the-biden-administration-won-tactically-but-failed-strategically-in-the-red-sea/
+- WOTR-74: 2025-07-01 — Sara Moller, Rick Landgraf, Andrew A. Michta, Luis Simon, and Jean-Loup Samaan, What Did the 2025 NATO Summit Achieve? [commentary/analysis]: https://warontherocks.com/what-did-the-2025-nato-summit-achieve/
+- WOTR-75: 2025-07-16 — Bilal Y. Saab and Darren D. White, Lessons Observed from the War Between Israel and Iran [commentary/analysis]: https://warontherocks.com/lessons-observed-from-the-war-between-israel-and-iran/
+- WOTR-76: 2026-02-13 — Michael Kofman, Running to Stand Still: Russian Nuclear Modernization after New START [commentary/analysis]: https://warontherocks.com/running-to-stand-still-russian-nuclear-modernization-after-new-start/
+- WOTR-77: 2026-03-16 — Kelly A. Grieco, Don’t Count Launches: Misreading Iran’s Drone Capacity [commentary/analysis]: https://warontherocks.com/dont-count-launches-misreading-irans-drone-capacity/
+- WOTR-78: 2026-04-02 — Emily Holland, The Iran War and the Energy Lesson We Failed to Learn [commentary/analysis]: https://warontherocks.com/the-iran-war-and-the-energy-lesson-we-failed-to-learn/
+- WOTR-79: 2023-10-17 — Afshon Ostovar, Iran, Israel, and War in the Middle East [commentary/analysis]: https://warontherocks.com/iran-israel-and-war-in-the-middle-east/
+- WOTR-80: 2024-06-25 — Erwin van Veen and Hamidreza Azizi, Playing with Fire: Patterns of Iranian-Israeli Military Confrontation [commentary/analysis]: https://warontherocks.com/playing-with-fire-patterns-of-iranian-israeli-military-confrontation/
+- WOTR-81: 2025-06-20 — Joshua Rovner, Intelligence, Strategy, and the Israeli-Iranian War [commentary/analysis]: https://warontherocks.com/intelligence-strategy-and-the-israeli-iranian-war/
+- WOTR-82: 2026-02-28 — Nima Gerami, Twice Bombed, Still Nuclear: The Limits of Force Against Iran’s Atomic Program [commentary/analysis]: https://warontherocks.com/twice-bombed-still-nuclear-the-limits-of-force-against-irans-atomic-program/
+- WOTR-83: 2026-04-01 — Tyler Hacker, Greg Malandrino, and Evan Braden Montgomery, The Arsenal as the Battlefield: The War on Iran and the Return of Counter-Industrial Targeting [commentary/analysis]: https://warontherocks.com/the-arsenal-as-the-battlefield-the-war-on-iran-and-the-return-of-counter-industrial-targeting/
+- WOTR-84: 2026-04-15 — Emma Salisbury, Jennifer Parker, Alex Vatanka, Yun Sun, and Alessio Patalano, Bonus In Brief: Choke Point: The Risks and Realities of America’s Iran Blockade [commentary/analysis]: https://warontherocks.com/bonus-in-brief-choke-point-the-risks-and-realities-of-americas-iran-blockade/
+- WOTR-85: 2026-05-20 — Choong-Koo Lee, A Check-In On North Korea and Russia’s Wartime Partnership [commentary/analysis]: https://warontherocks.com/a-check-in-on-north-korea-and-russias-wartime-partnership/
+- WOTR-86: 2024-02-23 — Gregory Brew, Red Sea Shocks and the New More Stable Normal [commentary/analysis]: https://warontherocks.com/red-sea-shocks-and-the-new-more-stable-normal/
+- WOTR-87: 2024-04-23 — Allison Minor, Solving the Houthi Threat to Freedom of Navigation [commentary/analysis]: https://warontherocks.com/solving-the-houthi-threat-to-freedom-of-navigation/
+
+### Campaign candidates
+
+- WOTR-88: 2020-04-27 — Benjamin Jensen, The Rest of the Story: Evaluating the U.S. Marine Corps Force Design 2030 [commentary/analysis]: https://warontherocks.com/the-rest-of-the-story-evaluating-the-u-s-marine-corps-force-design-2030/
+- WOTR-89: 2020-05-14 — Matthew Fay and Michael A. Hunzeker, No Sure Victory: The Marines New Force Design Plan and the Politics of Implementation [commentary/analysis]: https://warontherocks.com/no-sure-victory-the-marines-new-force-design-plan-and-the-politics-of-implementation/
+- WOTR-90: 2022-07-12 — Scott Cuomo, On-the-Ground Truth and Force Design 2030 Reconciliation: A Way Forward [commentary/analysis]: https://warontherocks.com/on-the-ground-truth-and-force-design-2030-reconciliation-a-way-forward/
+- WOTR-91: 2024-01-29 — C. Travis Reese, Ian Brown, Zach Ota, Travis Hord, Leo Spaeder, and Brian Strom, Trends in Maritime Challenges Indicate Force Design 2030 Is the Proper Path [commentary/analysis]: https://warontherocks.com/trends-in-maritime-challenges-indicate-force-design-2030-is-the-proper-path/
+- WOTR-92: 2025-07-01 — Ryan Pallas, Marine Force Design Is Four Decades in the Making [commentary/analysis]: https://warontherocks.com/marine-force-design-is-four-decades-in-the-making/
+- WOTR-93: 2026-03-27 — Stacie Pettyjohn and Molly Campbell, Hellscape Taiwan: A Porcupine Defense in the Drone Age [commentary/analysis]: https://warontherocks.com/hellscape-taiwan-a-porcupine-defense-in-the-drone-age/
+- WOTR-94: 2025-11-21 — Zachary Griffiths and Jeff Ivas, The Case for Treating Drones as Ammunition [commentary/analysis]: https://warontherocks.com/the-case-for-treating-drones-as-ammunition/
+- WOTR-95: 2025-07-17 — Martin C. Feldmann and Gene Keselman, Factories First: Winning the Drone War Before It Starts [commentary/analysis]: https://warontherocks.com/cogs-of-war/factories-first-winning-the-drone-war-before-it-starts/
+- WOTR-96: 2026-01-03 — Ryan Evans, Trump’s Venezuelan Regime Change: Why Do People Keep Getting Him Wrong on Foreign Policy? [commentary/analysis]: https://warontherocks.com/trumps-venezuelan-regime-change-why-do-people-keep-getting-him-wrong-on-foreign-policy/
+- WOTR-97: 2026-04-03 — Charles Larratt-Smith, The Limits of Trump’s Regime Capture Strategy from Venezuela to Cuba [commentary/analysis]: https://warontherocks.com/the-limits-of-trumps-regime-capture-strategy-from-venezuela-to-cuba/

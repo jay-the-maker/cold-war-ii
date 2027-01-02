@@ -79,6 +79,14 @@ Where the estimates disagree: CSIS gives PAC-3 MSE output as "around 600" a year
 - [Bloomberg](https://www.bloomberg.com/graphics/2026-china-missiles-military-ambitions/) (May 2026, press): 81 listed Chinese firms disclosed supplying key components to the missile industry, more than double the number in 2013. CNN (November 2025, as reported by Asia Times, May 2026): China expanded 60 percent of 136 missile-related facilities between 2020 and 2025.
 - Missiles produced per year by China: UNAVAILABLE.
 
+### Chinese primary sources
+
+Added 2027-01-01 after the request for more primary Chinese-source data on magazine depth. Full note: [china-primary-sources.md](china-primary-sources.md).
+
+- The PRC does not publish stockpile totals. A listed ammunition maker's IPO prospectus says that, under the defense industry state-secret rules, "武器装备生产、交付的数量"属于国家秘密 ("the quantities of weapons and equipment produced and delivered" are state secrets), and that military capacity, output and sales were exempt from disclosure (Anhui Great Wall Military Industry, prospectus signed 2018-07-17).
+- Best primary proxies found: capacity utilization above 100 percent on Great Wall's mortar shell, rocket, fuze and propelling charge lines in 2015 to 2017 (absolute capacity withheld); military revenue and order values in yuan, with quantities withheld; exercise reports, of which only one gives a quantity, "数十枚火箭弹" (dozens of rockets) in live fire on 2025-12-30; and the Joint Logistic Support Force's unit-of-issue reserve policy, under which one battalion basic load of air-defense missiles was delivered in under 6 hours in an exercise (PLA Daily, 2021-08-25).
+- The China stock figures above, from the Pentagon report and CSIS, remain Western estimates.
+
 ## Russia
 
 - **Shells.** Estonian Foreign Intelligence Service annual report (reported 2026-02-11, official intelligence assessment): roughly 7 million shells, mortar rounds and rockets in 2025, up from 4.5 million in 2024, 3.5 million in 2023 and 400,000 in 2021. Of the 2025 output, 3.4 million were howitzer rounds. Daily use settled at 10,000 to 15,000 rounds after peaks of up to 60,000 a day in spring 2022. [Euromaidan Press](https://euromaidanpress.com/2026/02/11/russian-shell-production-reaches-7-million-annually-17-times-pre-invasion-levels-estonian-intelligence/)

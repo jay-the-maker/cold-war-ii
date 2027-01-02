@@ -9,6 +9,7 @@ Gathered public material for Cold War II. This folder is separate from the chapt
 - [theme-bureaucracy.md](theme-bureaucracy.md): economic inefficiency and bloated government, comparing Soviet planning and the US defense budget and acquisition system.
 - [theme-un-cost.md](theme-un-cost.md): the true cost of the UN (regular, peacekeeping and UN system budgets), compared with the League of Nations, with management, NGO spend, outcomes against spend and a per-capita basic income counterfactual; data in [data/un-cost.csv](data/un-cost.csv).
 - [theme-pla-purges.md](theme-pla-purges.md): timeline of Xi Jinping's purges of senior PLA officers, 2022–2026, with the Russian parallel in [theme-russia-mod-corruption.md](theme-russia-mod-corruption.md) on defense corruption and military readiness.
+- [china-primary-sources.md](china-primary-sources.md): Chinese primary sources on PLA magazine depth, what they show (capacity signals, contracts, exercise expenditure, reserve policy) and what they withhold, linked from [magazine-depth.md](magazine-depth.md).
 - [data/](data/README.md): the same material as CSV and JSON (munitions, production inputs, companies, people, theaters, opportunity costs), with H3 cells for public locations.
 - [theme-force-design.md](theme-force-design.md): the U.S. Marine Corps' Force Design 2030, its updates, and the public debate and congressional oversight.
 

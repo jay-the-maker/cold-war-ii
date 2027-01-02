@@ -21,7 +21,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate (USGS)"
   },
   {
     "input": "Gallium",
@@ -45,7 +47,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate (USGS)"
   },
   {
     "input": "Tungsten",
@@ -69,7 +73,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate (USGS)"
   },
   {
     "input": "Rare earths",
@@ -93,7 +99,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate (USGS)"
   },
   {
     "input": "Germanium",
@@ -117,7 +125,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "",
+    "source_basis": ""
   },
   {
     "input": "Aluminium (primary)",
@@ -141,7 +151,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate (USGS)"
   },
   {
     "input": "Aluminium (primary)",
@@ -165,7 +177,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "primary (own government statement)"
   },
   {
     "input": "Crude steel",
@@ -189,7 +203,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "input": "Crude steel",
@@ -213,7 +229,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "input": "Crude steel",
@@ -237,7 +255,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "input": "TNT",
@@ -261,7 +281,9 @@
     "lat": "37.2500",
     "lon": "-87.2700",
     "h3_res1": "81267ffffffffff",
-    "h3_res2": "82266ffffffffff"
+    "h3_res2": "82266ffffffffff",
+    "source_language": "English",
+    "source_basis": "primary (own government statement)"
   },
   {
     "input": "RDX and HMX",
@@ -285,7 +307,9 @@
     "lat": "36.5300",
     "lon": "-82.6200",
     "h3_res1": "8144fffffffffff",
-    "h3_res2": "822a9ffffffffff"
+    "h3_res2": "822a9ffffffffff",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "input": "Nitrocellulose and nitric acid",
@@ -309,7 +333,9 @@
     "lat": "59.4081",
     "lon": "56.8053",
     "h3_res1": "8110fffffffffff",
-    "h3_res2": "8210e7fffffffff"
+    "h3_res2": "8210e7fffffffff",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "input": "Solid rocket motors",
@@ -333,7 +359,9 @@
     "lat": "33.5846",
     "lon": "-92.8343",
     "h3_res1": "81447ffffffffff",
-    "h3_res2": "82444ffffffffff"
+    "h3_res2": "82444ffffffffff",
+    "source_language": "English",
+    "source_basis": "primary (own government statement)"
   },
   {
     "input": "Shipbuilding capacity",
@@ -357,7 +385,9 @@
     "lat": "31.3500",
     "lon": "121.7400",
     "h3_res1": "8130bffffffffff",
-    "h3_res2": "82309ffffffffff"
+    "h3_res2": "82309ffffffffff",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "input": "Shipyard workforce",
@@ -381,7 +411,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "input": "Advanced semiconductors",
@@ -405,7 +437,9 @@
     "lat": "24.8138",
     "lon": "120.9675",
     "h3_res1": "814bbffffffffff",
-    "h3_res2": "824ba7fffffffff"
+    "h3_res2": "824ba7fffffffff",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "input": "Missile production lead time",
@@ -429,7 +463,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "input": "Imported microelectronics for drones",
@@ -453,7 +489,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "input": "Optical fiber and mesh radio modems",
@@ -477,7 +515,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "input": "Drone engines",
@@ -501,7 +541,9 @@
     "lat": "55.8300",
     "lon": "52.0500",
     "h3_res1": "8110bffffffffff",
-    "h3_res2": "8210affffffffff"
+    "h3_res2": "8210affffffffff",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "input": "Foreign microchips in Orlan-10 drones",
@@ -525,6 +567,60 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
+  },
+  {
+    "input": "Industrial explosives (civilian)",
+    "category": "explosives",
+    "country": "China",
+    "measure": "output; licensed production capacity",
+    "value": "436.46 output; 615.48 licensed capacity",
+    "unit": "10,000 tonnes",
+    "as_of": "2025",
+    "world_share_pct": "",
+    "export_controls": "",
+    "plants_or_makers": "",
+    "lead_time": "",
+    "single_point_of_failure": "",
+    "depends_systems": "",
+    "source_url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/20263/47eab05b80964f0ea79e3c2a37c80a18.pdf",
+    "confidence": "official",
+    "notes": "MIIT, 2025年民爆行业统计年报 (2025 Statistical Annual Report on the Civil Explosives Industry): industrial explosives output 436.46万吨, down 3.08 percent; licensed capacity 615.48万吨 at end of 2025, utilization 70.70 percent; industrial detonator output 6.88亿发. Civilian mining and construction explosives, not military fillings. Inferred: unused licensed capacity about 179.02万吨 (615.48 - 436.46). Whether any could be turned to military use: UNAVAILABLE. See ../../china-primary-sources.md.",
+    "chapters": "Ch 7",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "input": "Nitrocellulose (civilian)",
+    "category": "propellants",
+    "country": "China",
+    "measure": "civilian capacity, North Chemical Industry Co. (Beihua)",
+    "value": "30000",
+    "unit": "tonnes per year",
+    "as_of": "2024-11-05",
+    "world_share_pct": "",
+    "export_controls": "",
+    "plants_or_makers": "",
+    "lead_time": "",
+    "single_point_of_failure": "",
+    "depends_systems": "Propelling charges, Great Wall Military Industry (Hongxing Electromechanical)",
+    "source_url": "http://static.cninfo.com.cn/finalpage/2024-11-05/1221638276.PDF",
+    "confidence": "company statement",
+    "notes": "北化股份投资者关系活动记录表 (North Chemical Industry investor relations activity record), 2024-11-05: 西安生产线关停后，公司民用硝化棉产能 3 万吨/年 (after the Xi'an line was shut down, the company's civilian nitrocellulose capacity is 30,000 tonnes a year). Civilian capacity of one listed producer only. Military nitrocellulose and propellant capacity: UNAVAILABLE.",
+    "chapters": "Ch 7",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
   }
 ]

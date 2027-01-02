@@ -1,6 +1,18 @@
 # Influences: what people imagined
 
-These are novels that shape this project's tone and the questions it asks. They are fiction. Nothing in them counts as evidence for any claim in this history. Where a novel predicted something, the project checks the prediction against what actually happened and cites real sources for the outcome.
+This page lists what people expected the future to look like. Part of it is fiction, and part is official forecasting. Neither counts as evidence for what actually happened. Each prediction is checked against the real record, with real sources for the outcome. The official forecasts are primary sources for what US planners expected, which is why they are useful.
+
+## Official forecasts (primary sources for expectations)
+
+| Title | Issued by | Year | Why it matters here |
+| --- | --- | --- | --- |
+| *Joint Vision 2010* | US Joint Chiefs of Staff | 1996 | The post-Cold War vision of how US forces would dominate future wars. |
+| *Joint Vision 2020* | US Joint Chiefs of Staff | 2000 | The update, written just before 9/11. |
+| *Joint Operating Environment 2035 (JOE 2035)* | US Joint Staff | 2016 | The forecast of a contested and disordered world, including great-power competition. |
+
+## Fiction
+
+These are novels that shape this project's tone and the questions it asks. They are fiction.
 
 | Title | Author(s) | Year | Why it matters here |
 | --- | --- | --- | --- |
@@ -11,6 +23,6 @@ These are novels that shape this project's tone and the questions it asks. They 
 
 ## How they are used
 
-- As tone and story references, not sources.
-- In a clearly marked "what people imagined" thread, where each prediction is set beside the real record.
-- Any quotation from these books is quoted exactly and credited to the book.
+- Fiction serves as tone and story references, not sources.
+- In a clearly marked "what people imagined" thread, each prediction, official or fictional, is set beside the real record.
+- Any quotation is quoted exactly and credited to its document or book.

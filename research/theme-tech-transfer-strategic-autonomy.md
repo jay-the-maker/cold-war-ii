@@ -1,4 +1,3 @@
-RESEARCH_UNCHANGED_ON_REMOTE
 # Technology transfer and strategic autonomy: the KUKA sale, and Nvidia and China
 
 Research note for Cold War II. Compiled 2027-01-01. Jay's asks (2027-01-01 22:54–22:55 PT): "Sale of KUKA robotics to china, strategic autonomy generally impact"; "Obviously the Huang nvida scandal"; "Honey pot."

@@ -267,3 +267,11 @@ body:has(.fp-banner) .site-footer { max-width: 1360px; }
 .chapter-research-box { border: 2px solid var(--rule); padding: 8px 14px 4px; margin: 2em 0 1em; }
 .chapter-research-box h2 { text-align: center; margin: 0.2em 0 0.4em; padding-bottom: 5px; border-bottom: 1px solid var(--rule); font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.04em; }
 .chapter-research-box li { margin-bottom: 0.35em; }
+
+/* Wider lead story and research desk box on the front page */
+@media (min-width: 1001px) {
+ .fp-top.fp-top-wide { grid-template-columns: 2fr 3.4fr 1.6fr; }
+ .fp-research ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0 18px; }
+}
+.fp-research { margin: 14px 0; }
+.prose h2, .prose h2 a[id] { scroll-margin-top: 12px; }

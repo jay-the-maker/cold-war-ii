@@ -12,6 +12,7 @@ Machine-readable public estimates behind [../magazine-depth.md](../magazine-dept
 | opportunity-costs.csv | 13 | Cost comparisons, with the arithmetic shown |
 | cost-stack.csv | 5 | Fielded unit cost against cheaper neoprime comparables |
 | client-states.csv | 98 | Dependence and alignment with the United States and China: treaty, bases, debt, trade, arms, UN voting, currency and political signals, with both scores; see [../client-states.md](../client-states.md) |
+| fdi-screening-cases.csv | 44 | Chinese acquisitions and screening cases in Europe (KUKA, Aixtron, 50Hertz, Leifeld, Newport Wafer Fab, Pirelli, Nexperia and 2025 MERICS cases), Chinese FDI in Europe by year, IFR robot figures for China, Nvidia China revenue share and US export control dates; see [../theme-tech-transfer-strategic-autonomy.md](../theme-tech-transfer-strategic-autonomy.md) |
 
 ## Columns
 
@@ -46,3 +47,5 @@ Location columns: location, lat, lon, h3_res1, h3_res2.
 **theaters.csv**: theater, bounds_note (the approximate outline used), h3_res1 and h3_res2 (space-separated lists of cells covering the outline), h3_res1_count, h3_res2_count, chapters. Outlines are approximate and drawn for indexing, not as claims about boundaries. The Arctic is taken as everything north of 66.5 N.
 
 **client-states.csv**: country, iso3, group, centroid_lat, centroid_lon, h3_res1, h3_res2 (H3 cells of the country centroid), then for each measure the value, year and source for both sides (treaty, bases, trade, arms, UN voting, currency, debt, Taiwan recognition), score_us, score_prc, the weight available for each score, lean (US score minus PRC score), source_language, source_basis and notes. Debt is recorded but not included in the scores. Scores are this project's arithmetic, with the formula in [../client-states.md](../client-states.md).
+
+**fdi-screening-cases.csv**: case_id, record_type (screening case, Chinese FDI in Europe, industrial robots China, robot density, Nvidia China revenue, export control rule), year, date, target, target_country, acquirer, acquirer_country, reviewing_authority, outcome, value, metric, unit, notes, source_url, source_language, source_basis, chapters. FDI figures are given with the report vintage because later reports revised earlier years. Shares are this project's arithmetic, with the calculation in the notes.

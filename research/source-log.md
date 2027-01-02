@@ -531,3 +531,37 @@ Research note [client-states.md](client-states.md), with data in [data/client-st
 - PBOC bilateral local currency swap agreements at end-2025: https://www.pbc.gov.cn/en/3688241/3688636/3688657/2026033110452257078/index.html
 - Federal Reserve central bank liquidity swaps: https://federalreserve.gov/monetarypolicy/bst_liquidityswaps.htm
 - Reuters, Solomon Islands plans to replace China security pact with Australia treaty, report says, 2026-11-24: https://www.reuters.com/world/china/solomon-islands-plans-replace-china-security-pact-with-australia-treaty-report-2026-11-24/
+
+## 2027-01-01 - Technology transfer and strategic autonomy (KUKA sale, Nvidia and China)
+
+Research note [theme-tech-transfer-strategic-autonomy.md](theme-tech-transfer-strategic-autonomy.md), with data in [data/fdi-screening-cases.csv](data/fdi-screening-cases.csv) and [data/fdi-screening-cases.json](data/fdi-screening-cases.json), and company rows for KUKA, Midea Group and NVIDIA in [data/companies.csv](data/companies.csv). Jay's asks, 2027-01-01 22:54-22:55 PT. Sources used:
+
+- KUKA AG disclosures and statements, 2016-05-18 to 2025-12-16, including the ad hoc offer disclosure, the investor agreement release and presentation, the reasoned opinion, the 2021 squeeze-out request, the 2022 squeeze-out completion and the 2024 annual report: https://www.kuka.com/
+- AFP via Yahoo Finance, China's Midea grabs near-95% stake in German firm Kuka, 2016-08-08: https://sg.finance.yahoo.com/news/chinas-midea-grabs-near-95-093650591.html
+- Reuters, German economy minister says would welcome European bid for Kuka, 2016-05-19: https://www.reuters.com/article/technology/german-economy-minister-says-would-welcome-european-bid-for-kuka-idUSKCN0YA2E4/
+- n-tv, Kuka beschäftigt die große Politik, 2016-05-30: https://www.n-tv.de/wirtschaft/Kuka-beschaeftigt-die-grosse-politik-article17815386.html
+- Voith press release, 2016-07-03: https://www.voith.com/corp-de/news-room/press-releases-70540.html
+- AidData, China Construction Bank loan for the KUKA acquisition: https://china.aiddata.org/projects/102140
+- gettex delisting notice for KUKA, 2022-11-11: https://www.gettex.de/fileadmin/bulletin/bekanntmachungen_gettex_20221111.pdf
+- Augsburger Allgemeine on Siemens and KUKA (2018-12-20), Systems job cuts (2024-05-21) and the 2026-01-29 job figures; BR24 on the 2025-02-21 job cuts
+- Sina Finance, Midea board secretary answers on KUKA, 2026-07-31: https://finance.sina.com.cn/stock/relnews/dongmiqa/2026-07-31/doc-inikshrh9394193.shtml
+- Presidential order on Aixtron, 2016-12-02: https://www.presidency.ucsb.edu/documents/order-regarding-the-proposed-acquisition-controlling-interest-aixtron-se-grand-chip
+- US Treasury, statement on signing of FIRRMA, 2018-08-13: https://home.treasury.gov/news/press-releases/sm457
+- BAFA on the ninth AWV amendment, 2017-08-02; Federal Ministry for Economic Affairs FAQ on investment screening; GÖRG and GvW on AWV amendments
+- KfW, purchase of 20 percent of Eurogrid / 50Hertz, 2018-07-27; Der Spiegel on Leifeld, 2018-08-01
+- National Industrial Strategy 2030, February 2019; European Commission China outlook, 2019-03-12; Regulation (EU) 2019/452; EU economic security strategy, 2023-06-20; Commission on the screening revision, 2025-12-11
+- Élysée, Macron Sorbonne speech, 2017-09-26
+- UK Government, Newport Wafer Fab final order, 2022-11-16; Government of the Netherlands on Nexperia, 2025-11-06 and 2025-11-19; Enterprise Chamber ruling, 2026-02-11; Politico Europe on Pirelli, 2023-06-17
+- MERICS and Rhodium Group, Chinese FDI in Europe reports, 2016 to 2025 updates (2025 update, May 2026): https://merics.org/sites/default/files/2026-05/MERICS-Rhodium-Group-COFDI-Update-2026_WEB.pdf
+- IFR World Robotics China releases, 2024-09-24, 2025-09-25 and 2026-09-24; IFR robot density releases, 2024-12-20 and 2026-11-12; Nikkan Kogyo summary, 2022-02-02
+- Wikipedia, Jensen Huang scandal, accessed 2027-01-01 (secondary, used to identify the episode and to summarize reporting by the New York Times, CNN, Reuters and CBS): https://en.wikipedia.org/wiki/Jensen_Huang_scandal
+- NPR, What's a honey trap? The spy tactic that helped topple Jensen Huang, 2026-11-12, updated 2026-11-15: https://www.npr.org/2026/11/12/nx-s1-6039266/jensen-huang-china-honey-trap-nvidia-spies-sex-alice-huang
+- The Wall Street Journal, No Evidence China Orchestrated Jensen Huang's Affair, Officials Brief Congress (headline only): https://www.wsj.com/politics/national-security/no-evidence-china-orchestrated-jensen-huangs-affair-officials-brief-congress-00228bb7
+- Bloomberg, What Jensen Huang's Affair Reveals About the Myth of the Honey Trap, 2026-12-18 (headline only): https://www.bloomberg.com/news/articles/2026-12-18/what-jensen-huang-s-affair-reveals-about-the-myth-of-the-honey-trap
+- The Globe and Mail, China says it doesn't use 'honeytraps', 2026-11-11: https://www.theglobeandmail.com/world/article-china-honey-traps-nvidia-ceo-affair/
+- CBS News, Justice Department investigating lawyer who allegedly targeted U.S. diplomats for sexual relationships, 2026-12-31: https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/
+- Wikipedia, Christine Fang spy case, accessed 2027-01-01; BBC News on the MI5 alert over Christine Lee, 2022-01-13; Radio Free Asia on the MSS warning, 2025-02-07
+- BIS export control pages, 2022-10-07, 2023-10-17, 2024-12-02 and 2026-01-13; NVIDIA filings: 8-K 2025-04-09, 10-K for fiscal 2026, 10-Q for the quarter ended 2026-10-25; Stockrow compilation of NVIDIA regional revenue; FourWeekMBA, 2026-10-29
+- DOJ, Operation Gatekeeper, 2025-12-08
+
+Gaps: Paul Fang's on-record words; any documented transfer of KUKA technology to China; the Axios page on Christine Fang (bot check, summarized from NPR and Wikipedia); any court record or official finding of a honey trap directed at Jensen Huang or Nvidia staff.

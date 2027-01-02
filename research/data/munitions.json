@@ -23,7 +23,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -49,7 +51,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -75,7 +79,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -101,7 +107,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -127,7 +135,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "primary (own government statement)"
   },
   {
     "country": "United States",
@@ -153,7 +163,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -179,7 +191,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -205,7 +219,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -231,7 +247,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -257,7 +275,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "United States",
@@ -283,7 +303,9 @@
     "lat": "41.4090",
     "lon": "-75.6624",
     "h3_res1": "812abffffffffff",
-    "h3_res2": "822aa7fffffffff"
+    "h3_res2": "822aa7fffffffff",
+    "source_language": "English",
+    "source_basis": "primary (own government statement)"
   },
   {
     "country": "United States",
@@ -309,7 +331,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "China",
@@ -335,7 +359,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "China",
@@ -361,7 +387,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "China",
@@ -387,7 +415,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "China",
@@ -413,7 +443,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "Russia",
@@ -439,7 +471,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "country": "Russia",
@@ -465,7 +499,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "country": "Russia",
@@ -491,7 +527,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "country": "Russia",
@@ -517,7 +555,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "country": "Russia",
@@ -543,7 +583,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "country": "Russia",
@@ -569,7 +611,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "estimate by a foreign government or intelligence service"
   },
   {
     "country": "North Korea",
@@ -595,7 +639,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "Iran",
@@ -621,7 +667,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "Iran",
@@ -647,7 +695,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "European Union",
@@ -673,7 +723,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "primary (own government statement)"
   },
   {
     "country": "Russia",
@@ -699,7 +751,9 @@
     "lat": "55.8300",
     "lon": "52.0500",
     "h3_res1": "8110bffffffffff",
-    "h3_res2": "8210affffffffff"
+    "h3_res2": "8210affffffffff",
+    "source_language": "English",
+    "source_basis": "Western estimate"
   },
   {
     "country": "Russia",
@@ -725,7 +779,9 @@
     "lat": "56.8527",
     "lon": "53.2115",
     "h3_res1": "8110fffffffffff",
-    "h3_res2": "8210f7fffffffff"
+    "h3_res2": "8210f7fffffffff",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "Russia",
@@ -751,7 +807,9 @@
     "lat": "56.7320",
     "lon": "37.1660",
     "h3_res1": "8111bffffffffff",
-    "h3_res2": "8211affffffffff"
+    "h3_res2": "8211affffffffff",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "Russia",
@@ -777,7 +835,9 @@
     "lat": "59.9311",
     "lon": "30.3609",
     "h3_res1": "81113ffffffffff",
-    "h3_res2": "821107fffffffff"
+    "h3_res2": "821107fffffffff",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "Russia",
@@ -803,7 +863,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "Russia",
@@ -829,7 +891,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "Russia",
@@ -855,7 +919,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "United States",
@@ -881,7 +947,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "United States",
@@ -907,7 +975,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
   },
   {
     "country": "China",
@@ -933,7 +1003,9 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report of Chinese state claims"
   },
   {
     "country": "France",
@@ -959,6 +1031,288 @@
     "lat": "",
     "lon": "",
     "h3_res1": "",
-    "h3_res2": ""
+    "h3_res2": "",
+    "source_language": "English",
+    "source_basis": "press report"
+  },
+  {
+    "country": "China",
+    "system": "PLA ammunition reserves (unit-of-issue pre-storage)",
+    "type": "reserve and replenishment policy",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2021-08-25",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "https://www.mod.gov.cn/gfbw/wzll/yw_214068/4892948.html",
+    "confidence": "official (state military media)",
+    "notes": "PLA Daily via Ministry of National Defense, 2021-08-25: 联勤保障部队探索应急应战弹药基数化储备模式 (The Joint Logistic Support Force explores a unit-of-issue reserve model for ammunition for emergencies and war). In a joint exercise a depot was asked to supply 1个营基数的防空导弹 (one battalion basic load of air-defense missiles); delivery 用时不足6小时 (took less than 6 hours), stated. Policy: 就近就便设置预存预储单元，储备满足战略战役层级基数弹药 (set up pre-storage units nearby and reserve ammunition in basic loads meeting strategic and campaign-level needs). The article says depots sometimes had 弹药储量不足 (insufficient ammunition stocks) and had to draw from other depots. Size of a battalion basic load and stock levels: UNAVAILABLE. See ../china-primary-sources.md.",
+    "chapters": "Ch 6; Ch 7",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Long-range box rocket artillery (远箱火), Justice Mission-2025",
+    "type": "artillery rocket",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2025-12-30",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "https://www.81.cn/yw_208727/16433610.html",
+    "confidence": "official (state military media)",
+    "notes": "PLA Daily via China Military Online, 2025-12-31: 数十枚火箭弹呼啸而出 (dozens of rockets roared out) in live fire at sea areas north and south of Taiwan; 所有火箭弹均精确命中预定弹着海域 (all rockets precisely hit the designated impact area). Stated: dozens; exact count UNAVAILABLE. H-6K bombers used precision-guided munitions for simulated strikes. State media report, written to deter as well as inform.",
+    "chapters": "Ch 6",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Rocket Force conventional missiles, August 2022 Taiwan drills",
+    "type": "ballistic missile",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2022-08",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://www.mod.gov.cn/power/2022-08/11/content_4917890.htm",
+    "confidence": "official (state military media)",
+    "notes": "PLA Daily via Ministry of National Defense, 2022-08-10: the theater Rocket Force 实施多区域、多型号常导火力突击，导弹全部精准命中目标 (carried out conventional missile strikes with multiple types in multiple areas; all missiles precisely hit their targets); the army fired long-range rockets. Number fired: not stated, UNAVAILABLE.",
+    "chapters": "Ch 6",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Rocket Force conventional missiles, Joint Sword exercises 2023 and 2024 and Justice Mission-2025",
+    "type": "ballistic missile",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2025-12-29",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://www.81.cn/syjdt/16215704.html ; https://www.81.cn/yw_208727/16345231.html ; https://xinwen.bjd.com.cn/content/s69523087e4b0687a288efe22.html",
+    "confidence": "official (state media)",
+    "notes": "Official coverage describes Rocket Force strikes as simulated: 2023-04 实施大弹量、多波次模拟火力打击 (simulated fire strikes with a large volume of fire and multiple waves); 2024-10-14 多型号、大弹量、多波次模拟火力打击 (simulated strikes of multiple types, large volume and multiple waves); 2025-12-29 launch vehicles 装载实弹 (loaded live rounds) but carried out 模拟打击 (simulated strikes). Inferred: simulated strikes do not draw down stocks, and they give no public expenditure figure.",
+    "chapters": "Ch 6",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Long-range rocket artillery, Strait Thunder-2025A",
+    "type": "artillery rocket",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2025-04-02",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "https://news.cnr.cn/native/gd/kx/20250402/t20250402_527121231.shtml",
+    "confidence": "official (state media)",
+    "notes": "CCTV via CNR, 2025-04-02: Eastern Theater Command army units 实施远程火力实弹射击演练 (carried out a long-range live-fire drill) against simulated Taiwan targets. Count of rockets fired: not stated, UNAVAILABLE.",
+    "chapters": "Ch 6",
+    "location": "",
+    "lat": "",
+    "lon": "",
+    "h3_res1": "",
+    "h3_res2": "",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Mortar shells, Great Wall Military Industry (Shenjian Technology)",
+    "type": "artillery",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2017",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2018/2018-7/2018-07-17/4583437.PDF",
+    "confidence": "company filing",
+    "notes": "IPO prospectus signed 2018-07-17: military capacity, output and sales exempt from disclosure. Capacity utilization for the mortar shell series stated: 110.70 percent (2015), 101.73 percent (2016), 126.09 percent (2017). Absolute capacity and output: withheld, UNAVAILABLE. Inferred: utilization above 100 percent means output above rated capacity; the basis of rated capacity for military lines is not stated.",
+    "chapters": "Ch 7",
+    "location": "Hefei, Anhui, China (company address in filings)",
+    "lat": "31.8206",
+    "lon": "117.2272",
+    "h3_res1": "8130bffffffffff",
+    "h3_res2": "823097fffffffff",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Propelling charges, Great Wall Military Industry (Hongxing Electromechanical)",
+    "type": "artillery propellant",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2017",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2018/2018-7/2018-07-17/4583437.PDF",
+    "confidence": "company filing",
+    "notes": "IPO prospectus signed 2018-07-17: capacity utilization for the propelling charge series (发射装药系列) stated: 141.96 percent (2015), 167.40 percent (2016), 189.72 percent (2017). Absolute capacity and output: withheld, UNAVAILABLE.",
+    "chapters": "Ch 7",
+    "location": "Hefei, Anhui, China (company address in filings)",
+    "lat": "31.8206",
+    "lon": "117.2272",
+    "h3_res1": "8130bffffffffff",
+    "h3_res2": "823097fffffffff",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Individual rockets, Great Wall Military Industry (Fangyuan Electromechanical)",
+    "type": "rocket",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2017",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2018/2018-7/2018-07-17/4583437.PDF",
+    "confidence": "company filing",
+    "notes": "IPO prospectus signed 2018-07-17: capacity utilization for the individual rocket series (单兵火箭系列) stated: 130.00 percent (2015), 105.14 percent (2016), 110.93 percent (2017). Absolute capacity and output: withheld, UNAVAILABLE.",
+    "chapters": "Ch 7",
+    "location": "Hefei, Anhui, China (company address in filings)",
+    "lat": "31.8206",
+    "lon": "117.2272",
+    "h3_res1": "8130bffffffffff",
+    "h3_res2": "823097fffffffff",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Fuzes, Great Wall Military Industry (Dongfeng Electromechanical)",
+    "type": "fuze",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2017",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2018/2018-7/2018-07-17/4583437.PDF",
+    "confidence": "company filing",
+    "notes": "IPO prospectus signed 2018-07-17: capacity utilization for the fuze series (引信系列) stated: 109.46 percent (2015), 113.70 percent (2016), 115.14 percent (2017). Absolute capacity and output: withheld, UNAVAILABLE.",
+    "chapters": "Ch 7",
+    "location": "Hefei, Anhui, China (company address in filings)",
+    "lat": "31.8206",
+    "lon": "117.2272",
+    "h3_res1": "8130bffffffffff",
+    "h3_res2": "823097fffffffff",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
+  },
+  {
+    "country": "China",
+    "system": "Ammunition equipment and missile/rocket solid-motor products, Guoke Military Industry",
+    "type": "ammunition and solid rocket motors",
+    "stock_low": "",
+    "stock_high": "",
+    "as_of": "2026-06-30",
+    "production_per_year_current": "",
+    "production_per_year_planned": "",
+    "unit_cost_usd": "",
+    "unit_cost_year": "",
+    "range_km": "",
+    "speed": "",
+    "warhead_kg": "",
+    "launch_platforms": "",
+    "salvo_or_interceptors_per_target": "",
+    "source_url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2023/2023-6/2023-06-16/9294673.PDF ; https://static.cninfo.com.cn/finalpage/2026-08-25/1225498409.PDF",
+    "confidence": "company filing",
+    "notes": "IPO prospectus signed 2023-06-16: military capacity, output, sales and unit prices exempt from disclosure. Military revenue in 万元, stated: ammunition equipment 39,231.30 (2020), 47,465.54 (2021), 49,017.55 (2022); missile and rocket solid-motor power and control products 10,277.84 (2020), 13,580.91 (2021), 30,570.14 (2022). 2026 half-year report: 弹药品类订货有所下滑 (ammunition orders declined somewhat) while solid-motor loading grew; a subsidiary upgrade 可提升 20%以上生产能力 (can raise production capacity by more than 20 percent), stated. Output in units: UNAVAILABLE.",
+    "chapters": "Ch 7",
+    "location": "Nanchang, Jiangxi, China (address on prospectus cover)",
+    "lat": "28.6820",
+    "lon": "115.8579",
+    "h3_res1": "8141bffffffffff",
+    "h3_res2": "824187fffffffff",
+    "source_language": "Chinese",
+    "source_basis": "primary Chinese source"
   }
 ]

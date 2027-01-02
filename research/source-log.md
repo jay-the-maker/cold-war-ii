@@ -565,3 +565,54 @@ Research note [theme-tech-transfer-strategic-autonomy.md](theme-tech-transfer-st
 - DOJ, Operation Gatekeeper, 2025-12-08
 
 Gaps: Paul Fang's on-record words; any documented transfer of KUKA technology to China; the Axios page on Christine Fang (bot check, summarized from NPR and Wikipedia); any court record or official finding of a honey trap directed at Jensen Huang or Nvidia staff.
+
+## 2027-01-01 - Commodity shorts: strategic shortfalls, dependencies and short squeezes
+
+Research note [theme-commodity-shorts.md](theme-commodity-shorts.md), with data in [data/critical-materials.csv](data/critical-materials.csv) and [data/short-squeezes.csv](data/short-squeezes.csv). Sources used:
+
+- MOFCOM and GAC Announcement No. 23 of 2023, gallium and germanium export controls, 2023-07-03: https://www.mofcom.gov.cn/zcfb/dwmygl/art/2023/art_52b9a321087f402bb3d310d18b07967e.html
+- MOFCOM and GAC Announcement No. 39 of 2023, graphite export controls, 2023-10-20: https://www.mofcom.gov.cn/zcfb/blgg/art/2023/art_f6b1bc49e2c8482f8eb749012bc66dec.html
+- MOFCOM and MOST Announcement No. 57 of 2023, technology export catalogue, 2023-12-21: https://www.mofcom.gov.cn/zfxxgk/gkml/art/2023/art_9394a4a581cb4e6ab28616690a22c6f7.html
+- Jiemian, on banned rare earth technologies in the 2023 catalogue, 2023-12-22: https://www.jiemian.com/article/10578760.html
+- MOFCOM and GAC Announcement No. 33 of 2024, antimony export controls, via Xinhua, 2024-08-15: http://www.xinhuanet.com/fortune/20240815/3438d5b3729241d3abd791bac43031bd/c.html
+- MOFCOM Announcement No. 46 of 2024, controls on dual-use exports to the US, 2024-12-03, CSET translation: https://cset.georgetown.edu/publication/china-rare-earth-export-ban/
+- Xinhua, China announces export controls on tungsten, tellurium, bismuth, molybdenum and indium, 2025-02-05: http://english.scio.gov.cn/pressroom/2025-02/05/content_117695751.html
+- MOFCOM and GAC Announcement No. 18 of 2025, rare earth export controls, 2025-04-04: https://www.mofcom.gov.cn/cms_files/filemanager/policySummary/viewcore_f3a1432ba20248eca12ff7b91bc73fda.html
+- MOFCOM Announcement No. 61 of 2025, controls on foreign rare earth items, 2025-10-09: https://www.mofcom.gov.cn/zfxxgk/gkml/art/2025/art_439da9350b8d439cba2b9f0ed57a1de6.html
+- MOFCOM Announcement No. 72 of 2025, suspension of paragraph 2 of No. 46 of 2024, 2025-11-09: https://www.mofcom.gov.cn/zfxxgk/gkml/art/2025/art_43489ca6f2094b70954c25249702b4cc.html
+- MOFCOM Announcement No. 1 of 2026, dual-use exports to Japan, 2026-01-06: https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_cd758ab3e7fb4f8e93d6863b5bfe391e.html
+- MOFCOM and GAC Announcement No. 58 of 2026, continued suspension to 2027-01-10, 2026-11-09: https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_49ee4b8ac7f14aa892b9e66c14f7a328.html
+- MOFCOM, suspension of paragraph 2 of No. 46 of 2024 to 2027-01-27, 2026-11-23: https://www.mofcom.gov.cn/cms_files/filemanager/policySummary/viewcore_1bb17d2be5de433283d33f213f0824ef.html
+- Rare Earth Directory, China rare earth export controls timeline, checked 2026-12-28: https://rareearthdirectory.com/policy/china-export-controls-timeline/
+- Lianhe Zaobao, China confirms US-China trade truce extended to 2027-07-10, 2026-12-24: https://www.zaobao.com.sg/news/china/story20261224-10201545
+- USGS Mineral Commodity Summaries 2026, February 2026: https://pubs.usgs.gov/periodicals/mcs2026/
+- IEA, With new export controls on critical minerals, supply concentration risks become reality, 2025-10-23: https://www.iea.org/commentaries/with-new-export-controls-on-critical-minerals-supply-concentration-risks-become-reality
+- Fastmarkets, Markets largely adjusted to China's germanium, gallium, graphite export controls one year on: https://www.fastmarkets.com/insights/markets-largely-adjusted-to-chinas-germanium-gallium-graphite-export-controls-one-year-on/
+- Fastmarkets, Chinese tungsten product prices surge over 200% in 2025: https://www.fastmarkets.com/insights/chinese-tungsten-product-prices-surge-2025-export-controls-fresh-demand/
+- USNI News, Chinese alloy in F-35 parts, 2022-09-09: https://news.usni.org/2022/09/09/chinese-alloy-in-f-35-parts-not-likely-security-safety-risk-says-pentagon-acquisition-chief
+- DLA, DLA adds $2B of critical material support to the National Defense Stockpile, 2026-11-05: https://www.dla.mil/About-DLA/News/News-Article-View/Article/4641594/
+- China Customs, major imports by quantity and value, December 2025: http://english.customs.gov.cn/Statics/24cabded-31f8-47da-b2e0-fe08d845f5da.html
+- China Customs, major exports by quantity and value, December 2025: http://english.customs.gov.cn/Statics/7367d7db-7fbd-42a5-8f75-442a7f989e64.html
+- NBS, energy supply 2025, 2026-01-19: https://www.stats.gov.cn/zwfwck/sjfb/202601/t20260119_1962334.html
+- NEA, China Natural Gas Development Report 2026: https://www.nea.gov.cn/20260724/e7b76d5c25e54353b2ac5d00e3c66725/20260724e7b76d5c25e54353b2ac5d00e3c66725_072b25f552cf6745138abe569d3b650451.pdf
+- WITS/UN Comtrade, China imports 2025, crude petroleum (270900) and iron ore (260111): https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2025/tradeflow/Imports/partner/ALL/product/270900
+- IndexBox, China's 2025 iron ore and steel production declines, imports rise: https://www.indexbox.io/blog/chinas-2025-iron-ore-and-steel-production-declines-imports-rise/
+- ThinkChina, China wants US soybeans, its buyers prefer Brazil: https://www.thinkchina.sg/economy/china-wants-us-soybeans-its-buyers-prefer-brazil
+- SMM, China's copper concentrate imports hit record high in 2025, 2026-01-24: https://news.metal.com/newscontent/HYHQ5QVBJSHZQ233MYM4IAMV7ZOHF7JWGQGC66Y-smm-analysis-chinas-copper-concentrate-imports-hit-record-high-in-2025-yet-geopolitical-risks-threaten-supply-ch
+- ASML 2025 annual report, geographic net sales (SEC filing): https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R14.htm
+- EIA, World oil transit chokepoints: https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints
+- EIA, China, the United States, and Japan hold most strategic oil inventories in 2025, 2026-04-20: https://www.eia.gov/todayinenergy/detail.php?id=67504
+- DOE, SPR Quick Facts, updated 2026-12-30: https://www.energy.gov/hgeo/opr/spr-quick-facts
+- Divisional Court, Elliott Associates v LME [2023] EWHC 2969 (Admin), 2023-11-29: https://caselaw.nationalarchives.gov.uk/ewhc/admin/2023/2969
+- FCA, first enforcement action and fine against a recognised investment exchange, 2025-03-20: https://www.fca.org.uk/news/press-releases/first-fca-enforcement-action-and-fine-against-recognised-investment-exchange
+- LME, nickel litigation: https://www.lme.com/lme-nickel-litigation
+- LME, nickel monthly average settlement price calculation for March 2022: https://www.lme.com/market-data/disruption-events/lme-nickel-masp-calculation-for-march-2022
+- CNN, How a Chinese metal tycoon imploded the nickel market, 2022-07-12: https://www.cnn.com/2022/07/12/economy/nickel-tycoon-lme
+- FIA, LME nickel futures bouncing back, 2024-05-09: https://www.fia.org/marketvoice/articles/lme-nickel-futures-bouncing-back
+- USDA ERS, U.S. wheat prices surge in wake of Russia-Ukraine conflict, 2022-04-22: http://ers.usda.gov/data-products/charts-of-note/103793
+- Oil prices in 2022, EIA spot price data: https://crudeoilprice.org/oil-price-history/2022/
+- CFTC, interim report on NYMEX WTI trading on and around 2020-04-20, 2020-11-23: https://www.cftc.gov/PressRoom/PressReleases/8315-20
+- Bank of China, statement on Crude Oil Treasure, 2020-04-22: https://www.boc.cn/big5/fimarkets/bi2/202004/t20200422_17781867.html
+- ifeng.com, Bank of China fined 50.5 million yuan over Crude Oil Treasure: https://finance.ifeng.com/c/820SKeuFqLd
+
+Gaps: germanium refining share; Chinese stockpiles of controlled minerals; National Defense Stockpile holdings by material; Malacca share of China's own oil imports; CBOT wheat record price in March 2022; LME nickel volumes 2025-2026; Chinese notice implementing the truce extension to 2027-07-10.

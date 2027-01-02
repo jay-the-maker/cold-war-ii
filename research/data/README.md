@@ -4,15 +4,17 @@ Machine-readable public estimates behind [../magazine-depth.md](../magazine-dept
 
 | File | Rows | What it holds |
 | --- | --- | --- |
-| munitions.csv | 37 | One row per weapon system per country: stocks, production, cost, range, sources |
-| production-inputs.csv | 22 | Factors of production: explosives, propellants, solid rocket motors, critical minerals, metals, shipbuilding, chips, labor, lead times |
-| companies.csv | 60 | Defense primes, neoprimes and state makers |
+| munitions.csv | 47 | One row per weapon system per country: stocks, production, cost, range, sources |
+| production-inputs.csv | 24 | Factors of production: explosives, propellants, solid rocket motors, critical minerals, metals, shipbuilding, chips, labor, lead times |
+| companies.csv | 63 | Defense primes, neoprimes and state makers |
 | people.csv | 42 | Founders, CEOs and key figures, including Chinese and Russian military and defense officials |
 | theaters.csv | 8 | Theaters and the H3 cells covering them |
 | opportunity-costs.csv | 13 | Cost comparisons, with the arithmetic shown |
 | cost-stack.csv | 5 | Fielded unit cost against cheaper neoprime comparables |
 
 ## Columns
+
+**munitions.csv**, **production-inputs.csv** and **companies.csv** end with two columns added 2027-01-01: source_language (language of the source) and source_basis (primary Chinese source, primary own-government or company statement, Western estimate, estimate by a foreign government or intelligence service, press report, or company claim). Chinese primary-source rows are described in [../china-primary-sources.md](../china-primary-sources.md).
 
 **munitions.csv**: country, system, type (anti-ship, land attack, surface-to-air interceptor, artillery, drone, ballistic missile), stock_low, stock_high, as_of, production_per_year_current, production_per_year_planned, unit_cost_usd, unit_cost_year, range_km, speed, warhead_kg, launch_platforms, salvo_or_interceptors_per_target, source_url, confidence, notes, chapters, then location columns.
 

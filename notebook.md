@@ -10,7 +10,8 @@ permalink: /notebook/
 
 Dated notes on events as they are reported, kept separate from the chapters. Each claim is attributed to the reporting it comes from.
 
-## 2027-01-01: Iran, the New Year truce in Ukraine, and Xi on Taiwan {#2027-01-01}
+## <a id="2027-01-01"></a>2027-01-01: Iran, the New Year truce in Ukraine, and Xi on Taiwan
+{: #iran-the-new-year-truce-in-ukraine-and-xi-on-taiwan-2027-01-01 }
 
 Covering 2026-12-31 and the morning of 2027-01-01, Pacific time. What happened, per reporting:
 
@@ -27,7 +28,8 @@ Sources:
 - [Kremlin, 2026-12-31](http://en.kremlin.ru/events/president/news/81786)
 - [Associated Press (republished by PBS News), 2026-12-31](https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message)
 
-## 2026-12-31: Iran, Russia and Ukraine, Cuba, and China chip controls {#2026-12-31}
+## <a id="2026-12-31"></a>2026-12-31: Iran, Russia and Ukraine, Cuba, and China chip controls
+{: #iran-russia-and-ukraine-cuba-and-china-chip-controls-2026-12-31 }
 
 Covering 2026-12-30 and the morning of 2026-12-31, Pacific time. What happened, per reporting:
 
@@ -50,7 +52,8 @@ Sources:
 - [The Guardian, 2026-12-30](https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates)
 - [Bloomberg, 2026-12-30](https://finance.yahoo.com/technology/ai/articles/china-set-start-measured-retaliation-120000855.html)
 
-## 2026-12-28: U.S. strikes on Cuba {#2026-12-28}
+## <a id="2026-12-28"></a>2026-12-28: U.S. strikes on Cuba
+{: #us-strikes-on-cuba-2026-12-28 }
 
 What happened, per reporting:
 
